@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head><meta name="robots" content="noindex,nofollow">
+  <meta name="ga-site-verification" content="tRq6KarMtxjZ_Brir7W8FtxP" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO Meta Tags -->
+  <title>SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare</title>
+  <meta name="description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta name="keywords" content="Sorare, SorareScore, Sorare statistics, Sorare data, Sorare predictions, team optimization, fantasy football, player analysis, Sorare scouting, Sorare cards, Sorare strategy, Sorare tools, Sorare data, Sorare stats, Sorare predictions, Sorare analytics, Sorare optimization, fantasy football tools, football data, lineup builder, Sorare player stats, Sorare insights, football predictions">
+  <meta name="author" content="SorareScore">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:title" content="SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare">
+  <meta property="og:description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta property="og:image" content="https://sorarescore.github.io/website-test/images/og-image.jpg">
+  <meta property="og:url" content="https://sorarescore.github.io/website-test/sorarefriends">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare">
+  <meta name="twitter:description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta name="twitter:image" content="https://sorarescore.github.io/website-test/images/og-image.jpg">
+  <meta name="csrf-token" content="">
+      
+    <meta name="sorarescore-extension-token" content="21PUGSFspY6SmdivvND8AqFRJE57DUborbC9e1rSba8j8hMcGYjGMGow4gtH2C6W">
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1JT02JBBT5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-1JT02JBBT5');
+  </script>
+
+  <!-- Fonts, Bootstrap & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+  <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js'></script>
+
+  
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--bs-body-color);
+      min-height: 100vh;
+      position: relative;
+              background: linear-gradient(to bottom, #4794ce, #225da0) !important;
+            background-attachment: fixed !important;
+    }
+
+        body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-image: url('https://sorarescore.github.io/website-test/images/field.jpg');
+      background-size: cover;
+      background-position: center bottom;
+      opacity: 0.3;
+      z-index: -1;
+      pointer-events: none;
+    }
+    
+
+    /* Soften blocks */
+    .card, 
+    .landing-card, 
+    .how-it-works,
+    .comp-card {
+        background: linear-gradient(135deg, #1b4060 0%, #2b5478 100%) !important;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1) !important;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3) !important;
+        border-radius: 16px !important;
+    }
+
+    .card-header {        
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05) !important;
+        border-top-left-radius: 16px !important;
+        border-top-right-radius: 16px !important;
+    }
+
+    .list-group-item {
+        background-color: transparent !important;
+        border-color: rgba(0, 0, 0, 0.05) !important;
+    }
+
+    .bg-light-grey {
+        background-color: rgba(255, 255, 255, 0.4) !important;
+    }
+
+    h1, 
+    h2, 
+    h3, 
+    h4, 
+    h5, 
+    h6,
+    .draft-title,
+    .section-title,
+    .how-title,
+    .draft-logo,
+    .logo-main,
+    .logo-sub {
+        color: #ffffff !important;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+        font-weight: 800 !important;
+        letter-spacing: -0.02em;
+    }
+
+    .logo-sub::before, 
+    .logo-sub::after {
+        background: #ffffff !important;
+    }
+
+    .logo-mascot { height: 80px; }
+    .navbar-brand { font-weight: 600; font-size: 1.2rem; }
+
+    /* Force light theme for alerts to keep them colored */
+    .alert {
+        --bs-bg-opacity: 1;
+        --bs-alert-bg: rgba(var(--bs-success-rgb), 0.1);
+        --bs-alert-color: var(--bs-success);
+        --bs-alert-border-color: rgba(var(--bs-success-rgb), 0.2);
+    }
+    .alert-success { 
+        background-color: #d1e7dd !important; 
+        color: #0f5132 !important; 
+        border-color: #badbcc !important; 
+    }
+    .alert-danger { 
+        background-color: #f8d7da !important; 
+        color: #842029 !important; 
+        border-color: #f5c2c7 !important; 
+    }
+    .alert-warning { 
+        background-color: #fff3cd !important; 
+        color: #664d03 !important; 
+        border-color: #ffecb5 !important; 
+    }
+    .alert-info { 
+        background-color: #cff4fc !important; 
+        color: #055160 !important; 
+        border-color: #b6effb !important; 
+    }
+    .alert-primary { 
+        background-color: #cfe2ff !important; 
+        color: #084298 !important; 
+        border-color: #bacbe6 !important; 
+    }
+
+    .hero { 
+      background-color: #e9f1fb; 
+      padding: 40px 0; 
+      border-radius: 16px; 
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+    }
+    .hero h1 { font-size: 2.5rem; font-weight: bold; color: #004080; }
+    .btn-primary { background-color: #007bff; border: none; transition: 0.3s ease; }
+    .btn-primary:hover { background-color: #0056b3; }
+    .footer { background-color: var(--footer-bg); padding: 30px 0; color: #555; }
+    .navbar-nav a { font-weight: 500; margin-left: 20px; transition: color 0.3s ease; }
+    .card-player:hover { transform: scale(1.05); box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); }
+    .dropdown-item:hover {
+      background-color: transparent !important;
+      color: inherit !important;
+    }
+
+    /* Loading overlay styles */
+    .loading-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .loading-overlay.active {
+      display: flex;
+      opacity: 1;
+    }
+    .spinner-border {
+      width: 3rem;
+      height: 3rem;
+      border-width: 0.4em;
+      color: #007bff; /* Matches your btn-primary color */
+    }
+    .loading-overlay .text-center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    #loading-message {
+      max-width: 80%;
+      font-weight: 500;
+      color: #fff;
+      opacity: 0;
+      transition: opacity 0.5s ease;
+    }
+    #loading-message.fade-out {
+      opacity: 0;
+    }
+    #loading-message.fade-in {
+      opacity: 1;
+    }
+    .swal2-container {
+      z-index: 10000; /* Higher than loading-overlay (9999) */
+    }
+
+    @media (min-width: 769px) {
+        .container, .container-lg, .container-md, .container-sm, .container-xl {
+            max-width: 1698px !important;
+        }
+    }
+
+    .hexagon-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .hexagon, .hexagon * {
+        position: relative;
+        width: 35px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: bold;
+        font-size: 16px;
+        text-align: center;
+        text-decoration: none !important;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    }
+
+    .hexagon span {
+        text-decoration: none !important;
+        display: inline-block;
+        width: auto;
+        height: auto;
+    }
+
+    a .hexagon, a:hover .hexagon, a .hexagon span, a:hover .hexagon span, a .hexagon *, a:hover .hexagon * {
+        text-decoration: none !important;
+    }
+
+    .no-underline, .no-underline:hover {
+        text-decoration: none !important;
+    }
+
+    .hexagon::before {
+        content: '';
+        position: absolute;
+        top: 2px;
+        left: 2px;
+        right: 2px;
+        bottom: 2px;
+        background: inherit;
+        border-radius: 5px;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+        z-index: -1;
+    }
+
+
+    .l5-cell {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+
+    .l5-value {
+      background-color: rgb(1, 166, 75);
+      color: white;
+      border-radius: 10%;
+      padding: 4px 6px;
+      display: inline-block;
+      min-width: 25px;
+      text-align: center;
+    }
+
+    .l5-progress {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 70%;
+      margin-top: 4px;
+    }
+
+    .l5-progress-bar {
+      width: 100%;
+      height: 4px;
+      background-color: rgb(51, 51, 51);
+      border-radius: 2px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .l5-progress-bar::before {
+      content: '';
+      display: block;
+      height: 100%;
+      width: inherit;
+      background-color: rgb(240, 154, 26);
+      border-radius: 2px;
+      width: var(--l5-percent, 0%);
+    }
+
+    .l5-percent-text {
+      font-size: 10px;
+      color: white;
+      margin-top: 2px;
+    }
+
+    thead.thead-sticky th {
+        position: sticky;
+        top: 0; /* sticky at the top */
+        background-color: #4576a5 !important; /* Dark blue background */
+        color: white !important;
+        z-index: 2; /* to stay above lines */
+    }
+
+
+
+
+    .form-control, .form-control-sm, .form-select, .form-select-sm, .form-check-input, input, select, textarea {
+        background-color: #397186 !important;
+        color: white !important;
+        border-color: #4a90e2 !important;
+    }
+
+    .form-check-input:checked {
+        background-color: #397186 !important;
+        border-color: #4a90e2 !important;
+    }
+
+    /* Accordion Custom Background */
+    .accordion-item, 
+    .accordion-button, 
+    .accordion-body {
+        background-color: #2b5478 !important;
+        color: white !important;
+    }
+
+    .accordion-button:not(.collapsed) {
+        background-color: #2b5478 !important;
+        color: white !important;
+        box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.1) !important;
+    }
+
+    .accordion-button::after {
+        filter: brightness(0) invert(1) !important;
+    }
+
+    .page-link {
+        background-color: #1a3a5a !important;
+        border-color: #2a557d !important;
+        color: #ffffff !important;
+    }
+    .page-item.active .page-link {
+        background-color: #2f5e8b !important;
+        border-color: #5d86ad !important;
+    }
+    .page-item.disabled .page-link {
+        background-color: #1a3a5a !important;
+        opacity: 0.6;
+        color: #ffffff !important;
+    }
+  </style>
+</head>
+<body>
+  <!-- Loading overlay -->
+  <div id="loading-overlay" class="loading-overlay">
+    <div class="text-center">
+      <div class="spinner-border" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+      <p id="loading-message" class="mt-3"></p>
+    </div>
+  </div>
+
+      <style>
+    :root {
+        --background: #1a1a1a;
+        --text-primary: #f8f9fa;
+        --toogle: #7e7e7eff;
+        --text-secondary: #e9ecef;
+        --text-muted: #dee2e6;
+        --hero-bg: #2a2a2a;
+        --footer-bg: #2b3b52;
+        --navbar-bg: #2b3b52;
+        --navbar-collapse-bg: #3a3a3a;
+        --block-bg: #2a2a2a;
+        --dropdown-bg: #2a2a2a;
+        --dropdown-border: #4b83c8;
+        --autocomplete-bg: #2a2a2a;
+        --autocomplete-border: #444444;
+        --autocomplete-hover: #3a3a3a;
+        --input-bg: #3a3a3a;
+        --input-bg2: #e1e0e0ff;
+        --input-border: #444444;
+        --slider-bg: #2a2a2a;
+        --slider-border: #444444;
+        --carousel-caption-bg: rgba(61, 112, 163, 0.95);
+        --carousel-control-bg: rgba(0, 0, 0, 0.7);
+        --carousel-control-border: #e0e0e0;
+        --shadow: rgba(0, 0, 0, 0.3);
+        --shadow-hover: rgba(0, 0, 0, 0.3);
+        --thead-bg: #2a2a2a;
+        --thead-bg3: #3a3a3a;
+        --hexagon-bg: #3a3a3a;
+        --progress-bar-bg: #444444;
+        --progress-bar-fill: #f09a1a;
+        --progress-text: #b0b0b0;
+        --image-filter: none; /* For sorare_white.png */
+        --bs-card-bg-test: #1b4060;
+        --bs-card-bg-test2: #1b4060;
+        --text-versus: #bdbc55;
+        --bg-light: #383e43;
+        --bs-navbar-toggler-focus-width: 0px;
+        --nav-text-color: #ffffff;
+        --nav-text-color-down: #ffffff;
+    }
+
+    .bg-dark-blue {
+        background-color: #27598d !important;
+    }
+
+    .table tbody tr {
+        background-color: #0a3a6b !important;
+    }
+
+    .table-striped > tbody > tr:nth-of-type(odd) > * {
+        background-color: #0b345e !important;
+        color: var(--td-color, var(--text-primary)) !important;
+    }
+
+    .table-striped > tbody > tr:nth-of-type(even) > * {
+        background-color: #153657 !important;
+        color: var(--td-color, var(--text-primary)) !important;
+    }
+
+    .table-hover tbody tr:hover > * {
+        background-color: #105a9e !important;
+        color: white !important;
+    }
+
+    .table th, .table td {
+        color: var(--td-color, var(--text-primary)) !important;
+    }
+
+    .sorarefriends-nav {
+        background-color: #2b3b52 !important;
+        padding: 10px 0;
+    }
+    .sorarefriends-nav .nav-link {
+        color: white !important;
+        font-weight: 900 !important;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-size: 14px;
+        padding: 10px 20px !important;
+    }
+    .sorarefriends-nav .nav-link:hover {
+        color: #fdbb2d !important;
+    }
+    .sorarefriends-nav .navbar-brand img {
+        height: 35px;
+    }
+    .sorarefriends-logo-text {
+        color: white;
+        font-weight: 900;
+        font-size: 20px;
+        margin-left: 10px;
+        vertical-align: middle;
+    }
+    .sorarefriends-badge {
+        background: #fdbb2d;
+        color: #1a2a6c;
+        font-size: 10px;
+        padding: 2px 6px;
+        border-radius: 4px;
+        vertical-align: top;
+        margin-left: 5px;
+    }
+</style>
+
+<nav class="navbar navbar-expand-lg sorarefriends-nav shadow">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="https://sorarescore.github.io/website-test/">
+            <img src="https://sorarescore.github.io/website-test/images/logo.png" alt="Logo">
+            <span class="sorarefriends-logo-text">SORARE<span class="text-warning">FRIENDS</span><span class="sorarefriends-badge d-none d-sm-inline-block">NEW</span></span>
+        </a>
+
+        <button class="navbar-toggler border-white" type="button" data-bs-toggle="collapse" data-bs-target="#sorarefriendsNav">
+            <i class="fas fa-bars text-white"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="sorarefriendsNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="https://sorarescore.github.io/website-test/sorarefriends.html">
+                        <i class="fas fa-home me-1"></i> HOME
+                    </a>
+                </li>
+                                                    <li class="nav-item ms-lg-4">
+                        <span class="nav-link text-warning">
+                            <i class="fas fa-user-circle me-1"></i> Compte demo
+                        </span>
+                    </li>
+                            </ul>
+        </div>
+    </div>
+</nav>
+  
+  <main class="py-3" style="min-height: 70vh;">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&display=swap" rel="stylesheet">
+<style>
+    .sidegame-landing {
+        min-height: calc(100vh - 60px);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 20px;
+        position: relative;
+        overflow: hidden;
+        font-family: 'Montserrat', sans-serif;
+    }
+
+    .sidegame-content {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        max-width: 600px;
+        text-align: center;
+    }
+
+    .sidegame-logo {
+        margin-bottom: 40px;
+        color: white;
+    }
+
+    .ball-icon {
+        font-size: 80px;
+        margin-bottom: -10px;
+        display: block;
+        text-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .logo-main {
+        font-size: 80px;
+        line-height: 1;
+        letter-spacing: -2px;
+        text-shadow: 0 4px 0 rgba(0,0,0,0.2);
+    }
+
+    .logo-sub {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+        font-size: 32px;
+        margin-top: 5px;
+    }
+
+    .logo-sub::before, .logo-sub::after {
+        content: "";
+        flex: 1;
+        height: 2px;
+        background: white;
+        opacity: 0.6;
+    }
+
+    .landing-card {
+        background: white;
+        border-radius: 12px;
+        padding: 40px 30px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        margin-bottom: 30px;
+    }
+
+    .card-title {
+        font-size: 42px;
+        color: #000;
+        line-height: 1;
+        margin-bottom: 30px;
+        font-weight: 900;
+        text-transform: uppercase;
+    }
+
+    .btn-sidegame {
+        background-color: #4CAF50;
+        color: white;
+        border: none;
+        border-radius: 12px;
+        padding: 15px 30px;
+        font-size: 24px;
+        font-weight: 900;
+        text-transform: uppercase;
+        display: inline-flex;
+        align-items: center;
+        gap: 15px;
+        text-decoration: none;
+        box-shadow: 0 6px 0 #2E7D32, 0 8px 15px rgba(0,0,0,0.2);
+        transition: all 0.1s;
+        margin: 10px;
+    }
+
+    .btn-sidegame:hover {
+        transform: translateY(2px);
+        box-shadow: 0 4px 0 #2E7D32, 0 6px 10px rgba(0,0,0,0.2);
+        color: white;
+    }
+
+    .btn-sorarefriends.blue {
+        background-color: #2196F3;
+        box-shadow: 0 6px 0 #1976D2, 0 8px 15px rgba(0,0,0,0.2);
+    }
+    .btn-sorarefriends.blue:hover {
+        box-shadow: 0 4px 0 #1976D2, 0 6px 10px rgba(0,0,0,0.2);
+    }
+
+    @media (max-width: 768px) {
+        .logo-sub {
+            font-size: 18px;
+            gap: 10px;
+            letter-spacing: -0.5px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .logo-sub {
+            font-size: 14px;
+            gap: 8px;
+        }
+    }
+
+</style>
+
+<div class="sidegame-landing">
+    <div class="sidegame-content">
+        <div class="sidegame-logo">
+            <span class="ball-icon">🏆</span>
+            <div class="logo-main">SORARE</div>
+            <div class="logo-sub">PLAY WITH FRIENDS OR JOIN PUBLIC LEAGUES</div>
+        </div>
+
+        <div class="landing-card">
+            <h1 class="card-title">WANT TO PLAY?</h1>
+            
+            <div class="d-flex flex-wrap justify-content-center">
+                <a href="https://sorarescore.github.io/website-test/sorarefriends/create.html" class="btn-sidegame">
+                    CREATE LEAGUE
+                </a>
+            </div>
+        </div>
+
+                    <div class="card shadow-sm mt-4" style="border-radius: 0px !important;">
+                <div class="card-header bg-dark-blue text-white py-2 text-start">
+                    <h5 class="mb-0 font-weight-bold">MY LEAGUES</h5>
+                </div>
+                <div class="card-body p-0">
+                    <div class="table-responsive">
+                        <table class="table table-striped table-hover mb-0">
+                            <thead class="bg-dark-blue text-white thead-sticky text-start">
+                                <tr>
+                                    <th class="text-start">League Name</th>
+                                    <th class="text-start">Players</th>
+                                    <th class="d-none d-md-table-cell text-start">Duration</th>
+                                    <th class="text-start">Status</th>
+                                    <th class="text-start">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                                                    <tr>
+                                        <td class="align-middle font-weight-bold text-start">Ligue démo 1</td>
+                                        <td class="align-middle text-start">8 / 200</td>
+                                        <td class="align-middle d-none d-md-table-cell text-start">10 GWs</td>
+                                        <td class="align-middle text-start">
+                                                                                            <span class="badge bg-secondary">
+                                                    <i class="fas fa-flag-checkered d-md-none" title="Finished"></i>
+                                                    <span class="d-none d-md-inline">Finished</span>
+                                                </span>
+                                                                                    </td>
+                                        <td class="align-middle text-start">
+                                            <a href="https://sorarescore.github.io/website-test/sorarefriends/league/1.html" class="btn btn-primary btn-sm">VIEW</a>
+                                        </td>
+                                    </tr>
+                                                                    <tr>
+                                        <td class="align-middle font-weight-bold text-start">Ligue démo 2</td>
+                                        <td class="align-middle text-start">8 / 1000</td>
+                                        <td class="align-middle d-none d-md-table-cell text-start">1 GWs</td>
+                                        <td class="align-middle text-start">
+                                                                                            <span class="badge bg-secondary">
+                                                    <i class="fas fa-flag-checkered d-md-none" title="Finished"></i>
+                                                    <span class="d-none d-md-inline">Finished</span>
+                                                </span>
+                                                                                    </td>
+                                        <td class="align-middle text-start">
+                                            <a href="https://sorarescore.github.io/website-test/sorarefriends/league/2.html" class="btn btn-primary btn-sm">VIEW</a>
+                                        </td>
+                                    </tr>
+                                                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        
+        
+        <div class="mt-4">
+            <div class="how-it-works" style="background: white; border-radius: 12px; padding: 20px; text-align: left;">
+                <h4 class="font-weight-bold">HOW IT WORKS</h4>
+                <p>1. Create your own league, join a public league, or join another manager&#039;s private league via their invite code.</p>
+                <p>2. Set your lineup every Gameweek according to the league CAP.</p>
+                <p>3. Choose a captain for bonus points.</p>
+                <p>4. Compete to be the best in your league!</p>
+            </div>
+        </div>
+    </div>
+</div>
+  </main>
+
+      <style>
+    .sidegame-footer {
+        background-color: #2b3b52 !important;
+        color: #fff !important;
+        padding: 40px 0;
+        border-top: 2px solid rgba(255,255,255,0.1);
+        font-family: 'Montserrat', sans-serif;
+    }
+    .sidegame-footer a {
+        color: #fdbb2d !important;
+        text-decoration: none;
+        font-weight: 900;
+        transition: 0.2s;
+    }
+    .sidegame-footer a:hover {
+        color: #fff !important;
+    }
+    .sidegame-footer .social-link {
+        background: rgba(255,255,255,0.1);
+        padding: 10px 15px;
+        border-radius: 8px;
+        color: #fff !important;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    .sidegame-footer .social-link:hover {
+        background: #fdbb2d;
+        color: #1a2a6c !important;
+        transform: translateY(-3px);
+    }
+</style>
+
+<footer class="sidegame-footer">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-10 text-center text-md-start mb-4 mb-md-0">
+                <div class="h4 fw-bold mb-1" style="font-weight: 900; letter-spacing: 2px;">SORARE</div>
+                <div class="small text-white fw-bold text-uppercase">PLAY WITH YOUR FRIENDS</div>
+            </div>
+            
+            <div class="col-md-2 text-center mb-4 mb-md-0">
+                <div class="d-flex justify-content-center gap-3">
+                    <a href="https://x.com/SorareScore" target="_blank" class="social-link">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://discord.com/channels/1407330134276444261" target="_blank" class="social-link">
+                        <i class="fab fa-discord"></i>
+                    </a>
+                    <a href="https://www.youtube.com/@SorareScore" target="_blank" class="social-link">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-4 pt-4 border-top border-dark small text-white">
+            &copy; 2026 SORARESCORE - SIDEGAME PROJECT.
+        </div>
+    </div>
+</footer>
+  
+  <!-- CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/css/tom-select.css" rel="stylesheet">
+
+  <!-- JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" 
+          integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" 
+          crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/js/tom-select.complete.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <script>
+      document.addEventListener('DOMContentLoaded', function() {
+
+          
+          
+                });
+  </script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const loadingOverlay = document.getElementById('loading-overlay');
+      const loadingMessage = document.getElementById('loading-message');
+      let loadingTimeout;
+      let messageInterval;
+
+      // Array of friendly messages
+      const messages = [
+        "Lacing up the cleats, just a sec!",
+        "The ref’s checking VAR, almost there!",
+        "Dribbling past bugs to get you sorted!",
+        "Penalty kick in progress, hold still!",
+        "The coach is tweaking the tactics, hang tight!",
+        "Pumping up the ball, nearly ready!"
+      ];
+
+      // Function to rotate messages
+      function rotateMessage() {
+        if (!loadingOverlay.classList.contains('active')) return;
+        loadingMessage.classList.add('fade-out');
+        setTimeout(() => {
+          const randomMessage = messages[Math.floor(Math.random() * messages.length)];
+          loadingMessage.textContent = randomMessage;
+          loadingMessage.classList.remove('fade-out');
+          loadingMessage.classList.add('fade-in');
+        }, 500); // Match fade-out duration
+      }
+
+      // Function to show loading overlay with message rotation
+      function showLoading() {
+        clearTimeout(loadingTimeout);
+        clearInterval(messageInterval);
+        loadingOverlay.classList.add('active');
+        rotateMessage(); // Show initial message
+        messageInterval = setInterval(rotateMessage, 10000); // Rotate every 10 seconds
+        // Auto-hide after 120 seconds if something goes wrong
+        loadingTimeout = setTimeout(() => {
+          hideLoading();
+        }, 1200000);
+      }
+
+      // Function to hide loading overlay
+      function hideLoading() {
+        clearTimeout(loadingTimeout);
+        clearInterval(messageInterval);
+        loadingOverlay.classList.remove('active');
+        loadingMessage.textContent = ''; // Clear message
+      }
+
+      // Show loading indicator on link clicks (only for navigation links)
+      document.querySelectorAll('a[href]').forEach(link => {
+        link.addEventListener('click', function (event) {
+          // Skip links that don't trigger page navigation or are excluded
+          if (
+            this.target === '_blank' ||
+            this.href.includes('javascript:') ||
+            this.href.includes('#') ||
+            this.download ||
+            this.classList.contains('no-loading') ||
+            this.closest('.delete-form') // Exclude delete buttons
+          ) {
+            return;
+          }
+          showLoading();
+        });
+      });
+
+      // Show loading indicator on form submissions (exclude delete forms)
+      document.querySelectorAll('form').forEach(form => {
+        form.addEventListener('submit', function (event) {
+          // Skip forms with no-loading class or delete forms
+          if (
+            form.classList.contains('no-loading') ||
+            form.classList.contains('delete-form')
+          ) {
+            return;
+          }
+          showLoading();
+        });
+      });
+
+      // Hide loading indicator when the page is fully loaded
+      window.addEventListener('load', hideLoading);
+
+      // Handle browser back/forward navigation (cached pages)
+      window.addEventListener('pageshow', function (event) {
+        if (event.persisted) {
+          hideLoading();
+        }
+      });
+
+      // Ensure overlay is hidden after AJAX or programmatic form submissions
+      document.addEventListener('submit', function (event) {
+        const form = event.target;
+        if (form.classList.contains('delete-form')) {
+          // For delete forms, hide overlay after SweetAlert confirmation
+          setTimeout(hideLoading, 0);
+        }
+      });
+    });
+  </script>
+
+  <script>
+    document.documentElement.setAttribute('data-bs-theme', 'dark');
+  </script>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (!window.Capacitor || !window.Capacitor.isNativePlatform()) return;
+
+      const PushNotifications = window.Capacitor.Plugins.PushNotifications;
+      if (!PushNotifications) return;
+
+      function saveDeviceToken(token) {
+        fetch('https://sorarescore.github.io/website-test/save-device-token', {
+          method: 'POST',
+          credentials: 'same-origin',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json',
+            'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').content,
+          },
+          body: JSON.stringify({ device_token: token }),
+        }).catch(() => {});
+      }
+
+      PushNotifications.addListener('registration', function (token) {
+        saveDeviceToken(token.value);
+      });
+
+      PushNotifications.addListener('registrationError', function (error) {
+        console.error('Push registration error', error);
+      });
+
+      PushNotifications.addListener('pushNotificationActionPerformed', function (action) {
+        const url = action.notification && action.notification.data && action.notification.data.url;
+        if (url) window.location.href = url;
+      });
+
+      PushNotifications.requestPermissions().then(function (result) {
+        if (result.receive === 'granted') {
+          PushNotifications.register();
+        }
+      });
+    });
+  </script>
+  
+  <script src="https://sorarescore.github.io/website-test/site_test.js?v=71a224fa"></script></body>
+</html>

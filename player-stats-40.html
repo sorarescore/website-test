@@ -1,0 +1,3167 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head><meta name="robots" content="noindex,nofollow">
+  <meta name="ga-site-verification" content="tRq6KarMtxjZ_Brir7W8FtxP" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO Meta Tags -->
+  <title>SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare</title>
+  <meta name="description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta name="keywords" content="Sorare, SorareScore, Sorare statistics, Sorare data, Sorare predictions, team optimization, fantasy football, player analysis, Sorare scouting, Sorare cards, Sorare strategy, Sorare tools, Sorare data, Sorare stats, Sorare predictions, Sorare analytics, Sorare optimization, fantasy football tools, football data, lineup builder, Sorare player stats, Sorare insights, football predictions">
+  <meta name="author" content="SorareScore">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:title" content="SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare">
+  <meta property="og:description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta property="og:image" content="https://sorarescore.github.io/website-test/images/og-image.jpg">
+  <meta property="og:url" content="https://sorarescore.github.io/website-test/player-stats">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare">
+  <meta name="twitter:description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta name="twitter:image" content="https://sorarescore.github.io/website-test/images/og-image.jpg">
+  <meta name="csrf-token" content="">
+      
+    <meta name="sorarescore-extension-token" content="WYOdNlNUSgA7F3C1jevYNP9z6bSAJvV8XZ2n4nd1VFG43xy0nwBuX1XiO8q0Z7fV">
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1JT02JBBT5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-1JT02JBBT5');
+  </script>
+
+  <!-- Fonts, Bootstrap & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+  <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js'></script>
+
+  
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--bs-body-color);
+      min-height: 100vh;
+      position: relative;
+              background: linear-gradient(to bottom, #4794ce, #225da0) !important;
+            background-attachment: fixed !important;
+    }
+
+        body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-image: url('https://sorarescore.github.io/website-test/images/field.jpg');
+      background-size: cover;
+      background-position: center bottom;
+      opacity: 0.3;
+      z-index: -1;
+      pointer-events: none;
+    }
+    
+
+    /* Soften blocks */
+    .card, 
+    .landing-card, 
+    .how-it-works,
+    .comp-card {
+        background: linear-gradient(135deg, #1b4060 0%, #2b5478 100%) !important;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1) !important;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3) !important;
+        border-radius: 16px !important;
+    }
+
+    .card-header {        
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05) !important;
+        border-top-left-radius: 16px !important;
+        border-top-right-radius: 16px !important;
+    }
+
+    .list-group-item {
+        background-color: transparent !important;
+        border-color: rgba(0, 0, 0, 0.05) !important;
+    }
+
+    .bg-light-grey {
+        background-color: rgba(255, 255, 255, 0.4) !important;
+    }
+
+    h1, 
+    h2, 
+    h3, 
+    h4, 
+    h5, 
+    h6,
+    .draft-title,
+    .section-title,
+    .how-title,
+    .draft-logo,
+    .logo-main,
+    .logo-sub {
+        color: #ffffff !important;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+        font-weight: 800 !important;
+        letter-spacing: -0.02em;
+    }
+
+    .logo-sub::before, 
+    .logo-sub::after {
+        background: #ffffff !important;
+    }
+
+    .logo-mascot { height: 80px; }
+    .navbar-brand { font-weight: 600; font-size: 1.2rem; }
+
+    /* Force light theme for alerts to keep them colored */
+    .alert {
+        --bs-bg-opacity: 1;
+        --bs-alert-bg: rgba(var(--bs-success-rgb), 0.1);
+        --bs-alert-color: var(--bs-success);
+        --bs-alert-border-color: rgba(var(--bs-success-rgb), 0.2);
+    }
+    .alert-success { 
+        background-color: #d1e7dd !important; 
+        color: #0f5132 !important; 
+        border-color: #badbcc !important; 
+    }
+    .alert-danger { 
+        background-color: #f8d7da !important; 
+        color: #842029 !important; 
+        border-color: #f5c2c7 !important; 
+    }
+    .alert-warning { 
+        background-color: #fff3cd !important; 
+        color: #664d03 !important; 
+        border-color: #ffecb5 !important; 
+    }
+    .alert-info { 
+        background-color: #cff4fc !important; 
+        color: #055160 !important; 
+        border-color: #b6effb !important; 
+    }
+    .alert-primary { 
+        background-color: #cfe2ff !important; 
+        color: #084298 !important; 
+        border-color: #bacbe6 !important; 
+    }
+
+    .hero { 
+      background-color: #e9f1fb; 
+      padding: 40px 0; 
+      border-radius: 16px; 
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+    }
+    .hero h1 { font-size: 2.5rem; font-weight: bold; color: #004080; }
+    .btn-primary { background-color: #007bff; border: none; transition: 0.3s ease; }
+    .btn-primary:hover { background-color: #0056b3; }
+    .footer { background-color: var(--footer-bg); padding: 30px 0; color: #555; }
+    .navbar-nav a { font-weight: 500; margin-left: 20px; transition: color 0.3s ease; }
+    .card-player:hover { transform: scale(1.05); box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); }
+    .dropdown-item:hover {
+      background-color: transparent !important;
+      color: inherit !important;
+    }
+
+    /* Loading overlay styles */
+    .loading-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .loading-overlay.active {
+      display: flex;
+      opacity: 1;
+    }
+    .spinner-border {
+      width: 3rem;
+      height: 3rem;
+      border-width: 0.4em;
+      color: #007bff; /* Matches your btn-primary color */
+    }
+    .loading-overlay .text-center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    #loading-message {
+      max-width: 80%;
+      font-weight: 500;
+      color: #fff;
+      opacity: 0;
+      transition: opacity 0.5s ease;
+    }
+    #loading-message.fade-out {
+      opacity: 0;
+    }
+    #loading-message.fade-in {
+      opacity: 1;
+    }
+    .swal2-container {
+      z-index: 10000; /* Higher than loading-overlay (9999) */
+    }
+
+    @media (min-width: 769px) {
+        .container, .container-lg, .container-md, .container-sm, .container-xl {
+            max-width: 1698px !important;
+        }
+    }
+
+    .hexagon-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .hexagon, .hexagon * {
+        position: relative;
+        width: 35px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: bold;
+        font-size: 16px;
+        text-align: center;
+        text-decoration: none !important;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    }
+
+    .hexagon span {
+        text-decoration: none !important;
+        display: inline-block;
+        width: auto;
+        height: auto;
+    }
+
+    a .hexagon, a:hover .hexagon, a .hexagon span, a:hover .hexagon span, a .hexagon *, a:hover .hexagon * {
+        text-decoration: none !important;
+    }
+
+    .no-underline, .no-underline:hover {
+        text-decoration: none !important;
+    }
+
+    .hexagon::before {
+        content: '';
+        position: absolute;
+        top: 2px;
+        left: 2px;
+        right: 2px;
+        bottom: 2px;
+        background: inherit;
+        border-radius: 5px;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+        z-index: -1;
+    }
+
+
+    .l5-cell {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+
+    .l5-value {
+      background-color: rgb(1, 166, 75);
+      color: white;
+      border-radius: 10%;
+      padding: 4px 6px;
+      display: inline-block;
+      min-width: 25px;
+      text-align: center;
+    }
+
+    .l5-progress {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 70%;
+      margin-top: 4px;
+    }
+
+    .l5-progress-bar {
+      width: 100%;
+      height: 4px;
+      background-color: rgb(51, 51, 51);
+      border-radius: 2px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .l5-progress-bar::before {
+      content: '';
+      display: block;
+      height: 100%;
+      width: inherit;
+      background-color: rgb(240, 154, 26);
+      border-radius: 2px;
+      width: var(--l5-percent, 0%);
+    }
+
+    .l5-percent-text {
+      font-size: 10px;
+      color: white;
+      margin-top: 2px;
+    }
+
+    thead.thead-sticky th {
+        position: sticky;
+        top: 0; /* sticky at the top */
+        background-color: #4576a5 !important; /* Dark blue background */
+        color: white !important;
+        z-index: 2; /* to stay above lines */
+    }
+
+
+
+
+    .form-control, .form-control-sm, .form-select, .form-select-sm, .form-check-input, input, select, textarea {
+        background-color: #397186 !important;
+        color: white !important;
+        border-color: #4a90e2 !important;
+    }
+
+    .form-check-input:checked {
+        background-color: #397186 !important;
+        border-color: #4a90e2 !important;
+    }
+
+    /* Accordion Custom Background */
+    .accordion-item, 
+    .accordion-button, 
+    .accordion-body {
+        background-color: #2b5478 !important;
+        color: white !important;
+    }
+
+    .accordion-button:not(.collapsed) {
+        background-color: #2b5478 !important;
+        color: white !important;
+        box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.1) !important;
+    }
+
+    .accordion-button::after {
+        filter: brightness(0) invert(1) !important;
+    }
+
+    .page-link {
+        background-color: #1a3a5a !important;
+        border-color: #2a557d !important;
+        color: #ffffff !important;
+    }
+    .page-item.active .page-link {
+        background-color: #2f5e8b !important;
+        border-color: #5d86ad !important;
+    }
+    .page-item.disabled .page-link {
+        background-color: #1a3a5a !important;
+        opacity: 0.6;
+        color: #ffffff !important;
+    }
+  </style>
+</head>
+<body>
+  <!-- Loading overlay -->
+  <div id="loading-overlay" class="loading-overlay">
+    <div class="text-center">
+      <div class="spinner-border" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+      <p id="loading-message" class="mt-3"></p>
+    </div>
+  </div>
+
+      <!-- Include Bootstrap Icons CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+:root {
+    --background: #1a1a1a;
+    --text-primary: #f8f9fa;
+    --toogle: #1a3a6e;
+    --text-secondary: #e9ecef;
+    --text-muted: #dee2e6;
+    --hero-bg: #2a2a2a;
+    --footer-bg: #2b3b52;
+    --navbar-bg: #2b3b52;
+    --navbar-collapse-bg: #3a3a3a;
+    --block-bg: #2a2a2a;
+    --dropdown-bg: #2a2a2a;
+    --dropdown-border: #4b83c8;
+    --autocomplete-bg: #2a2a2a;
+    --autocomplete-border: #444444;
+    --autocomplete-hover: #3a3a3a;
+    --input-bg: #3a3a3a;
+    --input-bg2: #e1e0e0ff;
+    --input-border: #444444;
+    --slider-bg: #2a2a2a;
+    --slider-border: #444444;
+    --carousel-caption-bg: rgba(61, 112, 163, 0.95);
+    --carousel-control-bg: rgba(0, 0, 0, 0.7);
+    --carousel-control-border: #e0e0e0;
+    --shadow: rgba(0, 0, 0, 0.3);
+    --shadow-hover: rgba(0, 0, 0, 0.3);
+    --thead-bg: #2a2a2a;
+    --thead-bg3: #3a3a3a;
+    --hexagon-bg: #3a3a3a;
+    --progress-bar-bg: #444444;
+    --progress-bar-fill: #f09a1a;
+    --progress-text: #b0b0b0;
+    --image-filter: none; /* For sorare_white.png */
+    --bs-card-bg-test: #1b4060;
+    --bs-card-bg-test2: #1b4060;
+    --text-versus: #bdbc55;
+    --bg-light: #383e43;
+    --bs-navbar-toggler-focus-width: 0px;
+    --nav-text-color: #ffffff;
+    --nav-text-color-down: #ffffff;
+}
+
+#player .card-body {
+    flex: 1 1 auto;
+    padding: 4px 3px !important;
+    color: var(--bs-card-color);
+}
+
+.btn-outline-primary {
+  background-color: #007bff;
+  color: #fff;
+  border-color: #007bff;
+}
+.btn-outline-warning {
+  background-color: #ffc107;
+  color: #212529;
+  border-color: #ffc107;
+}
+.btn-outline-success {
+  background-color: #28a745;
+  color: #fff;
+  border-color: #28a745;
+}
+.btn-outline-danger {
+  background-color: #dc3545;
+  color: #fff;
+  border-color: #dc3545;
+}
+
+.bg-light {
+    background-color: var(--bg-light) !important;
+}
+
+.card-body.bg-light-1 {
+    background-color: var(--bg-light) !important;
+}
+
+.card.bg-light-grey {
+    background-color: var(--bs-card-bg-test2) !important;
+}
+
+
+.bg-dark-blue {
+    background-color: #27598d !important;
+}
+
+.table tbody tr {
+    background-color: #0a3a6b !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    background-color: #0b345e !important;
+    color: var(--td-color, var(--text-primary)) !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(even) > * {
+    background-color: #153657 !important;
+    color: var(--td-color, var(--text-primary)) !important;
+}
+
+.table-hover tbody tr:hover > * {
+    background-color: #105a9e !important;
+    color: white !important;
+}
+
+.table th, .table td {
+    color: var(--td-color, var(--text-primary)) !important;
+}
+
+.case {
+    background-color: var(--thead-bg3) !important;
+}
+
+/* Navbar styling */
+.navbar {
+    background-color: var(--navbar-bg) !important;
+    padding: 0.5rem 1rem;
+    min-height: 50px;
+}
+
+.navbar-toggler:focus{
+    text-decoration: none;
+    outline: 0;
+    box-shadow: none !important;
+}
+
+.navbar-toggler {
+    background-color: var(--toogle) !important;    
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 0.8)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.navbar-brand img {
+    height: 40px;
+}
+
+/* Search input */
+#playerSearch {
+    border-radius: 0.4rem;
+    border: 1px solid var(--input-border);
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+    background-color: var(--input-bg2);
+    color: white !important;
+    transition: border 0.2s ease, box-shadow 0.2s ease;
+    width: 200px;
+}
+
+.badge {
+    font-size: 0.75rem;
+    padding: 0.25em 0.5em;
+    border-radius: 0.2rem;
+    display: inline-block;
+    min-width: 25px;
+    text-align: center;
+    color: #fff !important; /* Forces white text by default */
+}
+
+.badge.text-dark {
+    color: var(--text-primary) !important; /* Allows override with text-dark */
+}
+
+.badge-in-season {
+    background-color: #28a745; /* Green for "In season" */
+    color: #fff; /* White text for contrast */
+}
+
+.badge-classic {
+    background-color: #6c757d; /* Gray for "Classic" */
+    color: #fff; /* White text for contrast */
+}
+
+.badge-in-season:hover,
+.badge-classic:hover {
+    opacity: 0.9; /* Subtle hover effect */
+}
+
+#playerSearch::placeholder {
+    color: white !important;
+}
+
+.card{
+    background-color: var(--bs-card-bg-test) !important;
+}
+
+.list-group {
+    --bs-list-group-bg: #365D7F  !important;
+}
+
+.vs-cell, .score-text-cell{
+    color: var(--text-versus) !important;
+}
+
+.text-muted {
+    color: var(--text-primary) !important;
+}
+
+.accordion-button {
+    color: var(--text-primary) !important;
+}
+
+.text-muted .fw-semibold  {
+    color: var(--text-primary) !important;
+}
+
+#playerSearch:focus {
+    outline: none;
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.2);
+}
+
+#autocomplete-list:empty {
+    display: none;
+}
+
+#autocomplete-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--autocomplete-bg);
+    border: 1px solid var(--autocomplete-border);
+    border-radius: 0 0 0.4rem 0.4rem;
+    box-shadow: 0 2px 8px var(--shadow);
+    max-height: 200px;
+    overflow-y: auto;
+    z-index: 1000;
+    margin-top: -1px;
+}
+
+#autocomplete-list li {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+    color: var(--text-primary);
+    transition: background-color 0.15s;
+}
+
+#autocomplete-list li:hover {
+    background-color: var(--autocomplete-hover);
+    cursor: pointer;
+}
+
+.nav-link {
+    font-size: 0.9rem;
+    padding: 0.4rem 0.8rem !important;
+    color: var(--nav-text-color, var(--text-primary)) !important; /* Use custom nav text color */
+}
+
+.dropdown-menu {
+    background: #293d5e;
+    border: 1px solid var(--dropdown-border);
+    border-radius: 6px;
+    box-shadow: 0 4px 10px var(--shadow);
+    padding: 0.5rem 0;
+    min-width: 295px;
+    z-index: 1000;
+    display: none;
+}
+
+.dropdown-menu.show {
+    display: block;
+}
+
+.dropdown-item {
+    color: var(--nav-text-color-down, var(--text-primary)); /* Use custom nav text color */
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding: 0.2rem 0.1rem;
+    display: flex;
+    align-items: center;
+    position: relative;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.text-dark{
+    color: var(--text-primary, var(--text-primary)) !important; /* Use custom nav text color */
+}
+
+.dropdown-item:hover {
+    color: var(--text-secondary) !important;
+    background-color: var(--autocomplete-hover);
+}
+
+.dropdown-item:hover i {
+    transform: scale(1.1);
+}
+
+.dropdown-item i {
+    margin-right: 10px;
+    font-size: 1rem;
+    transition: transform 0.2s ease, color 0.2s ease;
+    color: var(--nav-text-color-down, var(--text-primary)); /* Use custom nav text color for icons */
+}
+
+.dropdown-divider {
+    border-color: var(--dropdown-border);
+    opacity: 0.2;
+}
+
+.nav-link.dropdown-toggle {
+    position: relative;
+    padding-right: 1.6rem !important;
+    color: var(--nav-text-color, var(--text-primary)) !important; /* Use custom nav text color */
+    transition: color 0.2s ease;
+}
+
+.nav-link.dropdown-toggle:hover {
+    color: var(--nav-text-color) !important;
+    opacity: 0.8;
+}
+
+.nav-link.dropdown-toggle::after {
+    border: none;
+    content: '\f0d7';
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+    font-size: 0.7rem;
+    position: absolute;
+    right: 0.6rem;
+    top: 50%;
+    transform: translateY(-50%) rotate(0deg);
+    transition: transform 0.3s ease;
+    color: var(--dropdown-border);
+}
+
+.nav-link.dropdown-toggle.show::after {
+    transform: translateY(-50%) rotate(180deg);
+}
+
+/* Mobile-specific styles */
+@media (max-width: 992px) {
+    .navbar-nav {
+        padding: 1rem 0;
+    }
+    .dropdown-menu {
+        min-width: 100%;
+        border: none;
+        box-shadow: none;
+        background: #293d5e;
+        border-radius: 0;
+        display: block;
+        position: static !important;
+        padding: 0.5rem 1rem;
+    }
+    .dropdown-item {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+        color: var(--nav-text-color, var(--text-primary)); /* Use custom nav text color */
+    }
+    .nav-link {
+        padding: 0.5rem 1rem !important;
+        font-size: 1rem;
+        color: var(--nav-text-color, var(--text-primary)) !important; /* Use custom nav text color */
+    }
+    .nav-link.dropdown-toggle::after {
+        right: 1rem;
+    }
+    .navbar-collapse {
+        background: var(--navbar-bg);
+        border-top: 1px solid var(--autocomplete-border);
+        margin-left: -1rem;
+    }
+    .mobile-dropdown-header {
+        font-weight: 600;
+        color: var(--nav-text-color, var(--text-primary)); /* Use custom nav text color */
+        padding: 0.5rem 1rem;
+        font-size: 1.1rem;
+    }
+
+    .navbar-nav a {
+        color: var(--nav-text-color, var(--text-primary)); /* Use custom nav text color */
+    }
+}
+
+/* Footer styling */
+.footer {
+    background-color: var(--footer-bg) !important;
+    padding: 2rem 0; /* Adjusted padding */
+    border-top: 1px solid var(--input-border); /* Use theme border color */
+}
+
+.footer .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+        justify-content: space-between;
+        max-width: 1698px !important;
+    }
+}
+
+.footer-copyright,
+.footer-partners,
+.footer-partners a {
+    color: var(--nav-text-color, var(--text-primary)) !important; /* White in light mode */
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.footer-partners .partner-label {
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+    font-weight: 600;
+}
+
+.footer-partners a {
+    color: var(--text-muted); /* Slightly dimmer for links */
+    text-decoration: none;
+}
+
+.footer-partners a:hover {
+    color: var(--text-secondary); /* Hover color */
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+}
+
+.social-link {
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.social-link:hover {
+    color: #007bff !important; /* Bootstrap primary blue on hover */
+    transform: translateY(-2px);
+}
+
+.social-link i {
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+}
+
+.social-link:hover i {
+    color: #007bff !important; /* Match hover color */
+}
+
+@media (max-width: 576px) {
+    .social-link span {
+        display: none !important;
+    }
+}
+
+.text-dark{
+    color: var(--text-primary, var(--text-primary)) !important; /* Use custom nav text color */
+}.text-black{
+    color: var(--text-primary, var(--text-primary)) !important; /* Use custom nav text color */
+}
+
+/* Banner */
+    .banner {
+        background-color: #040404;
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+
+    .banner-image {
+        height: 100px;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    @media only screen and (max-width: 600px) {
+        .banner-image {
+            content: url("https://sorarescore.github.io/website-test/images/mobile-banner.jpg");
+            height: 60px;
+        }
+    }
+
+    /* Premium locked style */
+    .dropdown-item.premium-locked {
+        color: #adb5bd !important;
+        opacity: 0.7;
+    }
+    .dropdown-item.premium-locked i {
+        color: #adb5bd !important;
+    }
+    .dropdown-item.premium-locked:hover {
+        background-color: rgba(0,0,0,0.05);
+        cursor: not-allowed;
+    }
+
+    .premium-badge-text {
+        color: white !important;
+    }
+
+/* Stats block for guest users */
+</style>
+
+<nav class="navbar navbar-expand-lg shadow-sm">
+    <div class="container-fluid px-1">
+        <a class="navbar-brand d-flex align-items-center" href="https://sorarescore.github.io/website-test/dashboard.html">
+            <img src="https://sorarescore.github.io/website-test/images/logo.png" alt="Logo" class="me-2">
+        </a>
+
+        <button class="navbar-toggler phone" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <div class="position-relative me-3">
+                <input type="search" id="playerSearch" class="form-control" placeholder="Search" autocomplete="off">
+                <ul id="autocomplete-list" class="list-unstyled mb-0"></ul>
+            </div>
+
+            
+            <ul class="navbar-nav ms-auto align-items-center">
+                                    <!-- Desktop Menu -->
+                    <div class="d-none d-lg-block" style="padding-right:100px;">
+                        <ul class="navbar-nav d-flex flex-row gap-2">
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="scoutingDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-search me-1"></i> Scouting
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="scoutingDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/player-stats.html">🔍 Database - Players</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/database/teams.html">🛡️ Database - Teams</a></li>
+                                    
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/player-stats/lineup.html">🎯 Lineup Builder </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sorare-set.html">🃏 Lineup Builder Divination</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/hot-streaks.html">🔥 Lineup Builder - Hot Streaks</a></li>
+                                    
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/matchups.html">🆚 Matchup </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/matchup-calendar.html">📅 Rivals Calendar </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/transfers.html">📝 Latest transfers & rumors</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/daily-missions.html">🎯 Daily missions <span class="badge bg-success ms-2" style="font-size: 0.6rem;">NEW</span></a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="myClubDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-person-fill me-1"></i> My club
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="myClubDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/mygallery.html">⚽ Gallery</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/lowest-xp-next-level.html">🔝 Cards close to leveling up</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/profit-potential.html">💰 Cards with potential profit </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/profile.html">🛠️ My settings</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="gameweekDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-calendar-event me-1"></i> Gameweek
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="gameweekDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matches.html">⚽ Matches</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/so5-lineups.html">🧑‍🧑‍🧒‍🧒 Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/set-lineups.html">🃏 Set Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/claimed-tasks.html">🔥 Streaks</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/manager-rewards.html">💸 Rewards</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/cash.html">💰 Cash Overview</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/arena.html">🛡️ Arena</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/wheel.html">🎡 Wheel</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="marketDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-shop me-1"></i> Market
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="marketDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players-out-of-contract.html">📂 Players out of contract</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sales/top-sales-volume-today.html">📈 Top sales</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/traders/search.html">🕵️ Search for cards among traders</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/competition-prices.html">📊 Competition price trends</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/best-ratio.html">🎯 Best seal points per Euro </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/gallery-sealed-cards.html">🔓 Recoverable seal points </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="exchangesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-arrow-left-right me-1"></i> Exchanges
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="exchangesDropdown">
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/price-alerts.html">🔔 Price Alerts </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players/interested/cheapest.html">🏷️ Cheapest Cards of followed</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/bundles/marketplace.html">📦 Bundle marketplace</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/received.html">📩 Offers received </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/sent.html">📨 Offers sent </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/blog.html">
+                                    <i class="bi bi-newspaper me-1"></i> Blog
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/extension/presentation.html">
+                                    <i class="bi bi-puzzle me-1"></i> Extension
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/premium.html">
+                                    <span class="badge bg-warning premium-badge-text"><i class="bi bi-star-fill me-1"></i> PREMIUM</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Mobile Menu -->
+                    <div class="d-lg-none">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Scouting</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/player-stats.html">🔍 Database - Players</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/database/teams.html">🛡️ Database - Teams</a></li>
+                                    
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/player-stats/lineup.html">🎯 Lineup Builder</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sorare-set.html">🃏 Lineup Builder Divination</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/hot-streaks.html">🔥 Lineup Builder - Hot Streaks</a></li>
+                                    
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matchups.html">🆚 Matchup</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matchup-calendar.html">📅 Rivals Calendar</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/transfers.html">📝 Latest transfers & rumors</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/daily-missions.html">🎯 Daily missions <span class="badge bg-success ms-2" style="font-size: 0.6rem;">NEW</span></a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">My club</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/mygallery.html">⚽ Gallery</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/lowest-xp-next-level.html">🔝 Cards close to leveling up</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/profit-potential.html">💰 Cards with potential profit </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/profile.html">🛠️ My settings</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Gameweek</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matches.html">⚽ Matches</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/so5-lineups.html">🧑‍🧑‍🧒‍🧒 Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/set-lineups.html">🃏 Set Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/claimed-tasks.html">🔥 Streaks</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/manager-rewards.html">💸 Rewards</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/cash.html">💰 Cash Overview</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/arena.html">🛡️ Arena</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/wheel.html">🎡 Wheel</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Market</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players-out-of-contract.html">📂 Players out of contract</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sales/top-sales-volume-today.html">📈 Top sales</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/traders/search.html">🕵️ Search for cards among traders</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/competition-prices.html">📊 Competition price trends</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/best-ratio.html">🎯 Best seal points per Euro </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/gallery-sealed-cards.html">🔓 Recoverable seal points </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Exchanges</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/price-alerts.html">🔔 Price Alerts </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players/interested/cheapest.html">🏷️ Cheapest Cards of followed</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/bundles/marketplace.html">📦 Bundle marketplace</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/received.html">📩 Offers received </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/sent.html">📨 Offers sent </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="dropdown-item" href="https://sorarescore.github.io/website-test/extension/presentation.html">
+                                    <i class="bi bi-puzzle me-1"></i> Extension
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/premium.html">
+                                    <div class="mobile-dropdown-header"><span class="badge bg-warning text-dark"><i class="bi bi-star-fill me-1"></i> PREMIUM</span></div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                
+                <li class="nav-item ms-2">
+                                                                    <form method="POST" action="#" data-page-absente="/logout" class="d-inline">
+                            <input type="hidden" name="_token" value="" autocomplete="off">                            <button type="submit" class="btn btn-danger btn-logout" aria-label="Log out">
+                                <i class="fas fa-sign-out-alt"></i>
+                            </button>
+                        </form>
+                                    </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  localStorage.removeItem('hasReloaded');
+});
+
+document.addEventListener('DOMContentLoaded', () => {
+    const html = document.documentElement;
+    html.setAttribute('data-theme', 'dark');
+    html.setAttribute('data-bs-theme', 'dark');
+    localStorage.setItem('theme', 'dark');
+
+    // Player search
+    const searchInput = document.getElementById('playerSearch');
+    const resultsList = document.getElementById('autocomplete-list');
+    let timeout;
+    let results = [];
+
+    if (searchInput && resultsList) {
+        searchInput.addEventListener('input', () => {
+            clearTimeout(timeout);
+            const query = searchInput.value.trim();
+
+            if (query.length < 2) {
+                resultsList.innerHTML = '';
+                return;
+            }
+
+            timeout = setTimeout(() => {
+                fetch(`/api/player-search?query=${encodeURIComponent(query)}`)
+                    .then(res => res.json())
+                    .then(data => {
+                        results = data;
+                        resultsList.innerHTML = '';
+
+                        data.forEach(item => {
+                            const li = document.createElement('li');
+                            li.textContent = item.type === 'user' ? `👤 ${item.name}` : 
+                                            item.type === 'team' ? `👥 ${item.name}` : 
+                                            `⚽ ${item.name}`;
+                            li.addEventListener('click', () => {
+                                window.location.href = item.type === 'user' ? `/managers/${item.slug}` : 
+                                                      item.type === 'team' ? `/team/${item.slug}` : 
+                                                      `/player/${item.slug}`;
+                            });
+                            resultsList.appendChild(li);
+                        });
+                    });
+            }, 300);
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!searchInput.contains(e.target) && !resultsList.contains(e.target)) {
+                resultsList.innerHTML = '';
+            }
+        });
+
+        searchInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                const match = results.find(p => p.name.toLowerCase() === searchInput.value.trim().toLowerCase());
+                if (match) {
+                    window.location.href = match.type === 'user' ? `/managers/${match.slug}` : 
+                                          match.type === 'team' ? `/team/${match.slug}` : 
+                                          `/player/${match.slug}`;
+                }
+            }
+        });
+    }    
+
+    // Initialize tooltips
+    const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+    tooltipTriggerList.forEach(tooltipTriggerEl => {
+        new bootstrap.Tooltip(tooltipTriggerEl);
+    });
+});
+</script>  
+  <main class="py-3" style="min-height: 70vh;">
+    <!-- HTML Loader -->
+<div id="loader" style="display: none; position: fixed; top:0; left:0; width:100%; height:100%; background:rgba(255,255,255,0.7); z-index:9999;">
+    <div style="position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); text-align: center;">
+        <div class="spinner-border text-primary" role="status"></div>
+        <p>Loading cards...</p>
+    </div>
+</div>
+
+<!-- Stellar Sync Modal -->
+<div class="modal fade" id="stellarSyncModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="stellarSyncModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content bg-dark text-white">
+            <div class="modal-header border-secondary">
+                <h5 class="modal-title" id="stellarSyncModalLabel">Updating Divination Cards</h5>
+            </div>
+            <div class="modal-body">
+                <p id="syncStatus">Your Divination cards data is older than 24h. We are updating it to ensure you have the latest data.</p>
+                <div class="progress mb-3" style="height: 25px;">
+                    <div id="syncProgressBar" class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 0%; background-color: #6f42c1;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">0%</div>
+                </div>
+                <p id="syncMessage" class="small text-center text-muted">Starting update...</p>
+            </div>
+            <div class="modal-footer border-secondary" id="syncModalFooter" style="display: none;">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container ps-page">
+    
+    
+    <div class="card shadow-sm ps-filter-card">
+        <div class="card-header bg-dark-blue text-white ps-toolbar">
+            <div class="ps-toolbar-row">
+                
+                <h5 class="ps-title mb-0"><i class="fas fa-search ps-title-icon" aria-hidden="true"></i><span>Players</span></h5>
+
+                <div class="ps-toolbar-controls">
+                    <select class="form-select ps-control" aria-label="Gameweek" onchange="navigateGameweek(this.value)">
+                                                                                <option value="0" >DB</option>
+                                                                                <option value="40" selected>GW40</option>
+                                                                                <option value="41" >GW41</option>
+                                                                                <option value="43" >GW43</option>
+                                                                                <option value="44" >GW44</option>
+                                                                                <option value="45" >GW45</option>
+                                                                                <option value="Today" >Today</option>
+                                            </select>
+                    <select class="form-select ps-control" aria-label="Card type" onchange="navigateCardType(this.value)">
+                        <option value="all" selected>All cards</option>
+                        <option value="pro" >Pro cards</option>
+                        <option value="set" >Set cards</option>
+                    </select>
+                    
+                    
+                                        <span class="ps-seg" role="group" aria-label="Positions">
+                                                    <button type="button" class="" aria-pressed="false" title="Goalkeepers" onclick="psTogglePosition('Goalkeeper')">GK</button>
+                                                    <button type="button" class="" aria-pressed="false" title="Defenders" onclick="psTogglePosition('Defender')">DEF</button>
+                                                    <button type="button" class="" aria-pressed="false" title="Midfielders" onclick="psTogglePosition('Midfielder')">MID</button>
+                                                    <button type="button" class="" aria-pressed="false" title="Forwards" onclick="psTogglePosition('Forward')">FOR</button>
+                                            </span>
+                    <span class="ps-seg" role="group" aria-label="Card version">
+                        <button type="button" class="on" aria-pressed="true" title="All versions" onclick="psSetVersion('')">All</button>
+                        <button type="button" class="" aria-pressed="false" title="In Season only" onclick="psSetVersion('In Season')"><span class="ps-v is">IS</span></button>
+                        <button type="button" class="" aria-pressed="false" title="Classic only" onclick="psSetVersion('Classic')"><span class="ps-v cl">CL</span></button>
+                    </span>
+                    <div class="ps-control ps-slider">
+                        
+                        <span class="ps-slider-label" title="Minimum chance of playing: starter % when available, otherwise estimated from the season status (Regular 80%, Starter 60%, Sub 40%, Super sub 20%, Not playing 0%)">Play chance</span>
+                        <input type="range" id="play-slider" min="0" max="100" step="5"
+                               value="0"
+                               class="form-range" aria-label="Minimum chance of playing"
+                               oninput="psSyncPlay(this.value)"
+                               onchange="navigatePlay(this.value)">
+                        <span id="play-val" class="ps-slider-val">Off</span>
+                    </div>
+                    <form method="GET" action="https://sorarescore.github.io/website-test/player-stats.html" class="ps-search">
+                        <input type="hidden" name="filter_submitted" value="1">
+                        <input type="hidden" name="gameweek" value="40">
+                        <input type="hidden" name="sort_column" value="ps">
+                        <input type="hidden" name="sort_direction" value="desc">
+                                                                                                                                                                                                                                                                                                                                                                                                            <input type="hidden" name="rarity" value="limited">
+                                                                            <input type="hidden" name="price_type" value="current_sale">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <input type="search" name="search" class="form-control ps-control" placeholder="Search player or team..." value="" aria-label="Search player or team">
+                        <button type="submit" class="btn ps-btn ps-btn-primary" aria-label="Search"><i class="fas fa-search"></i></button>
+                    </form>
+                </div>
+
+                <button class="btn ps-btn ps-btn-filters " type="button" id="filterToggle" data-bs-toggle="collapse" data-bs-target="#filterCollapse" aria-expanded="false" aria-controls="filterCollapse">
+                    <i class="fas fa-sliders-h"></i> <span>Filters</span>
+                                    </button>
+
+                
+                                    <a href="#" data-page-absente="/player-stats/export?gameweek=40&amp;filter_submitted=1&amp;page=1" class="btn ps-btn no-loading ps-btn-export" title="Export to CSV" aria-label="Export to CSV">
+                        <i class="fas fa-file-csv"></i>
+                    </a>
+                            </div>
+
+            
+            <div class="ps-chips-row">
+                <div class="ps-chips">
+                                            <span class="ps-chip">
+                            Rarity: Limited
+                            <button type="button" class="ps-chip-x" aria-label="Remove filter Rarity: Limited" onclick="removeFilter(&quot;rarity&quot;)">&times;</button>
+                        </span>
+                                                        </div>
+                <div class="ps-legend" aria-label="Table legend">
+                    <span title="Card eligible in In Season"><i class="ps-lg-v is">IS</i>In Season</span>
+                    <span title="Card eligible in Classic"><i class="ps-lg-v cl">CL</i>Classic</span>
+                    <span title="Next match at home"><i class="ps-lg-ha h">H</i>Home</span>
+                    <span title="Next match away"><i class="ps-lg-ha a">A</i>Away</span>
+                    <span title="Under 23"><img src="https://sorarescore.github.io/website-test/images/u23.png" alt="" class="ps-lg-u23">U23</span>
+                    <span title="Injured (details on hover)"><svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><rect x="0.5" y="0.5" width="15" height="15" rx="4" fill="#fff" stroke="#e5383b"/><path d="M6.6 3.2h2.8v3.4h3.4v2.8H9.4v3.4H6.6V9.4H3.2V6.6h3.4z" fill="#e5383b"/></svg>Injured</span>
+                    <span title="Suspended (details on hover)"><svg width="10" height="13" viewBox="0 0 12 16" aria-hidden="true"><rect x="1.5" y="1" width="9" height="14" rx="1.6" fill="#e5383b" transform="rotate(8 6 8)"/></svg>Suspended</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-body collapse ps-panel" id="filterCollapse">
+            <form method="GET" action="https://sorarescore.github.io/website-test/player-stats.html" id="filter-form">
+                <input type="hidden" name="filter_submitted" value="1">
+                <input type="hidden" name="gameweek" value="40">
+                <input type="hidden" name="sort_column" value="ps">
+                <input type="hidden" name="sort_direction" value="desc">
+                <input type="hidden" name="search" value="">
+                
+                
+                <!-- Filtres à choix -->
+                <div class="ps-fields">
+                    <div class="ps-field">
+                        <label for="f-continent">Continent</label>
+                        <select name="continent" id="f-continent" class="form-select ps-control">
+                            <option value="">All</option>
+                                                            <option value="America" >America</option>
+                                                            <option value="Asia" >Asia</option>
+                                                            <option value="Europe" >Europe</option>
+                                                    </select>
+                    </div>
+                    <div class="ps-field">
+                        <label for="f-contest">Contest</label>
+                        <select name="contest" id="f-contest" class="form-select ps-control">
+                            <option value="">All</option>
+                                                            <option value="Challenger" >Challenger</option>
+                                                            <option value="Champion" >Champion</option>
+                                                            <option value="Contender" >Contender</option>
+                                                    </select>
+                    </div>
+
+                                            <div class="ps-field">
+                            <label>League</label>
+                            
+                            <select name="league[]" class="form-select ps-control d-sm-none" aria-label="League">
+                                <option value="">All</option>
+                                                                    <option value="Premier League" >England Premier League</option>
+                                                                    <option value="La Liga" >Spain La Liga</option>
+                                                                    <option value="Serie A" >Italy Serie A</option>
+                                                                    <option value="Bundesliga" >Germany Bundesliga</option>
+                                                                    <option value="Pro League" >Belgium Pro League</option>
+                                                                    <option value="HNL" >Croatia HNL</option>
+                                                                    <option value="Championship" >England Championship</option>
+                                                                    <option value="Conference League" >England Conference Lea...</option>
+                                                                    <option value="2. Bundesliga" >Germany 2. Bundesliga</option>
+                                                                    <option value="Serie B" >Italy Serie B</option>
+                                                                    <option value="J1 League" >Japan J1 League</option>
+                                                                    <option value="Eredivisie" >Netherlands Eredivisie</option>
+                                                                    <option value="Primeira Liga" >Portugal Primeira Liga</option>
+                                                                    <option value="Premiership" >Scotland Premiership</option>
+                                                                    <option value="La Liga2" >Spain La Liga2</option>
+                                                                    <option value="Süper Lig" >Turkey Süper Lig</option>
+                                                                    <option value="MLS" >USA MLS</option>
+                                                                    <option value="-" >-</option>
+                                                            </select>
+                            
+                            <div class="dropdown d-none d-sm-block">
+                                <button class="form-select ps-control ps-multi text-start" type="button" id="leagueDropdown" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">All</button>
+                                <ul class="dropdown-menu ps-menu" aria-labelledby="leagueDropdown">
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="league[]" value="Premier League" >England Premier League
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="league[]" value="La Liga" >Spain La Liga
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="league[]" value="Serie A" >Italy Serie A
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="league[]" value="Bundesliga" >Germany Bundesliga
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="league[]" value="Pro League" >Belgium Pro League
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="league[]" value="HNL" >Croatia HNL
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="league[]" value="Championship" >England Championship
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="league[]" value="Conference League" >England Conference League
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="league[]" value="2. Bundesliga" >Germany 2. Bundesliga
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="league[]" value="Serie B" >Italy Serie B
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="league[]" value="J1 League" >Japan J1 League
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="league[]" value="Eredivisie" >Netherlands Eredivisie
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="league[]" value="Primeira Liga" >Portugal Primeira Liga
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="league[]" value="Premiership" >Scotland Premiership
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="league[]" value="La Liga2" >Spain La Liga2
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="league[]" value="Süper Lig" >Turkey Süper Lig
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="league[]" value="MLS" >USA MLS
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="league[]" value="-" >-
+                                            </label>
+                                        </li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                                            <div class="ps-field">
+                            <label>Position</label>
+                            
+                            <select name="position[]" class="form-select ps-control d-sm-none" aria-label="Position">
+                                <option value="">All</option>
+                                                                    <option value="Defender" >Defender</option>
+                                                                    <option value="Forward" >Forward</option>
+                                                                    <option value="Goalkeeper" >Goalkeeper</option>
+                                                                    <option value="Midfielder" >Midfielder</option>
+                                                            </select>
+                            
+                            <div class="dropdown d-none d-sm-block">
+                                <button class="form-select ps-control ps-multi text-start" type="button" id="positionDropdown" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">All</button>
+                                <ul class="dropdown-menu ps-menu" aria-labelledby="positionDropdown">
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="position[]" value="Defender" >Defender
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="position[]" value="Forward" >Forward
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="position[]" value="Goalkeeper" >Goalkeeper
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="position[]" value="Midfielder" >Midfielder
+                                            </label>
+                                        </li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                                            <div class="ps-field">
+                            <label>Status</label>
+                            
+                            <select name="status[]" class="form-select ps-control d-sm-none" aria-label="Status">
+                                <option value="">All</option>
+                                                                    <option value="Not Playing" >Not Playing</option>
+                                                                    <option value="Regular" >Regular</option>
+                                                                    <option value="Starter" >Starter</option>
+                                                                    <option value="Sub" >Sub</option>
+                                                                    <option value="Super Sub" >Super Sub</option>
+                                                            </select>
+                            
+                            <div class="dropdown d-none d-sm-block">
+                                <button class="form-select ps-control ps-multi text-start" type="button" id="statusDropdown" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">All</button>
+                                <ul class="dropdown-menu ps-menu" aria-labelledby="statusDropdown">
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="status[]" value="Not Playing" >Not Playing
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="status[]" value="Regular" >Regular
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="status[]" value="Starter" >Starter
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="status[]" value="Sub" >Sub
+                                            </label>
+                                        </li>
+                                                                            <li>
+                                            <label class="dropdown-item">
+                                                <input type="checkbox" class="form-check-input me-2" name="status[]" value="Super Sub" >Super Sub
+                                            </label>
+                                        </li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                    
+                    <div class="ps-field">
+                        <label for="f-u23">U23</label>
+                        <select name="u23" id="f-u23" class="form-select ps-control">
+                            <option value="">All</option>
+                            <option value="Yes" >Yes</option>
+                            <option value="No" >No</option>
+                        </select>
+                    </div>
+                    <div class="ps-field">
+                        <label for="f-classic">Eligibility</label>
+                        <select name="is_classic" id="f-classic" class="form-select ps-control">
+                            <option value="">All</option>
+                            <option value="Classic" >Classic</option>
+                            <option value="In Season" >In Season</option>
+                        </select>
+                    </div>
+                    <div class="ps-field">
+                        <label for="f-rarity">Rarity</label>
+                        <select name="rarity" id="f-rarity" class="form-select ps-control">
+                            <option value="limited" selected>Limited</option>
+                            <option value="rare" >Rare</option>
+                            <option value="super_rare" >Super rare</option>
+                            <option value="unique" >Unique</option>
+                        </select>
+                    </div>
+                    <div class="ps-field">
+                        <label for="f-price-type">Price type</label>
+                        <select name="price_type" id="f-price-type" class="form-select ps-control">
+                            <option value="">Default</option>
+                            <option value="last_sales" >Last sales</option>
+                            <option value="floor" >Floor</option>
+                        </select>
+                    </div>
+                    <div class="ps-field">
+                        <label for="f-home-away">Home / Away</label>
+                        <select name="home_away" id="f-home-away" class="form-select ps-control">
+                            <option value="" selected>All</option>
+                            <option value="🏠" >Home</option>
+                            <option value="✈️" >Away</option>
+                        </select>
+                    </div>
+                                    </div>
+
+                <!-- Filtres chiffrés : une ligne par donnée, appliqués avec Entrée ou « Apply » -->
+                <div class="ps-groups">
+                                                                    <details class="ps-group" open data-active="0">
+                            <summary>
+                                Player info
+                                                            </summary>
+                                                                                            <div class="ps-range ">
+                                    <label for="f-price-min" title="Estimated price of the card">Price (€)</label>
+                                    <input type="number" id="f-price-min" name="price-min" placeholder="min" value="" class="form-control ps-control"  step="any"  aria-label="Price (€) minimum">
+                                    <span class="ps-range-sep">–</span>
+                                    <input type="number" name="price-max" placeholder="max" value="" class="form-control ps-control"  step="any"  aria-label="Price (€) maximum">
+                                </div>
+                                                                                            <div class="ps-range ">
+                                    <label for="f-age-min" title="Player age">Age</label>
+                                    <input type="number" id="f-age-min" name="age-min" placeholder="min" value="" class="form-control ps-control"  step="any"  aria-label="Age minimum">
+                                    <span class="ps-range-sep">–</span>
+                                    <input type="number" name="age-max" placeholder="max" value="" class="form-control ps-control"  step="any"  aria-label="Age maximum">
+                                </div>
+                                                                                            <div class="ps-range ">
+                                    <label for="f-p_70-min" title="% of scores of at least 70 in the last 10 matches played">70+ (%)</label>
+                                    <input type="number" id="f-p_70-min" name="p_70-min" placeholder="min" value="" class="form-control ps-control"  step="any"  aria-label="70+ (%) minimum">
+                                    <span class="ps-range-sep">–</span>
+                                    <input type="number" name="p_70-max" placeholder="max" value="" class="form-control ps-control"  step="any"  aria-label="70+ (%) maximum">
+                                </div>
+                                                                                            <div class="ps-range ">
+                                    <label for="f-aa_90-min" title="All Around per 90 minutes">AA/90</label>
+                                    <input type="number" id="f-aa_90-min" name="aa_90-min" placeholder="min" value="" class="form-control ps-control"  step="any"  aria-label="AA/90 minimum">
+                                    <span class="ps-range-sep">–</span>
+                                    <input type="number" name="aa_90-max" placeholder="max" value="" class="form-control ps-control"  step="any"  aria-label="AA/90 maximum">
+                                </div>
+                                                    </details>
+                                                                    <details class="ps-group" open data-active="0">
+                            <summary>
+                                Last 5 games
+                                                            </summary>
+                                                                                            <div class="ps-range ">
+                                    <label for="f-l5-min" title="Average of the last 5 scores">L5</label>
+                                    <input type="number" id="f-l5-min" name="l5-min" placeholder="min" value="" class="form-control ps-control"  step="any"  aria-label="L5 minimum">
+                                    <span class="ps-range-sep">–</span>
+                                    <input type="number" name="l5-max" placeholder="max" value="" class="form-control ps-control"  step="any"  aria-label="L5 maximum">
+                                </div>
+                                                                                            <div class="ps-range ">
+                                    <label for="f-ds5-min" title="Average of the last 5 Decisive scores">DS5</label>
+                                    <input type="number" id="f-ds5-min" name="ds5-min" placeholder="min" value="" class="form-control ps-control"  step="any"  aria-label="DS5 minimum">
+                                    <span class="ps-range-sep">–</span>
+                                    <input type="number" name="ds5-max" placeholder="max" value="" class="form-control ps-control"  step="any"  aria-label="DS5 maximum">
+                                </div>
+                                                                                            <div class="ps-range ">
+                                    <label for="f-aa5-min" title="Average of the last 5 All Around scores">AA5</label>
+                                    <input type="number" id="f-aa5-min" name="aa5-min" placeholder="min" value="" class="form-control ps-control"  step="any"  aria-label="AA5 minimum">
+                                    <span class="ps-range-sep">–</span>
+                                    <input type="number" name="aa5-max" placeholder="max" value="" class="form-control ps-control"  step="any"  aria-label="AA5 maximum">
+                                </div>
+                                                                                            <div class="ps-range ">
+                                    <label for="f-l5_percent-min" title="% of the last 5 matches played">Played (%)</label>
+                                    <input type="number" id="f-l5_percent-min" name="l5_percent-min" placeholder="min" value="" class="form-control ps-control"  step="any"  aria-label="Played (%) minimum">
+                                    <span class="ps-range-sep">–</span>
+                                    <input type="number" name="l5_percent-max" placeholder="max" value="" class="form-control ps-control"  step="any"  aria-label="Played (%) maximum">
+                                </div>
+                                                    </details>
+                                                                    <details class="ps-group" open data-active="0">
+                            <summary>
+                                Last 10 games
+                                                            </summary>
+                                                                                            <div class="ps-range ">
+                                    <label for="f-l10-min" title="Average of the last 10 scores">L10</label>
+                                    <input type="number" id="f-l10-min" name="l10-min" placeholder="min" value="" class="form-control ps-control"  step="any"  aria-label="L10 minimum">
+                                    <span class="ps-range-sep">–</span>
+                                    <input type="number" name="l10-max" placeholder="max" value="" class="form-control ps-control"  step="any"  aria-label="L10 maximum">
+                                </div>
+                                                                                            <div class="ps-range ">
+                                    <label for="f-ds10-min" title="Average of the last 10 Decisive scores">DS10</label>
+                                    <input type="number" id="f-ds10-min" name="ds10-min" placeholder="min" value="" class="form-control ps-control"  step="any"  aria-label="DS10 minimum">
+                                    <span class="ps-range-sep">–</span>
+                                    <input type="number" name="ds10-max" placeholder="max" value="" class="form-control ps-control"  step="any"  aria-label="DS10 maximum">
+                                </div>
+                                                                                            <div class="ps-range ">
+                                    <label for="f-aa10-min" title="Average of the last 10 All Around scores">AA10</label>
+                                    <input type="number" id="f-aa10-min" name="aa10-min" placeholder="min" value="" class="form-control ps-control"  step="any"  aria-label="AA10 minimum">
+                                    <span class="ps-range-sep">–</span>
+                                    <input type="number" name="aa10-max" placeholder="max" value="" class="form-control ps-control"  step="any"  aria-label="AA10 maximum">
+                                </div>
+                                                                                            <div class="ps-range ">
+                                    <label for="f-l10_percent-min" title="% of the last 10 matches played">Played (%)</label>
+                                    <input type="number" id="f-l10_percent-min" name="l10_percent-min" placeholder="min" value="" class="form-control ps-control"  step="any"  aria-label="Played (%) minimum">
+                                    <span class="ps-range-sep">–</span>
+                                    <input type="number" name="l10_percent-max" placeholder="max" value="" class="form-control ps-control"  step="any"  aria-label="Played (%) maximum">
+                                </div>
+                                                    </details>
+                                                                    <details class="ps-group" open data-active="0">
+                            <summary>
+                                Last 40 games
+                                                            </summary>
+                                                                                            <div class="ps-range ">
+                                    <label for="f-l40-min" title="Average of the last 40 scores">L40</label>
+                                    <input type="number" id="f-l40-min" name="l40-min" placeholder="min" value="" class="form-control ps-control"  step="any"  aria-label="L40 minimum">
+                                    <span class="ps-range-sep">–</span>
+                                    <input type="number" name="l40-max" placeholder="max" value="" class="form-control ps-control"  step="any"  aria-label="L40 maximum">
+                                </div>
+                                                                                            <div class="ps-range ">
+                                    <label for="f-ds40-min" title="Average of the last 40 Decisive scores">DS40</label>
+                                    <input type="number" id="f-ds40-min" name="ds40-min" placeholder="min" value="" class="form-control ps-control"  step="any"  aria-label="DS40 minimum">
+                                    <span class="ps-range-sep">–</span>
+                                    <input type="number" name="ds40-max" placeholder="max" value="" class="form-control ps-control"  step="any"  aria-label="DS40 maximum">
+                                </div>
+                                                                                            <div class="ps-range ">
+                                    <label for="f-aa40-min" title="Average of the last 40 All Around scores">AA40</label>
+                                    <input type="number" id="f-aa40-min" name="aa40-min" placeholder="min" value="" class="form-control ps-control"  step="any"  aria-label="AA40 minimum">
+                                    <span class="ps-range-sep">–</span>
+                                    <input type="number" name="aa40-max" placeholder="max" value="" class="form-control ps-control"  step="any"  aria-label="AA40 maximum">
+                                </div>
+                                                                                            <div class="ps-range ">
+                                    <label for="f-l40_percent-min" title="% of the last 40 matches played">Played (%)</label>
+                                    <input type="number" id="f-l40_percent-min" name="l40_percent-min" placeholder="min" value="" class="form-control ps-control"  step="any"  aria-label="Played (%) minimum">
+                                    <span class="ps-range-sep">–</span>
+                                    <input type="number" name="l40_percent-max" placeholder="max" value="" class="form-control ps-control"  step="any"  aria-label="Played (%) maximum">
+                                </div>
+                                                    </details>
+                                                                    <details class="ps-group" open data-active="0">
+                            <summary>
+                                Probabilities
+                                                            </summary>
+                                                                                            <div class="ps-range ">
+                                    <label for="f-starter-min" title="% of being a starter according to expert predictions">Starter (%)</label>
+                                    <input type="number" id="f-starter-min" name="starter-min" placeholder="min" value="" class="form-control ps-control"  step="any"  aria-label="Starter (%) minimum">
+                                    <span class="ps-range-sep">–</span>
+                                    <input type="number" name="starter-max" placeholder="max" value="" class="form-control ps-control"  step="any"  aria-label="Starter (%) maximum">
+                                </div>
+                                                                                            <div class="ps-range ">
+                                    <label for="f-ps-min" title="Predicted Player Score">PS</label>
+                                    <input type="number" id="f-ps-min" name="ps-min" placeholder="min" value="" class="form-control ps-control"  step="any"  aria-label="PS minimum">
+                                    <span class="ps-range-sep">–</span>
+                                    <input type="number" name="ps-max" placeholder="max" value="" class="form-control ps-control"  step="any"  aria-label="PS maximum">
+                                </div>
+                                                                                            <div class="ps-range ">
+                                    <label for="f-win-min" title="% of winning according to Opta">Win (%)</label>
+                                    <input type="number" id="f-win-min" name="win-min" placeholder="min" value="" class="form-control ps-control"  step="any"  aria-label="Win (%) minimum">
+                                    <span class="ps-range-sep">–</span>
+                                    <input type="number" name="win-max" placeholder="max" value="" class="form-control ps-control"  step="any"  aria-label="Win (%) maximum">
+                                </div>
+                                                                                            <div class="ps-range ">
+                                    <label for="f-cs-min" title="% of keeping a clean sheet according to Opta">CS (%)</label>
+                                    <input type="number" id="f-cs-min" name="cs-min" placeholder="min" value="" class="form-control ps-control"  step="any"  aria-label="CS (%) minimum">
+                                    <span class="ps-range-sep">–</span>
+                                    <input type="number" name="cs-max" placeholder="max" value="" class="form-control ps-control"  step="any"  aria-label="CS (%) maximum">
+                                </div>
+                                                                                            <div class="ps-range ">
+                                    <label for="f-three_gs-min" title="% of scoring 3 goals according to Opta">3GS (%)</label>
+                                    <input type="number" id="f-three_gs-min" name="three_gs-min" placeholder="min" value="" class="form-control ps-control"  step="any"  aria-label="3GS (%) minimum">
+                                    <span class="ps-range-sep">–</span>
+                                    <input type="number" name="three_gs-max" placeholder="max" value="" class="form-control ps-control"  step="any"  aria-label="3GS (%) maximum">
+                                </div>
+                                                    </details>
+                                    </div>
+
+                <!-- Actions -->
+                <div class="ps-panel-actions">
+                    <div class="ps-panel-actions-left">
+                        <button type="button" id="reset-filter" class="btn ps-btn"><i class="fas fa-undo"></i> Reset</button>
+                                                                                    <button type="button" id="updateCardsBtn" class="btn ps-btn ps-sync" data-label="Update my cards" title="Update my cards">
+                                    <i class="fas fa-sync-alt"></i>
+                                </button>
+                            
+                                                                                        <button type="button" id="asyncUpdateSetCardsBtn_set1" class="btn ps-btn ps-sync ps-sync-set" data-label="Update my Divination"
+                                         title="Update My Divination" >
+                                    <i class="fas fa-sync-alt"></i>
+                                </button>
+                                                                        </div>
+                    <div class="ps-panel-actions-right">
+                        <span class="ps-hint" id="ps-apply-hint">Press Enter or Apply to filter</span>
+                        <button type="submit" id="ps-apply" class="btn ps-btn ps-btn-primary"><i class="fas fa-check"></i> Apply</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+    .ps-table-card {
+        --ps-surface: rgba(10, 10, 12, 0.58);
+        --ps-line: rgba(255, 255, 255, 0.08);
+        --ps-band: rgba(255, 255, 255, 0.035);
+        --ps-tmuted: rgba(255, 255, 255, 0.62);
+        --ps-tfaint: rgba(255, 255, 255, 0.4);
+        background: var(--ps-surface) !important; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+        border: 1px solid rgba(255, 255, 255, 0.1) !important; border-radius: 0 0 14px 14px !important; overflow: hidden; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25) !important;
+    }
+    .ps-table {
+        --bs-table-bg: transparent; --bs-table-color: #fff; --bs-table-striped-bg: transparent; --bs-table-hover-bg: rgba(255, 255, 255, 0.07); --bs-table-hover-color: #fff;
+        font-family: 'Inter', sans-serif; margin: 0; color: #fff; font-variant-numeric: tabular-nums;
+    }
+    .ps-table th, .ps-table td { text-align: center; vertical-align: middle; white-space: nowrap; border: 0; }
+    .ps-table th:first-child, .ps-table td:first-child { text-align: left; padding-left: 12px; }
+    .ps-table thead th { background: transparent; color: var(--ps-tmuted); font-size: 11.5px; font-weight: 600; padding: 10px 6px 9px; border-bottom: 1px solid rgba(255, 255, 255, 0.18); }
+    .ps-table > tbody > tr > td { padding: 4px 6px; font-size: 14px; height: 52px; border-top: 1px solid var(--ps-line); }
+    .ps-table tbody tr:first-child td { border-top: 0; }
+    /* Retours : la règle globale « .table tbody tr { #0a3a6b } » (navbar) est neutralisée ici : fond noir translucide, seule la couleur de fond choisie colore la page */
+    .ps-table.table > tbody > tr { background-color: transparent !important; }
+    /* Retours : survol neutre (la règle globale du site met un bleu vif #105a9e) */
+    .ps-table.table-hover > tbody > tr:hover > * { background-color: rgba(255, 255, 255, 0.06) !important; }
+    /* Retours : en-têtes toujours visibles. La page défile normalement ; la ligne d'en-têtes est décalée en JS
+       pour rester juste sous la barre de filtres collante (compatible avec le défilement horizontal du tableau) */
+    .ps-table thead th { position: relative; z-index: 2; background: rgba(22, 22, 25, 0.97) !important; will-change: transform; }
+    .ps-table thead.is-stuck th { box-shadow: 0 1px 0 rgba(255, 255, 255, 0.18), 0 8px 12px -8px rgba(0, 0, 0, 0.7); }
+    .ps-table-card .table-responsive::-webkit-scrollbar { width: 9px; height: 9px; }
+    .ps-table-card .table-responsive::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.2); border-radius: 5px; }
+    .ps-table-card .table-responsive::-webkit-scrollbar-track { background: transparent; }
+    .ps-table .ps-band { background: var(--ps-band); }
+    .ps-table .ps-sorted { background: rgba(240, 154, 26, 0.07); }
+    .ps-table .ps-sort { color: var(--ps-tmuted); text-decoration: none; }
+    .ps-table .ps-sort:hover, .ps-table .ps-sort.on { color: #fff; }
+    .ps-table .ps-sort i { font-size: 9px; margin-left: 2px; opacity: 0.4; }
+    .ps-table .ps-sort.on i { opacity: 1; color: #f09a1a; }
+    .ps-table .ps-sep { color: var(--ps-tfaint); margin: 0 3px; }
+    .ps-table .ps-empty { color: var(--ps-tfaint); }
+    .ps-table .ps-lock { display: block; font-size: 9.5px; color: #ffc107; text-decoration: none; line-height: 1; margin-top: 2px; }
+
+    /* Joueur : photo, nom, une pastille par poste avec ses versions */
+    .ps-table .ps-player { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: #fff; max-width: 210px; }
+    /* Retours : fond de photo plus foncé (mais distinct du tableau) et zoom sur les 2/3 du haut (portrait : tête en haut, buste en bas) */
+    .ps-table .ps-player-img { height: 46px; width: 46px; border-radius: 6px; flex-shrink: 0; overflow: hidden; display: block;
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.24), rgba(255, 255, 255, 0.1)); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08); }
+    .ps-table .ps-player-img img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; transform: translateY(14%) scale(1.45); transform-origin: 50% 0; /* Retours : décalée vers le bas, la tête touchait le haut */ display: block; }
+    .ps-table .ps-name-row { display: flex; align-items: center; gap: 5px; min-width: 0; }
+    .ps-table .ps-flag { flex-shrink: 0; display: inline-flex; cursor: help; }
+    .ps-table .ps-flag svg { display: block; }
+    .ps-table .ps-player-name { display: block; max-width: 150px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13.5px; font-weight: 600; line-height: 1.15; }
+    .ps-table .ps-pos { display: flex; gap: 3px; margin-top: 4px; align-items: center; }
+    /* Retours : plus d'encadré blanc, un fond plus clair suffit à faire ressortir le poste affiché */
+    .ps-table .ps-pill { display: inline-flex; align-items: center; gap: 2px; border: 0; border-radius: 4px; padding: 2px 2px 2px 5px; font-size: 9.5px; font-weight: 700; line-height: 1.3; color: rgba(255, 255, 255, 0.7); background: rgba(255, 255, 255, 0.06); }
+    .ps-table .ps-pill.on { color: #fff; background: rgba(255, 255, 255, 0.17); }
+    /* Retours : poste dont la version est exclue par le filtre IS / CL : barré en rouge */
+    .ps-table .ps-pill.ko { color: #ff8a8a; background: rgba(214, 26, 14, 0.2); text-decoration: line-through; text-decoration-color: #ff5a4e; text-decoration-thickness: 2px; box-shadow: inset 0 0 0 1px rgba(255, 90, 78, 0.55); }
+    .ps-table .ps-v.off { opacity: 0.3; } /* version exclue par le filtre, dans un poste encore valable */
+    .ps-table .ps-pill.ko .ps-v { opacity: 0.55; }
+    .ps-table .ps-v { display: inline-block; font-size: 8.5px; font-weight: 700; line-height: 1; padding: 2px 3px; border-radius: 3px; }
+    .ps-table .ps-v.is { background: #2f8fdd; color: #fff; }
+    .ps-table .ps-v.cl { background: #c9a23a; color: #1b1b1b; }
+    .ps-table .ps-rate { font-size: 10px; color: var(--ps-tmuted); margin-left: 2px; }
+
+    /* Blocs de score (PS, L5, L10, L40) : un carré coloré, puis une barre de même largeur colorée selon le %
+       (même échelle que Win) et le % en dessous : tout est aligné d'une colonne à l'autre */
+    .ps-table .ps-score { display: inline-flex; flex-direction: column; align-items: center; width: 38px; }
+    .ps-table .ps-score-val { width: 38px; height: 32px; display: flex; align-items: center; justify-content: center; border-radius: 6px; font-size: 15px; font-weight: 700; color: #fff; }
+    .ps-table .ps-bar { width: 38px; height: 4px; margin-top: 3px; border-radius: 2px; background: rgba(255, 255, 255, 0.15); overflow: hidden; }
+    .ps-table .ps-bar i { display: block; height: 100%; border-radius: 2px; }
+    .ps-table .ps-score-pct { font-size: 9.5px; line-height: 1; margin-top: 2px; color: var(--ps-tmuted); }
+    .ps-table .ps-lda { display: inline-flex; align-items: center; gap: 5px; }
+    .ps-table .ps-dsaa { display: flex; flex-direction: column; gap: 2px; font-size: 12px; line-height: 1.2; text-align: left; width: 42px; /* Retours : largeur fixe, les carrés restent alignés même avec 0 */ }
+    .ps-table .ps-dsaa b { color: var(--ps-tfaint); font-weight: 500; font-size: 9px; margin-right: 2px; }
+    /* Pourcentages (Starter, 70+, Win, CS, 3GS) : carrés de la même taille que les blocs de score */
+    .ps-table .ps-soft { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 36px; border-radius: 6px; font-weight: 700; font-size: 14px; border: 1px solid; }
+    .ps-table .ps-soft small { font-size: 9px; font-weight: 600; margin-left: 1px; opacity: 0.85; }
+    .ps-table .ps-odds { display: inline-flex; gap: 4px; }
+    .ps-table .ps-starter { display: inline-flex; flex-direction: column; align-items: center; gap: 2px; }
+    .ps-table .ps-starter .ps-soft { height: 30px; }
+    .ps-table .ps-soft-none { color: var(--ps-tfaint); border-color: rgba(255, 255, 255, 0.18); background: rgba(255, 255, 255, 0.04); }
+    .ps-table .ps-status-txt { font-size: 10.5px; font-weight: 700; line-height: 1.1; white-space: nowrap; }
+    .ps-table .ps-status { display: inline-flex; align-items: center; justify-content: center; min-width: 76px; height: 36px; padding: 0 8px; font-size: 12.5px; font-weight: 700; border-radius: 6px; border: 1px solid currentColor; line-height: 1.1; white-space: normal; max-width: 92px; }
+
+    .ps-table .ps-age { display: inline-flex; align-items: center; gap: 7px; /* Retours : plus d'espace entre l'âge et U23 */ }
+    .ps-table .ps-u23 { height: 20px; }
+    .ps-table .ps-price { display: inline-flex; flex-direction: column; gap: 4px; font-size: 12.5px; line-height: 1.15; align-items: flex-end; }
+    .ps-table .ps-price .ps-v { margin-right: 4px; }
+    .ps-table .ps-price .dim { opacity: 0.45; }
+
+    /* Match : logo, lettre H (domicile, pleine) ou A (extérieur, contour), logo adverse */
+    .ps-table .ps-match { display: inline-flex; align-items: center; gap: 10px; }
+    .ps-table .ps-match img { width: 30px; height: 30px; object-fit: contain; }
+    .ps-table .ps-ha { font-size: 10.5px; font-weight: 700; width: 18px; height: 18px; border-radius: 4px; display: inline-flex; align-items: center; justify-content: center; }
+    .ps-table .ps-ha.h { background: #fff; color: #0b2545; }
+    .ps-table .ps-ha.a { border: 1px solid rgba(255, 255, 255, 0.55); color: #fff; }
+
+    /* Écran étroit : la colonne Joueur reste visible pendant le défilement horizontal */
+    @media (max-width: 1399.98px) {
+        .ps-table th:first-child, .ps-table td:first-child { position: sticky; left: 0; z-index: 1; background: rgba(18, 18, 20, 0.95); }
+        .ps-table thead th:first-child { position: sticky; z-index: 3; background: rgba(22, 22, 25, 0.99) !important; }
+    }
+    /* Mobile : colonne Joueur plus étroite (photo 24 px, nom tronqué plus tôt) */
+    @media (max-width: 575.98px) {
+        .ps-table th:first-child, .ps-table td:first-child { padding-left: 8px; }
+        .ps-table .ps-player { gap: 6px; max-width: 150px; }
+        .ps-table .ps-player-img { width: 34px; height: 34px; }
+        .ps-table .ps-player-name { max-width: 112px; font-size: 12px; }
+        .ps-table .ps-pos { flex-wrap: wrap; }
+    }
+</style>
+<div class="card ps-table-card">
+    <div class="card-body p-0">
+        <div class="table-responsive">
+            <table class="table table-hover ps-table">
+                <thead>
+                    <tr>
+                        <th><a href="https://sorarescore.github.io/website-test/player-stats.html?gameweek=40&amp;filter_submitted=1&amp;page=1&amp;sort_column=name&amp;sort_direction=asc" class="ps-sort" title="Player name">Player<i class="fas fa-sort"></i></a></th>
+                                                    <th class=" ps-sorted"><a href="https://sorarescore.github.io/website-test/player-stats.html?gameweek=40&amp;filter_submitted=1&amp;page=1&amp;sort_column=ps&amp;sort_direction=asc" class="ps-sort on" title="Predicted Player Score">PS<i class="fas fa-sort-down"></i></a></th>
+                                                <th class=""><a href="https://sorarescore.github.io/website-test/player-stats.html?gameweek=40&amp;filter_submitted=1&amp;page=1&amp;sort_column=age&amp;sort_direction=asc" class="ps-sort" title="Player age">Age<i class="fas fa-sort"></i></a></th>
+                        <th class=""><a href="https://sorarescore.github.io/website-test/player-stats.html?gameweek=40&amp;filter_submitted=1&amp;page=1&amp;sort_column=price&amp;sort_direction=asc" class="ps-sort" title="Estimated price of the card, per version">Price<i class="fas fa-sort"></i></a></th>
+                                                <th class="ps-band"><a href="https://sorarescore.github.io/website-test/player-stats.html?gameweek=40&amp;filter_submitted=1&amp;page=1&amp;sort_column=starter&amp;sort_direction=asc" class="ps-sort" title="% of being a starter according to expert predictions">Starter<i class="fas fa-sort"></i></a><span class="ps-sep">·</span><a href="https://sorarescore.github.io/website-test/player-stats.html?gameweek=40&amp;filter_submitted=1&amp;page=1&amp;sort_column=status&amp;sort_direction=asc" class="ps-sort" title="Season status">Status<i class="fas fa-sort"></i></a></th>
+                                                    <th class=""><a href="https://sorarescore.github.io/website-test/player-stats.html?gameweek=40&amp;filter_submitted=1&amp;page=1&amp;sort_column=l5&amp;sort_direction=asc" class="ps-sort" title="Average of the last 5 scores">L5<i class="fas fa-sort"></i></a><span class="ps-sep">·</span><a href="https://sorarescore.github.io/website-test/player-stats.html?gameweek=40&amp;filter_submitted=1&amp;page=1&amp;sort_column=ds5&amp;sort_direction=asc" class="ps-sort" title="Average of the last 5 Decisive scores">DS5<i class="fas fa-sort"></i></a><span class="ps-sep">·</span><a href="https://sorarescore.github.io/website-test/player-stats.html?gameweek=40&amp;filter_submitted=1&amp;page=1&amp;sort_column=aa5&amp;sort_direction=asc" class="ps-sort" title="Average of the last 5 All Around scores">AA5<i class="fas fa-sort"></i></a></th>
+                                                    <th class=""><a href="https://sorarescore.github.io/website-test/player-stats.html?gameweek=40&amp;filter_submitted=1&amp;page=1&amp;sort_column=l10&amp;sort_direction=asc" class="ps-sort" title="Average of the last 10 scores">L10<i class="fas fa-sort"></i></a><span class="ps-sep">·</span><a href="https://sorarescore.github.io/website-test/player-stats.html?gameweek=40&amp;filter_submitted=1&amp;page=1&amp;sort_column=ds10&amp;sort_direction=asc" class="ps-sort" title="Average of the last 10 Decisive scores">DS10<i class="fas fa-sort"></i></a><span class="ps-sep">·</span><a href="https://sorarescore.github.io/website-test/player-stats.html?gameweek=40&amp;filter_submitted=1&amp;page=1&amp;sort_column=aa10&amp;sort_direction=asc" class="ps-sort" title="Average of the last 10 All Around scores">AA10<i class="fas fa-sort"></i></a></th>
+                                                    <th class=""><a href="https://sorarescore.github.io/website-test/player-stats.html?gameweek=40&amp;filter_submitted=1&amp;page=1&amp;sort_column=l40&amp;sort_direction=asc" class="ps-sort" title="Average of the last 40 scores">L40<i class="fas fa-sort"></i></a><span class="ps-sep">·</span><a href="https://sorarescore.github.io/website-test/player-stats.html?gameweek=40&amp;filter_submitted=1&amp;page=1&amp;sort_column=ds40&amp;sort_direction=asc" class="ps-sort" title="Average of the last 40 Decisive scores">DS40<i class="fas fa-sort"></i></a><span class="ps-sep">·</span><a href="https://sorarescore.github.io/website-test/player-stats.html?gameweek=40&amp;filter_submitted=1&amp;page=1&amp;sort_column=aa40&amp;sort_direction=asc" class="ps-sort" title="Average of the last 40 All Around scores">AA40<i class="fas fa-sort"></i></a></th>
+                                                <th class=""><a href="https://sorarescore.github.io/website-test/player-stats.html?gameweek=40&amp;filter_submitted=1&amp;page=1&amp;sort_column=p_70&amp;sort_direction=asc" class="ps-sort" title="% of scores of at least 70 in the last 10 matches in which the player played">70+<i class="fas fa-sort"></i></a></th>
+                        <th class=""><a href="https://sorarescore.github.io/website-test/player-stats.html?gameweek=40&amp;filter_submitted=1&amp;page=1&amp;sort_column=aa_90&amp;sort_direction=asc" class="ps-sort" title="All Around per 90 minutes">AA/90<i class="fas fa-sort"></i></a></th>
+                                                    <th class="ps-band"><a href="https://sorarescore.github.io/website-test/player-stats.html?gameweek=40&amp;filter_submitted=1&amp;page=1&amp;sort_column=team&amp;sort_direction=asc" class="ps-sort" title="Player team, H = home / A = away, opponent">Match<i class="fas fa-sort"></i></a></th>
+                                                <th class="ps-band"><a href="https://sorarescore.github.io/website-test/player-stats.html?gameweek=40&amp;filter_submitted=1&amp;page=1&amp;sort_column=win&amp;sort_direction=asc" class="ps-sort" title="% of winning according to Opta">Win<i class="fas fa-sort"></i></a><span class="ps-sep">·</span><a href="https://sorarescore.github.io/website-test/player-stats.html?gameweek=40&amp;filter_submitted=1&amp;page=1&amp;sort_column=cs&amp;sort_direction=asc" class="ps-sort" title="% of keeping a clean sheet according to Opta">CS<i class="fas fa-sort"></i></a><span class="ps-sep">·</span><a href="https://sorarescore.github.io/website-test/player-stats.html?gameweek=40&amp;filter_submitted=1&amp;page=1&amp;sort_column=three_gs&amp;sort_direction=asc" class="ps-sort" title="% of scoring 3 goals according to Opta">3GS<i class="fas fa-sort"></i></a></th>
+                                            </tr>
+                </thead>
+                <tbody>
+                                                                    <tr>
+                            <td>
+                                <a href="https://sorarescore.github.io/website-test/player/lewis-dunk.html" target="_blank" class="ps-player">
+                                    <span class="ps-player-img"><img src="https://assets.sorare.com/playerpicture/efb38b9f-c850-4ca5-ac90-1d161c0c420f/picture/squared-bf616b45e76ab4c7f87364aa9ff8e8e2.png" alt="L. DUNK" loading="lazy"></span>
+                                    <span style="min-width: 0;">
+                                        <span class="ps-name-row">
+                                            <span class="ps-player-name" title="L. DUNK">L. DUNK</span>
+                                            <span class="ps-flag" title="Injured · Hip Injury · Expected return: 27/12/26" aria-label="Injured · Hip Injury · Expected return: 27/12/26"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><rect x="0.5" y="0.5" width="15" height="15" rx="4" fill="#fff" stroke="#e5383b"/><path d="M6.6 3.2h2.8v3.4h3.4v2.8H9.4v3.4H6.6V9.4H3.2V6.6h3.4z" fill="#e5383b"/></svg></span>
+                                            
+                                        </span>
+                                        <span class="ps-pos">
+                                                                                            <span class="ps-pill on"
+                                                      title="Defender — In Season, Classic">DEF<span class="ps-v is">IS</span><span class="ps-v cl">CL</span></span>
+                                                                                                                                </span>
+                                    </span>
+                                </a>
+                            </td>
+                                                            <td class="ps-key ps-sorted"><span class="ps-score" title="Predicted score · 75% reliability (amount of input data)"><span class="ps-score-val" style="background-color: #B0C724;">57</span><span class="ps-bar"><i style="width: 75%; background-color: #01a64b;"></i></span><span class="ps-score-pct">75%</span></span></td>
+                                                        <td class="">
+                                <span class="ps-age">
+                                    35
+                                                                    </span>
+                            </td>
+                            <td class="">
+                                                                    <span class="ps-price">
+                                                                                                                                    <span class=""><span class="ps-v is">IS</span>1,70&nbsp;€</span>
+                                                                                                                                                                                <span class=""><span class="ps-v cl">CL</span>0,50&nbsp;€</span>
+                                                                                                                        </span>
+                                                            </td>
+                                                                                    <td class="ps-band">
+                                
+                                <span class="ps-starter">
+                                                                            <span class="ps-soft ps-soft-none" title="No starter prediction yet">–</span>
+                                                                        <span class="ps-status-txt" style="color: #ff5a4e;" title="Season status">Not Playing</span>
+                                </span>
+                            </td>
+                                                                                            <td class="col-L5">
+                                    <div class="ps-lda" title="Decisive 0 + All Around 0 · 0% of matches played">
+                                        <span class="ps-score"><span class="ps-score-val" style="background-color: #D61A0E;">0</span><span class="ps-bar"><i style="width: 0%; background-color: #D61A0E;"></i></span><span class="ps-score-pct">0%</span></span>
+                                        <div class="ps-dsaa">
+                                            <span><b>DS</b>0</span>
+                                            <span><b>AA</b>0</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                                                                            <td class="col-L10">
+                                    <div class="ps-lda" title="Decisive 40 + All Around 23 · 40% of matches played">
+                                        <span class="ps-score"><span class="ps-score-val" style="background-color: #24C791;">63</span><span class="ps-bar"><i style="width: 40%; background-color: #EFD01D;"></i></span><span class="ps-score-pct">40%</span></span>
+                                        <div class="ps-dsaa">
+                                            <span><b>DS</b>40</span>
+                                            <span><b>AA</b>23</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                                                                            <td class="col-L40">
+                                    <div class="ps-lda" title="Decisive 38 + All Around 19 · 68% of matches played">
+                                        <span class="ps-score"><span class="ps-score-val" style="background-color: #B0C724;">57</span><span class="ps-bar"><i style="width: 68.00%; background-color: #24C791;"></i></span><span class="ps-score-pct">68%</span></span>
+                                        <div class="ps-dsaa">
+                                            <span><b>DS</b>38</span>
+                                            <span><b>AA</b>19</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                                        <td class=""><span class="ps-soft" style="color: color-mix(in srgb, #F09A1A 70%, #fff); background-color: #F09A1A2e; border-color: #F09A1A80;">26<small>%</small></span></td>
+                            <td class="">21,4</td>
+                            <td class="ps-band">
+                                <span class="ps-match">
+                                                                            <a href="https://sorarescore.github.io/website-test/team/brighton-hove-albion-brighton-east-sussex.html" target="_blank" title="Brighton &amp; Hove Albion - 3rd"><img src="https://assets.sorare.com/team/26264b59-9eaf-4aab-b007-23a615b3775d/picture/low_res-801b76708e11af33c7c47b5ed036cb58.png" alt="Brighton &amp; Hove Albion - 3rd"></a>
+                                                                                                                                                                                                    <span class="ps-ha a" title="Away vs Panathinaikos FC – Sat 19 Dec, 22:00">A</span>
+                                                                                                                            <a href="#" data-page-absente="/team/panathinaikos-athina-athens" target="_blank" title="Panathinaikos FC"><img src="https://sorare.com/assets/shield_none-jsHimlz8.webp" alt="Panathinaikos FC"></a>
+                                                                                                            </span>
+                            </td>
+                            <td class="ps-band">
+                                <span class="ps-odds"><span class="ps-soft" title="Win" style="color: color-mix(in srgb, #B0C724 70%, #fff); background-color: #B0C7242e; border-color: #B0C72480;">50<small>%</small></span><span class="ps-soft" title="Clean sheet" style="color: color-mix(in srgb, #B0C724 70%, #fff); background-color: #B0C7242e; border-color: #B0C72480;">38<small>%</small></span><span class="ps-soft" title="3 goals scored" style="color: color-mix(in srgb, #B0C724 70%, #fff); background-color: #B0C7242e; border-color: #B0C72480;">29<small>%</small></span></span>
+                            </td>
+                                                    </tr>
+                                                                    <tr>
+                            <td>
+                                <a href="https://sorarescore.github.io/website-test/player/andelo-sutalo.html" target="_blank" class="ps-player">
+                                    <span class="ps-player-img"><img src="https://assets.sorare.com/playerpicture/d2b56419-b4ea-460b-b673-5ff1b04fca23/picture/squared-074d995b00de2da80cf46b079a581594.png" alt="A. ŠUTALO" loading="lazy"></span>
+                                    <span style="min-width: 0;">
+                                        <span class="ps-name-row">
+                                            <span class="ps-player-name" title="A. ŠUTALO">A. ŠUTALO</span>
+                                            
+                                            
+                                        </span>
+                                        <span class="ps-pos">
+                                                                                            <span class="ps-pill on"
+                                                      title="Midfielder — In Season">MID<span class="ps-v is">IS</span></span>
+                                                                                                                                </span>
+                                    </span>
+                                </a>
+                            </td>
+                                                            <td class="ps-key ps-sorted"><span class="ps-score" title="Predicted score · 85% reliability (amount of input data)"><span class="ps-score-val" style="background-color: #EFD01D;">38</span><span class="ps-bar"><i style="width: 85%; background-color: #01a64b;"></i></span><span class="ps-score-pct">85%</span></span></td>
+                                                        <td class="">
+                                <span class="ps-age">
+                                    19
+                                                                            <img src="https://sorarescore.github.io/website-test/images/u23.png" class="ps-u23" alt="U23" title="Under 23">
+                                                                    </span>
+                            </td>
+                            <td class="">
+                                                                    <span class="ps-empty">–</span>
+                                                            </td>
+                                                                                    <td class="ps-band">
+                                
+                                <span class="ps-starter">
+                                                                            <span class="ps-soft ps-soft-none" title="No starter prediction yet">–</span>
+                                                                        <span class="ps-status-txt" style="color: #F09A1A;" title="Season status">Sub</span>
+                                </span>
+                            </td>
+                                                                                            <td class="col-L5">
+                                    <div class="ps-lda" title="Decisive 35 + All Around 1 · 20% of matches played">
+                                        <span class="ps-score"><span class="ps-score-val" style="background-color: #EFD01D;">36</span><span class="ps-bar"><i style="width: 20%; background-color: #F09A1A;"></i></span><span class="ps-score-pct">20%</span></span>
+                                        <div class="ps-dsaa">
+                                            <span><b>DS</b>35</span>
+                                            <span><b>AA</b>1</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                                                                            <td class="col-L10">
+                                    <div class="ps-lda" title="Decisive 38 + All Around 3 · 50% of matches played">
+                                        <span class="ps-score"><span class="ps-score-val" style="background-color: #EFD01D;">41</span><span class="ps-bar"><i style="width: 50%; background-color: #B0C724;"></i></span><span class="ps-score-pct">50%</span></span>
+                                        <div class="ps-dsaa">
+                                            <span><b>DS</b>38</span>
+                                            <span><b>AA</b>3</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                                                                            <td class="col-L40">
+                                    <div class="ps-lda" title="Decisive 37 + All Around 3 · 43% of matches played">
+                                        <span class="ps-score"><span class="ps-score-val" style="background-color: #EFD01D;">40</span><span class="ps-bar"><i style="width: 43.00%; background-color: #EFD01D;"></i></span><span class="ps-score-pct">43%</span></span>
+                                        <div class="ps-dsaa">
+                                            <span><b>DS</b>37</span>
+                                            <span><b>AA</b>3</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                                        <td class=""><span class="ps-soft" style="color: color-mix(in srgb, #D61A0E 70%, #fff); background-color: #D61A0E2e; border-color: #D61A0E80;">0<small>%</small></span></td>
+                            <td class="">5,2</td>
+                            <td class="ps-band">
+                                <span class="ps-match">
+                                                                            <a href="https://sorarescore.github.io/website-test/team/hajduk-split-split.html" target="_blank" title="Hajduk Split - 2nd"><img src="https://assets.sorare.com/team/6a789c56-d2ca-4d6f-adad-b69f3ff7416c/picture/low_res-a7022097001b32cc923a7b1939108a43.png" alt="Hajduk Split - 2nd"></a>
+                                                                                                                                                                                                    <span class="ps-ha a" title="Away vs Midtjylland - 1st – Sat 19 Dec, 22:00">A</span>
+                                                                                                                            <a href="https://sorarescore.github.io/website-test/team/midtjylland-herning.html" target="_blank" title="Midtjylland - 1st"><img src="https://assets.sorare.com/team/678a61f7-c676-436b-b5a7-489d63d93bc0/picture/low_res-435baa9d3150bd8155718a3dd4c04d6d.png" alt="Midtjylland - 1st"></a>
+                                                                                                            </span>
+                            </td>
+                            <td class="ps-band">
+                                <span class="ps-odds"><span class="ps-soft" title="Win" style="color: color-mix(in srgb, #F09A1A 70%, #fff); background-color: #F09A1A2e; border-color: #F09A1A80;">18<small>%</small></span><span class="ps-soft" title="Clean sheet" style="color: color-mix(in srgb, #F09A1A 70%, #fff); background-color: #F09A1A2e; border-color: #F09A1A80;">15<small>%</small></span><span class="ps-soft" title="3 goals scored" style="color: color-mix(in srgb, #D61A0E 70%, #fff); background-color: #D61A0E2e; border-color: #D61A0E80;">9<small>%</small></span></span>
+                            </td>
+                                                    </tr>
+                                                                    <tr>
+                            <td>
+                                <a href="https://sorarescore.github.io/website-test/player/peter-nnaemeka-ugwuodo.html" target="_blank" class="ps-player">
+                                    <span class="ps-player-img"><img src="https://frontend-assets.sorare.com/placeholders/player-v2.png" alt="P. UGWUODO" loading="lazy"></span>
+                                    <span style="min-width: 0;">
+                                        <span class="ps-name-row">
+                                            <span class="ps-player-name" title="P. UGWUODO">P. UGWUODO</span>
+                                            
+                                            
+                                        </span>
+                                        <span class="ps-pos">
+                                                                                            <span class="ps-pill on"
+                                                      title="Forward — In Season">FOR<span class="ps-v is">IS</span></span>
+                                                                                                                                </span>
+                                    </span>
+                                </a>
+                            </td>
+                                                            <td class="ps-key ps-sorted"><span class="ps-score" title="Predicted score · 65% reliability (amount of input data)"><span class="ps-score-val" style="background-color: #EFD01D;">30</span><span class="ps-bar"><i style="width: 65%; background-color: #24C791;"></i></span><span class="ps-score-pct">65%</span></span></td>
+                                                        <td class="">
+                                <span class="ps-age">
+                                    20
+                                                                            <img src="https://sorarescore.github.io/website-test/images/u23.png" class="ps-u23" alt="U23" title="Under 23">
+                                                                    </span>
+                            </td>
+                            <td class="">
+                                                                    <span class="ps-empty">–</span>
+                                                            </td>
+                                                                                    <td class="ps-band">
+                                
+                                <span class="ps-starter">
+                                                                            <span class="ps-soft ps-soft-none" title="No starter prediction yet">–</span>
+                                                                        <span class="ps-status-txt" style="color: #ff5a4e;" title="Season status">Not Playing</span>
+                                </span>
+                            </td>
+                                                                                            <td class="col-L5">
+                                    <div class="ps-lda" title="Decisive 0 + All Around 0 · 0% of matches played">
+                                        <span class="ps-score"><span class="ps-score-val" style="background-color: #D61A0E;">0</span><span class="ps-bar"><i style="width: 0%; background-color: #D61A0E;"></i></span><span class="ps-score-pct">0%</span></span>
+                                        <div class="ps-dsaa">
+                                            <span><b>DS</b>0</span>
+                                            <span><b>AA</b>0</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                                                                            <td class="col-L10">
+                                    <div class="ps-lda" title="Decisive 0 + All Around 0 · 0% of matches played">
+                                        <span class="ps-score"><span class="ps-score-val" style="background-color: #D61A0E;">0</span><span class="ps-bar"><i style="width: 0%; background-color: #D61A0E;"></i></span><span class="ps-score-pct">0%</span></span>
+                                        <div class="ps-dsaa">
+                                            <span><b>DS</b>0</span>
+                                            <span><b>AA</b>0</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                                                                            <td class="col-L40">
+                                    <div class="ps-lda" title="Decisive 0 + All Around 0 · 0% of matches played">
+                                        <span class="ps-score"><span class="ps-score-val" style="background-color: #D61A0E;">0</span><span class="ps-bar"><i style="width: 0%; background-color: #D61A0E;"></i></span><span class="ps-score-pct">0%</span></span>
+                                        <div class="ps-dsaa">
+                                            <span><b>DS</b>0</span>
+                                            <span><b>AA</b>0</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                                        <td class=""><span class="ps-soft" style="color: color-mix(in srgb, #D61A0E 70%, #fff); background-color: #D61A0E2e; border-color: #D61A0E80;">0<small>%</small></span></td>
+                            <td class="">0,0</td>
+                            <td class="ps-band">
+                                <span class="ps-match">
+                                                                            <a href="https://sorarescore.github.io/website-test/team/hajduk-split-split.html" target="_blank" title="Hajduk Split - 2nd"><img src="https://assets.sorare.com/team/6a789c56-d2ca-4d6f-adad-b69f3ff7416c/picture/low_res-a7022097001b32cc923a7b1939108a43.png" alt="Hajduk Split - 2nd"></a>
+                                                                                                                                                                                                    <span class="ps-ha a" title="Away vs Midtjylland - 1st – Sat 19 Dec, 22:00">A</span>
+                                                                                                                            <a href="https://sorarescore.github.io/website-test/team/midtjylland-herning.html" target="_blank" title="Midtjylland - 1st"><img src="https://assets.sorare.com/team/678a61f7-c676-436b-b5a7-489d63d93bc0/picture/low_res-435baa9d3150bd8155718a3dd4c04d6d.png" alt="Midtjylland - 1st"></a>
+                                                                                                            </span>
+                            </td>
+                            <td class="ps-band">
+                                <span class="ps-odds"><span class="ps-soft" title="Win" style="color: color-mix(in srgb, #F09A1A 70%, #fff); background-color: #F09A1A2e; border-color: #F09A1A80;">18<small>%</small></span><span class="ps-soft" title="Clean sheet" style="color: color-mix(in srgb, #F09A1A 70%, #fff); background-color: #F09A1A2e; border-color: #F09A1A80;">15<small>%</small></span><span class="ps-soft" title="3 goals scored" style="color: color-mix(in srgb, #D61A0E 70%, #fff); background-color: #D61A0E2e; border-color: #D61A0E80;">9<small>%</small></span></span>
+                            </td>
+                                                    </tr>
+                                    </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- Pagination -->
+<div class="mt-3">
+    
+</div>
+
+    <div class="mb-5"></div>
+
+    <!-- resources/views/partials/styles-scripts.blade.php -->
+<style>
+    /* Table styling */
+    td {
+        vertical-align: middle;
+        color: var(--text-primary); /* Theme text color */
+    }
+
+    .table-responsive {
+        overflow-x: auto;
+    }
+
+    .table th, .table td {
+        padding: 0.5rem;
+        font-size: 0.9rem;
+        color: var(--text-primary); /* Theme text color */
+    }
+
+    .thead-sticky th {
+        position: sticky;
+        top: 0;
+        background: #002f5d !important; /* Dark blue background */
+        z-index: 1;
+        color: white !important; /* White text */
+    }
+
+    /* Accordion styling */
+    .accordion-item,
+    .accordion-button,
+    .accordion-body {
+        background-color: #2b5478 !important;
+        color: white !important;
+    }
+
+    .accordion-button:not(.collapsed) {
+        background-color: #2b5478 !important;
+        color: white !important;
+        box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.1) !important;
+    }
+
+    .accordion-button::after {
+        filter: brightness(0) invert(1) !important;
+    }
+
+    /* Card header styling */
+    .card-header {
+        background-color: var(--block-bg); /* Theme block background */
+        color: var(--text-primary); /* Theme text color */
+    }
+
+    .card.mb-3 {
+        position: sticky;
+        top: 0;
+        z-index: 2;
+        background: var(--block-bg); /* Theme block background */
+        color: var(--text-primary); /* Theme text color */
+    }
+
+    /* Close button */
+    .btn-close {
+        font-size: 0.6rem;
+        background-color: var(--text-primary); /* Theme text color for contrast */
+        filter: var(--image-filter); /* Theme-aware filter for icons */
+    }
+
+    /* Numeric filter group */
+    .numeric-filter-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    /* Progress bar */
+    .progress {
+        background-color: var(--progress-bar-bg); /* Theme progress background */
+        border-radius: 0.2rem;
+    }
+
+    .progress-bar {
+        background-color: var(--progress-bar-fill); /* Theme progress fill (#f09a1a) */
+        color: var(--text-primary); /* Theme text color */
+    }
+
+    /* Media queries */
+    @media (max-width: 576px) {
+        .numeric-filter-group {
+            flex-direction: column;
+        }
+        .numeric-filter-group input {
+            width: 100% !important;
+            background-color: #397186 !important;
+            border-color: var(--input-border); /* Theme input border */
+            color: white !important;
+        }
+    }
+
+    /* Hexagon styling */
+    .hexagon {
+        width: 30px;
+        height: 30px;
+        line-height: 30px;
+        text-align: center;
+        font-size: 0.9rem;
+        font-weight: bold;
+        border-radius: 5px;
+        display: inline-block;
+        color: var(--text-primary); /* Theme text color */
+        background-color: var(--hexagon-bg); /* Theme hexagon background */
+    }
+
+    /* L5 value */
+    .l5-value {
+        display: inline-block;
+        min-width: 40px;
+        text-align: center;
+        color: var(--text-primary); /* Theme text color */
+    }
+
+    /* Lineup container */
+    .lineup-container {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-bottom: 20px;
+    }
+
+    .lineup-slot {
+        width: 150px;
+        padding: 10px;
+        border: 1px solid var(--input-border); /* Theme border */
+        border-radius: 5px;
+        text-align: center;
+        background-color: var(--block-bg); /* Theme block background */
+        color: var(--text-primary); /* Theme text color */
+    }
+
+    .lineup-slot.empty {
+        background-color: var(--input-bg); /* Theme input background for empty slots */
+    }
+
+    .lineup-slot img {
+        width: 50px;
+        height: auto;
+        margin-bottom: 5px;
+        filter: var(--image-filter); /* Theme-aware filter for images */
+    }
+</style>
+
+<script>
+    // Remove individual filter
+    function removeFilter(filterName) {
+        const form = document.getElementById('filter-form');
+        const input = form.querySelector(`[name="${filterName}"]`);
+        if (input) {
+            if (input.type === 'select-one') {
+                input.selectedIndex = 0;
+            } else if (input.type === 'number') {
+                input.value = '';
+            }
+        }
+        form.submit();
+    }
+
+    // Reset Filters
+    document.getElementById('reset-filter').addEventListener('click', function () {
+        const form = document.getElementById('filter-form');
+        form.querySelectorAll('select, input[type="number"]').forEach(input => {
+            if (input.type === 'select-one') {
+                input.selectedIndex = 0;
+            } else if (input.type === 'number') {
+                input.value = '';
+            }
+        });
+        form.querySelector('input[name="gameweek"]').value = '40';
+        form.querySelector('input[name="sort_column"]').value = 'rating';
+        form.querySelector('input[name="sort_direction"]').value = 'desc';
+        form.submit();
+    });
+
+    // Apply gradient colors to percentage badges (Win, CS, 3GS)
+    document.querySelectorAll('.percent-badge').forEach(badge => {
+        const percent = parseFloat(badge.getAttribute('data-percent'));
+        const color = getGradientColor(percent);
+        badge.style.backgroundColor = color;
+        badge.style.color = '#ffffff';
+    });
+
+    // Gradient color function (example implementation)
+    function getGradientColor(percent) {
+        // Use theme-aware progress bar fill as base
+        const baseColor = getComputedStyle(document.documentElement).getPropertyValue('--progress-bar-fill').trim();
+        // Simple gradient logic (adjust as needed)
+        const hue = Math.min(120, percent * 1.2); // Green (120) to red (0)
+        return `hsl(${hue}, 70%, 50%)`; // Fallback to HSL gradient; adjust to use baseColor if needed
+    }
+
+    // Initialize Bootstrap tooltips
+    // Attendre la fin du chargement : bootstrap.bundle.min.js est chargé plus bas dans la page (layout),
+    // un appel immédiat levait « bootstrap is not defined » et aucune info-bulle ne s'affichait.
+    document.addEventListener('DOMContentLoaded', () => {
+        if (typeof bootstrap === 'undefined') return;
+        document.querySelectorAll('[title]').forEach(element => {
+            new bootstrap.Tooltip(element);
+        });
+    });
+</script></div>
+
+<script>
+    function navigateGameweek(gw) {
+        const url = new URL(window.location);
+        url.searchParams.set('gameweek', gw);
+        url.searchParams.set('filter_submitted', '1');
+        window.location.href = url.toString();
+    }
+
+    function navigateCardType(type) {
+        const url = new URL(window.location);
+        url.searchParams.delete('gallery_only');
+                url.searchParams.delete('set1_gallery_only');
+                url.searchParams.delete('set2_gallery_only');
+                if (type === 'pro') {
+            url.searchParams.set('gallery_only', '1');
+        } else if (type === 'set') {
+            url.searchParams.set('set1_gallery_only', '1');
+        }
+        url.searchParams.set('filter_submitted', '1');
+        window.location.href = url.toString();
+    }
+
+    // Filtres rapides : Positions (choix multiple, paramètre position[]) et Version (paramètre is_classic)
+    function psTogglePosition(value) {
+        const url = new URL(window.location);
+        let values = [];
+        Array.from(url.searchParams.keys()).filter(k => /^position(\[.*\])?$/.test(k)).forEach(k => {
+            values = values.concat(url.searchParams.getAll(k));
+            url.searchParams.delete(k);
+        });
+        values = values.filter(v => v && v !== 'null');
+        values = values.includes(value) ? values.filter(v => v !== value) : values.concat([value]);
+        values.forEach(v => url.searchParams.append('position[]', v));
+        url.searchParams.delete('page');
+        url.searchParams.set('filter_submitted', '1');
+        window.location.href = url.toString();
+    }
+
+    function psSetVersion(value) {
+        const url = new URL(window.location);
+        if (value) {
+            url.searchParams.set('is_classic', value);
+        } else {
+            url.searchParams.delete('is_classic');
+        }
+        url.searchParams.delete('page');
+        url.searchParams.set('filter_submitted', '1');
+        window.location.href = url.toString();
+    }
+
+    // Retours : en-têtes du tableau toujours visibles, juste sous la barre de filtres collante
+    (function () {
+        var card = document.querySelector('.ps-filter-card');
+        var table = document.querySelector('.ps-table');
+        if (!card || !table || !table.tHead) return;
+        var cells = table.tHead.querySelectorAll('th'), prochain = false;
+        function place() {
+            prochain = false;
+            var collante = getComputedStyle(card).position === 'sticky';
+            var haut = collante ? card.getBoundingClientRect().bottom : 0;
+            var t = table.getBoundingClientRect(), h = table.tHead.getBoundingClientRect().height;
+            var decalage = Math.max(0, Math.min(haut - t.top, t.height - h * 2));
+            cells.forEach(function (c) { c.style.transform = decalage ? 'translateY(' + decalage + 'px)' : ''; });
+            table.tHead.classList.toggle('is-stuck', decalage > 0);
+        }
+        function demande() { if (!prochain) { prochain = true; requestAnimationFrame(place); } }
+        window.addEventListener('scroll', demande, { passive: true });
+        window.addEventListener('resize', demande);
+        if (window.ResizeObserver) new ResizeObserver(demande).observe(card);
+        place();
+    })();
+
+    // Curseur « Play chance » (indépendant du filtre Starter (%) du panneau)
+    function psSyncPlay(value) {
+        value = parseInt(value) || 0;
+        var label = document.getElementById('play-val');
+        if (label) label.textContent = value > 0 ? value + '%' : 'Off';
+    }
+
+    function navigatePlay(value) {
+        const url = new URL(window.location);
+        if (parseInt(value) > 0) {
+            url.searchParams.set('play-min', value);
+        } else {
+            url.searchParams.delete('play-min');
+        }
+        url.searchParams.set('filter_submitted', '1');
+        window.location.href = url.toString();
+    }
+
+    function removeFilter(filter) {
+        const url = new URL(window.location);
+        url.searchParams.delete(filter);
+        // Add flag to ensure session is updated
+        url.searchParams.set('filter_submitted', '1');
+        window.location.href = url.toString();
+    }
+
+    function removeArrayFilter(filter, value) {
+        const url = new URL(window.location);
+        const keptValues = [];
+        const params = Array.from(url.searchParams.entries());
+        
+        // Pattern to match "filter", "filter[]", or "filter[anything]"
+        const pattern = new RegExp('^' + filter.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(\\[.*\\])?$');
+
+        for (const [key, val] of params) {
+            if (pattern.test(key)) {
+                const decodedVal = decodeURIComponent(val).replace(/\+/g, ' ');
+                if (decodedVal !== value && decodedVal !== 'null' && decodedVal !== '') {
+                    keptValues.push(decodedVal);
+                }
+                url.searchParams.delete(key);
+            }
+        }
+
+        // Re-add kept values using standard bracket format
+        keptValues.forEach(v => url.searchParams.append(filter + '[]', v));
+        
+        // Add flag to ensure session is updated
+        url.searchParams.set('filter_submitted', '1');
+        window.location.href = url.toString();
+    }
+
+    document.getElementById('reset-filter').addEventListener('click', function() {
+        const url = new URL(window.location);
+        const gameweek = url.searchParams.get('gameweek') || '0';
+        const newUrl = new URL(window.location.origin + window.location.pathname);
+        newUrl.searchParams.set('gameweek', gameweek);
+        newUrl.searchParams.set('filter_submitted', '1');
+        window.location.href = newUrl.toString();
+    });
+
+    document.addEventListener('DOMContentLoaded', function() {
+        const loader = document.getElementById('loader');
+        
+        const updateBtn = document.getElementById('updateCardsBtn');
+        if (updateBtn) {
+            updateBtn.addEventListener('click', function () {
+                loader.style.display = 'block';
+
+                const url = new URL('https://sorarescore.github.io/website-test/dashboard/fetch-cards');
+                url.searchParams.append('force_refresh', 'true');
+
+                fetch(url)
+                    .then(response => {
+                        if (!response.ok) throw new Error('Erreur de chargement');
+                        return response.json();
+                    })
+                    .then(data => {
+                        loader.style.display = 'none';
+                        alert('Cartes mises à jour avec succès !');
+                        location.reload();
+                    })
+                    .catch(error => {
+                        loader.style.display = 'none';
+                        console.error('Erreur :', error);
+                        alert('Une erreur est survenue lors de la mise à jour des cartes.');
+                    });
+            });
+        }
+
+        const asyncBtn = document.getElementById('asyncUpdateCardsBtn');
+        if (asyncBtn) {
+            asyncBtn.addEventListener('click', function () {
+                if (confirm('La mise à jour de votre galerie va être lancée en arrière-plan. Cela peut prendre quelques minutes. Vous pourrez rafraîchir la page plus tard pour voir les changements. Continuer ?')) {
+                    asyncBtn.disabled = true;
+                    asyncBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i>';
+
+                    fetch('https://sorarescore.github.io/website-test/mygallery/update/compte-demo')
+                        .then(response => response.json())
+                        .then(data => {
+                            if (data.status === 'success') {
+                                alert(data.message);
+                            } else {
+                                alert(data.message || 'Une erreur est survenue.');
+                                asyncBtn.disabled = false;
+                                asyncBtn.innerHTML = '<i class="fas fa-sync-alt"></i>';
+                            }
+                        })
+                        .catch(error => {
+                            console.error('Erreur :', error);
+                            alert('Une erreur est survenue lors de la mise à jour.');
+                            asyncBtn.disabled = false;
+                            asyncBtn.innerHTML = '<i class="fas fa-sync-alt"></i>';
+                        });
+                }
+            });
+        }
+
+        function pollSyncProgress(progressUrl, progressBar, messageEl, modal, footer, nextSync) {
+            let pollInterval = setInterval(() => {
+                fetch(progressUrl)
+                    .then(response => response.json())
+                    .then(progress => {
+                        if (progress) {
+                            progressBar.style.width = (progress.percent || 0) + '%';
+                            progressBar.innerHTML = (progress.percent || 0) + '%';
+                            messageEl.innerHTML = progress.message || "Updating...";
+
+                            if (progress.message && progress.message.startsWith('Error:')) {
+                                clearInterval(pollInterval);
+                                messageEl.innerHTML = '<span class="text-danger">' + progress.message + '</span>';
+                                if (footer) footer.style.display = 'block';
+                                return;
+                            }
+
+                            if (progress.percent >= 100) {
+                                clearInterval(pollInterval);
+                                messageEl.innerHTML = "Sync complete.";
+                                setTimeout(() => {
+                                    modal.hide();
+                                    if (nextSync) nextSync();
+                                    else window.location.reload();
+                                }, 1000);
+                            }
+                        }
+                    })
+                    .catch(err => console.error('Progress polling error:', err));
+            }, 2000);
+        }
+
+                    
+            const asyncSetBtn_set1 = document.getElementById('asyncUpdateSetCardsBtn_set1');
+            if (asyncSetBtn_set1) {
+                asyncSetBtn_set1.addEventListener('click', function () {
+                    if (confirm('La mise à jour de vos cartes Divination va être lancée en arrière-plan. Cela peut prendre quelques minutes. Vous pourrez rafraîchir la page plus tard pour voir les changements. Continuer ?')) {
+                        asyncSetBtn_set1.disabled = true;
+                        asyncSetBtn_set1.innerHTML = '<i class="fas fa-spinner fa-spin"></i>';
+
+                        fetch('https://sorarescore.github.io/website-test/my-gallery/async-update-stellar')
+                            .then(response => response.json())
+                            .then(data => {
+                                if (data.status === 'success') {
+                                    alert(data.message);
+                                } else {
+                                    alert(data.message || 'Une erreur est survenue.');
+                                    asyncSetBtn_set1.disabled = false;
+                                    asyncSetBtn_set1.innerHTML = '<i class="fas fa-sync-alt"></i>';
+                                }
+                            })
+                            .catch(error => {
+                                console.error('Erreur :', error);
+                                alert('Une erreur est survenue lors de la mise à jour.');
+                                asyncSetBtn_set1.disabled = false;
+                                asyncSetBtn_set1.innerHTML = '<i class="fas fa-sync-alt"></i>';
+                            });
+                    }
+                });
+            }
+                    
+            const asyncSetBtn_set2 = document.getElementById('asyncUpdateSetCardsBtn_set2');
+            if (asyncSetBtn_set2) {
+                asyncSetBtn_set2.addEventListener('click', function () {
+                    if (confirm('La mise à jour de vos cartes HyperGlitch va être lancée en arrière-plan. Cela peut prendre quelques minutes. Vous pourrez rafraîchir la page plus tard pour voir les changements. Continuer ?')) {
+                        asyncSetBtn_set2.disabled = true;
+                        asyncSetBtn_set2.innerHTML = '<i class="fas fa-spinner fa-spin"></i>';
+
+                        fetch('https://sorarescore.github.io/website-test/my-gallery/async-update-stellar')
+                            .then(response => response.json())
+                            .then(data => {
+                                if (data.status === 'success') {
+                                    alert(data.message);
+                                } else {
+                                    alert(data.message || 'Une erreur est survenue.');
+                                    asyncSetBtn_set2.disabled = false;
+                                    asyncSetBtn_set2.innerHTML = '<i class="fas fa-sync-alt"></i>';
+                                }
+                            })
+                            .catch(error => {
+                                console.error('Erreur :', error);
+                                alert('Une erreur est survenue lors de la mise à jour.');
+                                asyncSetBtn_set2.disabled = false;
+                                asyncSetBtn_set2.innerHTML = '<i class="fas fa-sync-alt"></i>';
+                            });
+                    }
+                });
+            }
+        
+        if (window.innerWidth >= 576) {
+            updateDropdownText('leagueDropdown', 'league[]');
+            updateDropdownText('statusDropdown', 'status[]');
+            updateDropdownText('positionDropdown', 'position[]');
+        }
+
+        // Disable duplicate fields then submit
+        function submitFilterForm() {
+            var form = document.getElementById('filter-form');
+            if (!form) return;
+            if (window.innerWidth < 576) {
+                form.querySelectorAll('.dropdown.d-none.d-sm-block input[name="league[]"], .dropdown.d-none.d-sm-block input[name="position[]"], .dropdown.d-none.d-sm-block input[name="status[]"]').forEach(function(i) { i.disabled = true; });
+            } else {
+                form.querySelectorAll('select[name="league[]"].d-sm-none, select[name="position[]"].d-sm-none, select[name="status[]"].d-sm-none').forEach(function(i) { i.disabled = true; });
+            }
+            form.submit();
+        }
+
+        // Auto-submit: selects
+        document.querySelectorAll('#filter-form select').forEach(function(sel) {
+            sel.addEventListener('change', submitFilterForm);
+        });
+
+        // Auto-submit: checkboxes (league, position, status) + update dropdown label (debounced 400ms)
+        var checkboxTimer = null;
+        document.querySelectorAll('input[name="league[]"], input[name="status[]"], input[name="position[]"]').forEach(checkbox => {
+            checkbox.addEventListener('change', function() {
+                if (window.innerWidth >= 576) {
+                    let dropdownId = '';
+                    if (this.name === 'league[]') dropdownId = 'leagueDropdown';
+                    else if (this.name === 'status[]') dropdownId = 'statusDropdown';
+                    else if (this.name === 'position[]') dropdownId = 'positionDropdown';
+                    if (dropdownId) updateDropdownText(dropdownId, this.name);
+                }
+                clearTimeout(checkboxTimer);
+                checkboxTimer = setTimeout(submitFilterForm, 400);
+            });
+        });
+
+        // UX : les filtres chiffrés ne rechargent plus la page pendant la frappe :
+        // on les applique avec Entrée ou le bouton « Apply » (qui se met en avant dès qu'une valeur change)
+        var applyBtn = document.getElementById('ps-apply');
+        document.querySelectorAll('#filter-form input[type="number"]').forEach(function(el) {
+            el.addEventListener('input', function() {
+                if (applyBtn) applyBtn.classList.add('is-dirty');
+                var row = el.closest('.ps-range');
+                if (row) {
+                    var inputs = row.querySelectorAll('input[type="number"]');
+                    row.classList.toggle('is-active', Array.from(inputs).some(function(i) { return i.value !== ''; }));
+                }
+            });
+        });
+        var filterForm = document.getElementById('filter-form');
+        if (filterForm) {
+            filterForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                submitFilterForm();
+            });
+        }
+
+        // UX : le panneau de filtres reste ouvert après un rechargement s'il était ouvert
+        var filterPanel = document.getElementById('filterCollapse');
+        var filterToggle = document.getElementById('filterToggle');
+        if (filterPanel) {
+            if (sessionStorage.getItem('psFiltersOpen') === '1') {
+                filterPanel.classList.add('show');
+                if (filterToggle) filterToggle.setAttribute('aria-expanded', 'true');
+            }
+            filterPanel.addEventListener('shown.bs.collapse', function() { sessionStorage.setItem('psFiltersOpen', '1'); });
+            filterPanel.addEventListener('hidden.bs.collapse', function() { sessionStorage.setItem('psFiltersOpen', '0'); });
+        }
+
+        // UX : sur mobile, seuls les groupes qui ont un filtre actif restent dépliés
+        if (window.innerWidth < 576) {
+            document.querySelectorAll('.ps-group').forEach(function(g) {
+                if (g.dataset.active === '0') g.removeAttribute('open');
+            });
+        }
+
+        // Auto-submit: exclude_lineup checkbox
+        var excludeLineupCb = document.getElementById('exclude_lineup');
+        if (excludeLineupCb) {
+            excludeLineupCb.addEventListener('change', submitFilterForm);
+        }
+    });
+
+    function updateDropdownText(dropdownId, checkboxName) {
+        const button = document.getElementById(dropdownId);
+        if (button) {
+            const selected = document.querySelectorAll(`input[name="${checkboxName}"]:checked`);
+            if (selected.length === 0) {
+                button.textContent = 'All';
+            } else {
+                const values = Array.from(selected).map(cb => cb.parentElement.textContent.trim());
+                button.textContent = values.join(', ').substring(0, 20) + (values.join(', ').length > 20 ? '...' : '');
+            }
+        }
+    }
+</script>
+
+<style>
+    .dropdown-toggle {
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        overflow: hidden;
+    }
+    .form-select-sm {
+        font-size: 0.875rem;
+        padding: 0.25rem 0.5rem;
+    }
+    .blur-sm {
+        filter: blur(4px);
+    }
+    .cursor-help {
+        cursor: help;
+    }
+    /* UX : style commun de la page (barre d'outils, filtres, tableau, pagination) */
+    .ps-page {
+        --ps-h: 34px;
+        --ps-radius: 8px;
+        --ps-control-bg: rgba(255, 255, 255, 0.08);
+        --ps-control-bg-hover: rgba(255, 255, 255, 0.14);
+        --ps-border: rgba(255, 255, 255, 0.22);
+        --ps-text: #fff;
+        --ps-muted: rgba(255, 255, 255, 0.6);
+        --ps-accent: #f09a1a;
+        --ps-primary: rgba(255, 255, 255, 0.2); /* Retours : plus de bleu vif, couleurs neutres qui suivent le fond choisi */
+        --ps-panel-bg: rgba(255, 255, 255, 0.03);
+        --ps-group-bg: rgba(0, 0, 0, 0.14);
+    }
+    .ps-page .ps-filter-card { border-radius: 16px 16px 0 0 !important; position: sticky; top: 0; z-index: 3; border: 0; overflow: visible; }
+    /* Nouveau design : barre et panneau en voile sombre transparent, pour suivre le fond choisi par l'utilisateur */
+    .ps-page .ps-filter-card {
+        background: rgba(14, 14, 16, 0.96) !important; backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); /* assez opaque : les lignes qui passent dessous ne se lisent pas */
+        border: 1px solid rgba(255, 255, 255, 0.1) !important; border-bottom: 0 !important; box-shadow: none !important;
+    }
+    .ps-page .ps-filter-card .ps-toolbar { background: transparent !important; border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important; }
+    /* Retours : la barre reste collante même panneau ouvert ; le panneau défile lui-même s'il est plus haut que l'écran */
+    .ps-page #filterCollapse.show, .ps-page #filterCollapse.collapsing { max-height: calc(100vh - 150px); overflow-y: auto; overscroll-behavior: contain; }
+    .ps-page .ps-toolbar { padding: 10px 12px; border-radius: 16px 16px 0 0 !important; display: flex; flex-direction: column; gap: 8px; }
+    .ps-page .ps-toolbar-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .ps-page .ps-title { font-size: 1.15rem; font-weight: 600; white-space: nowrap; color: var(--ps-text); display: inline-flex; align-items: center; gap: 8px; }
+    .ps-page .ps-title-icon { font-size: 0.95rem; color: var(--ps-accent); }
+    /* Filtres rapides : boutons accolés, l'option active est surlignée en orange */
+    .ps-page .ps-seg { display: inline-flex; align-items: stretch; height: var(--ps-h); border: 1px solid var(--ps-border); border-radius: var(--ps-radius); background: var(--ps-control-bg); overflow: hidden; flex-shrink: 0; }
+    .ps-page .ps-seg button { border: 0; border-right: 1px solid rgba(255, 255, 255, 0.12); background: transparent; color: rgba(255, 255, 255, 0.72); font-size: 0.75rem; font-weight: 600; padding: 0 8px; display: inline-flex; align-items: center; cursor: pointer; }
+    .ps-page .ps-seg button:last-child { border-right: 0; }
+    .ps-page .ps-seg button:hover { background: var(--ps-control-bg-hover); color: #fff; }
+    .ps-page .ps-seg button.on { background: rgba(240, 154, 26, 0.22); color: #fff; box-shadow: inset 0 -2px 0 var(--ps-accent); }
+    /* Badges IS / CL identiques à ceux du tableau */
+    .ps-page .ps-seg .ps-v { display: inline-block; font-size: 8.5px; font-weight: 700; line-height: 1; padding: 2px 3px; border-radius: 3px; }
+    .ps-page .ps-seg .ps-v.is { background: #2f8fdd; color: #fff; }
+    .ps-page .ps-seg .ps-v.cl { background: #c9a23a; color: #1b1b1b; }
+    .ps-page .ps-toolbar-controls { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; flex: 1 1 auto; justify-content: flex-end; }
+
+    /* Contrôles : même hauteur, même fond, même bord */
+    .ps-page .ps-control,
+    .ps-page .ps-control.form-select,
+    .ps-page .ps-control.form-control {
+        height: var(--ps-h); min-height: var(--ps-h); font-size: 0.85rem; color: var(--ps-text) !important;
+        background-color: var(--ps-control-bg) !important; border: 1px solid var(--ps-border) !important;
+        border-radius: var(--ps-radius) !important; box-shadow: none;
+    }
+    .ps-page .ps-control.form-select { width: auto; padding: 0 2rem 0 0.65rem; background-position: right 0.55rem center; }
+    /* Retours : listes déroulantes sombres (texte blanc) et flèche blanche, comme le tableau */
+    .ps-page .ps-control.form-select { color-scheme: dark;
+        --bs-form-select-bg-img: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23ffffff' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e"); }
+    .ps-page .ps-control.form-select option { color: #fff; background-color: #1d1d21; }
+    .ps-page .ps-menu { background: rgba(24, 24, 28, 0.98) !important; border: 1px solid rgba(255, 255, 255, 0.14) !important; padding: 4px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); }
+    .ps-page .ps-menu .dropdown-item { color: #fff !important; background: transparent !important; border-radius: 6px; padding: 5px 8px; cursor: pointer; }
+    .ps-page .ps-menu .dropdown-item:hover { background: rgba(255, 255, 255, 0.08) !important; }
+    .ps-page .ps-menu .form-check-input, .ps-page .ps-check .form-check-input { background-color: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.35); }
+    .ps-page .ps-menu .form-check-input:checked, .ps-page .ps-check .form-check-input:checked { background-color: var(--ps-accent); border-color: var(--ps-accent); }
+    .ps-page .ps-menu::-webkit-scrollbar, .ps-page #filterCollapse::-webkit-scrollbar { width: 8px; }
+    .ps-page .ps-menu::-webkit-scrollbar-thumb, .ps-page #filterCollapse::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.2); border-radius: 4px; }
+    .ps-page .ps-control.form-control { padding: 0 0.6rem; }
+    .ps-page .ps-control::placeholder { color: var(--ps-muted); opacity: 1; }
+    .ps-page .ps-control:hover { background-color: var(--ps-control-bg-hover) !important; }
+    .ps-page .ps-control:focus { border-color: var(--ps-accent) !important; box-shadow: 0 0 0 2px rgba(240, 154, 26, 0.25) !important; outline: none; }
+
+    .ps-page .ps-slider { display: inline-flex; align-items: center; gap: 6px; padding: 0 0.6rem; }
+    .ps-page .ps-slider-label { font-size: 0.75rem; color: var(--ps-muted); white-space: nowrap; cursor: help; }
+    .ps-page .ps-slider .form-range { width: 80px; height: 1rem; background: transparent; }
+    /* Retours : curseur dessiné entièrement (plus de rectangle Bootstrap autour de la barre) */
+    .ps-page .ps-slider .form-range { -webkit-appearance: none; appearance: none; padding: 0; border: 0 !important; background: transparent !important; box-shadow: none !important; }
+    .ps-page .ps-slider .form-range:focus { outline: none; box-shadow: none !important; }
+    .ps-page .ps-slider .form-range::-webkit-slider-runnable-track { height: 4px; border-radius: 2px; background: rgba(255, 255, 255, 0.22); border: 0; box-shadow: none; }
+    .ps-page .ps-slider .form-range::-moz-range-track { height: 4px; border-radius: 2px; background: rgba(255, 255, 255, 0.22); border: 0; box-shadow: none; }
+    .ps-page .ps-slider .form-range::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 14px; height: 14px; margin-top: -5px; border-radius: 50%; background: var(--ps-accent); border: 0; box-shadow: none; }
+    .ps-page .ps-slider .form-range::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: var(--ps-accent); border: 0; box-shadow: none; }
+    .ps-page .ps-slider .form-range:focus::-webkit-slider-thumb { box-shadow: 0 0 0 3px rgba(240, 154, 26, 0.3); }
+    .ps-page .ps-slider-val { min-width: 30px; font-size: 0.8rem; font-weight: 600; color: var(--ps-text); }
+    .ps-page .ps-search { display: flex; gap: 4px; flex: 0 1 260px; min-width: 180px; }
+    .ps-page .ps-search .ps-control { flex: 1 1 auto; min-width: 0; }
+
+    /* Boutons */
+    .ps-page .ps-btn {
+        height: var(--ps-h); display: inline-flex; align-items: center; gap: 6px; padding: 0 0.8rem; font-size: 0.85rem; font-weight: 500;
+        color: var(--ps-text); background: var(--ps-control-bg); border: 1px solid var(--ps-border); border-radius: var(--ps-radius); white-space: nowrap;
+    }
+    .ps-page .ps-btn:hover { background: var(--ps-control-bg-hover); color: var(--ps-text); }
+    .ps-page .ps-btn:disabled { opacity: 0.5; }
+    .ps-page .ps-btn-primary { background: var(--ps-primary); border-color: var(--ps-primary); }
+    .ps-page .ps-btn-primary { border-color: rgba(255, 255, 255, 0.35); color: #fff; }
+    .ps-page .ps-btn-primary:hover { background: rgba(255, 255, 255, 0.3); }
+    .ps-page .ps-btn-filters.has-active, .ps-page .ps-btn-filters[aria-expanded="true"] { border-color: var(--ps-accent); }
+    .ps-page .ps-count {
+        display: inline-flex; align-items: center; justify-content: center; min-width: 18px; height: 18px; padding: 0 5px;
+        border-radius: 9px; background: var(--ps-accent); color: #10243b; font-size: 0.7rem; font-weight: 700;
+    }
+    .ps-page .ps-sync[data-label]::after { content: attr(data-label); }
+    .ps-page .ps-sync-set { border-color: #8f6ad8; background: rgba(111, 66, 193, 0.35); }
+
+    /* Filtres actifs (gauche) et légende (droite) */
+    .ps-page .ps-chips-row { display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; }
+    .ps-page .ps-legend { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; margin-left: auto; font-size: 0.72rem; color: var(--ps-muted); }
+    .ps-page .ps-legend > span { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; cursor: help; }
+    .ps-page .ps-lg-v { font-style: normal; font-size: 8.5px; font-weight: 700; line-height: 1; padding: 2px 3px; border-radius: 3px; }
+    .ps-page .ps-lg-v.is { background: #2f8fdd; color: #fff; }
+    .ps-page .ps-lg-v.cl { background: #c9a23a; color: #1b1b1b; }
+    .ps-page .ps-lg-ha { font-style: normal; font-size: 9.5px; font-weight: 700; width: 15px; height: 15px; border-radius: 3px; display: inline-flex; align-items: center; justify-content: center; }
+    .ps-page .ps-lg-ha.h { background: #fff; color: #0b2545; }
+    .ps-page .ps-lg-ha.a { border: 1px solid rgba(255, 255, 255, 0.55); color: #fff; }
+    .ps-page .ps-lg-u23 { height: 15px; }
+    /* Filtres actifs */
+    .ps-page .ps-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .ps-page .ps-chip {
+        display: inline-flex; align-items: center; gap: 4px; height: 26px; padding: 0 4px 0 10px; font-size: 0.78rem; font-weight: 500;
+        color: var(--ps-text); background: rgba(240, 154, 26, 0.16); border: 1px solid rgba(240, 154, 26, 0.55); border-radius: 13px;
+    }
+    .ps-page .ps-chip-x { border: 0; background: transparent; color: var(--ps-text); width: 20px; height: 20px; border-radius: 50%; line-height: 1; font-size: 1rem; padding: 0; }
+    .ps-page .ps-chip-x:hover { background: rgba(255, 255, 255, 0.18); }
+    .ps-page .ps-chip-clear { border: 0; background: transparent; color: var(--ps-muted); font-size: 0.78rem; text-decoration: underline; padding: 0 4px; }
+    .ps-page .ps-chip-clear:hover { color: var(--ps-text); }
+
+    /* Panneau de filtres */
+    .ps-page .ps-panel { background: var(--ps-panel-bg); padding: 12px; border-top: 1px solid rgba(255, 255, 255, 0.1); }
+    .ps-page .ps-fields { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
+    .ps-page .ps-field { display: flex; flex-direction: column; gap: 3px; min-width: 120px; }
+    .ps-page .ps-field > label { font-size: 0.72rem; color: var(--ps-muted); font-weight: 500; text-transform: uppercase; letter-spacing: 0.03em; }
+    .ps-page .ps-field .ps-control.form-select { width: 100%; }
+    .ps-page .ps-field .dropdown { width: 100%; min-width: 140px; max-width: 200px; }
+    .ps-page .ps-field .ps-multi { width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .ps-page .ps-menu { z-index: 1060; }
+    .ps-page .ps-field-check { justify-content: flex-end; }
+    .ps-page .ps-check { display: inline-flex; align-items: center; gap: 6px; height: var(--ps-h); font-size: 0.85rem; color: var(--ps-text); }
+    .ps-page .ps-menu { max-height: 260px; overflow-y: auto; font-size: 0.85rem; border-radius: var(--ps-radius); }
+
+    .ps-page .ps-groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+    .ps-page .ps-group { background: var(--ps-group-bg); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: var(--ps-radius); padding: 8px 10px; }
+    .ps-page .ps-group summary { display: flex; align-items: center; gap: 6px; font-size: 0.85rem; font-weight: 600; color: var(--ps-text); cursor: pointer; margin-bottom: 6px; list-style: none; }
+    .ps-page .ps-group summary::-webkit-details-marker { display: none; }
+    .ps-page .ps-group summary::after { content: '\25BE'; margin-left: auto; color: var(--ps-muted); }
+    .ps-page .ps-group:not([open]) summary { margin-bottom: 0; }
+    .ps-page .ps-group:not([open]) summary::after { content: '\25B8'; }
+    .ps-page .ps-range { display: grid; grid-template-columns: 78px 1fr 10px 1fr; align-items: center; gap: 4px; margin-top: 4px; }
+    .ps-page .ps-range label { font-size: 0.8rem; color: var(--ps-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: help; }
+    .ps-page .ps-range.is-active label { color: var(--ps-accent); font-weight: 600; }
+    .ps-page .ps-range .ps-control { height: 30px; min-height: 30px; text-align: center; padding: 0 0.3rem; -moz-appearance: textfield; }
+    .ps-page .ps-range .ps-control::-webkit-inner-spin-button, .ps-page .ps-range .ps-control::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+    .ps-page .ps-range-sep { color: var(--ps-muted); text-align: center; }
+
+    .ps-page .ps-panel-actions { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 12px; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, 0.1); }
+    .ps-page .ps-panel-actions-left, .ps-page .ps-panel-actions-right { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .ps-page .ps-hint { font-size: 0.75rem; color: var(--ps-muted); }
+    .ps-page #ps-apply.is-dirty { background: var(--ps-accent); border-color: var(--ps-accent); color: #10243b; }
+
+    /* Tableau et pagination dans le même style */
+    .ps-page .ps-table thead th { font-weight: 600; }
+    .ps-page .pagination { gap: 4px; flex-wrap: wrap; }
+    .ps-page .pagination .page-link { border-radius: var(--ps-radius) !important; background: rgba(14, 14, 16, 0.6) !important; border: 1px solid var(--ps-border) !important; color: var(--ps-text) !important; font-size: 0.85rem; }
+    .ps-page .pagination .page-link:hover { background: rgba(255, 255, 255, 0.12) !important; }
+    .ps-page .pagination .page-item.active .page-link { background: rgba(240, 154, 26, 0.22) !important; border-color: var(--ps-accent) !important; }
+    .ps-page .pagination .page-item.disabled .page-link { opacity: 0.45; }
+
+    @media (max-width: 575.98px) {
+        /* Mobile : barre sur 2 lignes (GW, cartes, starter / recherche, filtres), non collante pour libérer l'écran */
+        .ps-page .ps-filter-card { position: relative; }
+        .ps-page .ps-title { display: none; }
+        .ps-page .ps-legend { display: none; } /* légende masquée sur mobile pour garder la place du tableau */
+        .ps-page .ps-toolbar-row { gap: 6px; }
+        .ps-page .ps-toolbar-controls { display: contents; }
+        .ps-page .ps-toolbar-controls > .form-select.ps-control { flex: 1 1 0; min-width: 0; padding-left: 0.5rem; padding-right: 1.6rem; background-position: right 0.4rem center; }
+        .ps-page .ps-slider { flex: 0 0 auto; }
+        .ps-page .ps-slider-label { display: none; }
+        .ps-page .ps-slider .form-range { width: 56px; }
+        .ps-page .ps-search { order: 4; flex: 1 1 200px; min-width: 0; }
+        .ps-page .ps-btn-filters { order: 5; }
+        .ps-page .ps-field { flex: 1 1 calc(50% - 10px); min-width: 0; }
+        .ps-page .ps-hint { display: none; }
+        .ps-page .ps-panel-actions-right { width: 100%; }
+        .ps-page #ps-apply { flex: 1; justify-content: center; }
+    }
+</style>
+  </main>
+
+      <!--center>
+  <a href="https://sorare.com/fr/football/my-club/horus-trading" target="_blank">
+    <img src="https://sorarescore.github.io/website-test/images/horus_banner.jpg" alt="Horus Trading" class="horus">
+  </a>
+</center-->
+
+<br/>
+
+<footer class="footer mt-1 py-1 border-top">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+    <div class="text-center text-md-start mb-md-0">
+      <p class="text-muted">     
+        <span class="fw">Partners : </span>  
+        <a href="https://x.com/SorareClub_FR" target="_blank" class="text-decoration-none text-muted fw-small">
+          SorareClub_FR
+        </a>, &nbsp;    
+        <a href="https://sorarefeed.com" target="_blank" class="text-decoration-none text-muted fw-small">
+          SorareFeed
+        </a>
+      </p>
+      <p class="mb-0">
+        <a href="https://sorarescore.github.io/website-test/cgv.html" class="text-decoration-none text-muted fw-small">
+          CGV
+        </a>
+      </p>
+    </div>
+
+    <div class="text-center text-md-end">
+      <div class="social-links text-muted d-flex flex-wrap gap-3 mb-3 p-3">
+        Follow us on : 
+                  <a
+            href="https://x.com/SorareScore"
+            class="text-muted text-decoration-none d-flex align-items-center gap-1 social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="messages.follow_us_on Twitter/X"
+          >
+            <i class="fab fa-x-twitter fa-lg text-muted"></i>
+            <span class="d-none d-sm-inline">Twitter/X</span>
+          </a>
+                  <a
+            href="https://discord.com/channels/1407330134276444261"
+            class="text-muted text-decoration-none d-flex align-items-center gap-1 social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="messages.follow_us_on Discord"
+          >
+            <i class="fab fa-discord fa-lg text-muted"></i>
+            <span class="d-none d-sm-inline">Discord</span>
+          </a>
+                  <a
+            href="https://www.youtube.com/@SorareScore"
+            class="text-muted text-decoration-none d-flex align-items-center gap-1 social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="messages.follow_us_on YouTube"
+          >
+            <i class="fab fa-youtube fa-lg text-muted"></i>
+            <span class="d-none d-sm-inline">YouTube</span>
+          </a>
+              </div>
+
+      <style>
+      .horus {
+        max-width: 80%;
+        height: auto;
+        max-height:60px;
+      }
+
+      .social-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-bottom: 1rem;
+      }
+
+      .social-link {
+        transition: color 0.3s ease, transform 0.2s ease;
+      }
+
+      .social-link:hover {
+        color: #007bff !important;
+        transform: translateY(-2px);
+      }
+
+      @media (max-width: 576px) {
+        .social-link span {
+          display: none !important;
+        }
+        .horus {
+          max-width: 80%;
+          height: auto;
+        }
+      }
+      </style>
+      <!--p class="mb-0">
+        <a href="mailto:contact@soraredeal.com" class="text-dark text-decoration-none">
+          <i class="fas fa-envelope me-1"></i> Contact us
+        </a>
+      </p-->   
+    </div>
+  </div>
+</footer>
+  
+  <!-- CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/css/tom-select.css" rel="stylesheet">
+
+  <!-- JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" 
+          integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" 
+          crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/js/tom-select.complete.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <script>
+      document.addEventListener('DOMContentLoaded', function() {
+
+          
+          
+                });
+  </script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const loadingOverlay = document.getElementById('loading-overlay');
+      const loadingMessage = document.getElementById('loading-message');
+      let loadingTimeout;
+      let messageInterval;
+
+      // Array of friendly messages
+      const messages = [
+        "Lacing up the cleats, just a sec!",
+        "The ref’s checking VAR, almost there!",
+        "Dribbling past bugs to get you sorted!",
+        "Penalty kick in progress, hold still!",
+        "The coach is tweaking the tactics, hang tight!",
+        "Pumping up the ball, nearly ready!"
+      ];
+
+      // Function to rotate messages
+      function rotateMessage() {
+        if (!loadingOverlay.classList.contains('active')) return;
+        loadingMessage.classList.add('fade-out');
+        setTimeout(() => {
+          const randomMessage = messages[Math.floor(Math.random() * messages.length)];
+          loadingMessage.textContent = randomMessage;
+          loadingMessage.classList.remove('fade-out');
+          loadingMessage.classList.add('fade-in');
+        }, 500); // Match fade-out duration
+      }
+
+      // Function to show loading overlay with message rotation
+      function showLoading() {
+        clearTimeout(loadingTimeout);
+        clearInterval(messageInterval);
+        loadingOverlay.classList.add('active');
+        rotateMessage(); // Show initial message
+        messageInterval = setInterval(rotateMessage, 10000); // Rotate every 10 seconds
+        // Auto-hide after 120 seconds if something goes wrong
+        loadingTimeout = setTimeout(() => {
+          hideLoading();
+        }, 1200000);
+      }
+
+      // Function to hide loading overlay
+      function hideLoading() {
+        clearTimeout(loadingTimeout);
+        clearInterval(messageInterval);
+        loadingOverlay.classList.remove('active');
+        loadingMessage.textContent = ''; // Clear message
+      }
+
+      // Show loading indicator on link clicks (only for navigation links)
+      document.querySelectorAll('a[href]').forEach(link => {
+        link.addEventListener('click', function (event) {
+          // Skip links that don't trigger page navigation or are excluded
+          if (
+            this.target === '_blank' ||
+            this.href.includes('javascript:') ||
+            this.href.includes('#') ||
+            this.download ||
+            this.classList.contains('no-loading') ||
+            this.closest('.delete-form') // Exclude delete buttons
+          ) {
+            return;
+          }
+          showLoading();
+        });
+      });
+
+      // Show loading indicator on form submissions (exclude delete forms)
+      document.querySelectorAll('form').forEach(form => {
+        form.addEventListener('submit', function (event) {
+          // Skip forms with no-loading class or delete forms
+          if (
+            form.classList.contains('no-loading') ||
+            form.classList.contains('delete-form')
+          ) {
+            return;
+          }
+          showLoading();
+        });
+      });
+
+      // Hide loading indicator when the page is fully loaded
+      window.addEventListener('load', hideLoading);
+
+      // Handle browser back/forward navigation (cached pages)
+      window.addEventListener('pageshow', function (event) {
+        if (event.persisted) {
+          hideLoading();
+        }
+      });
+
+      // Ensure overlay is hidden after AJAX or programmatic form submissions
+      document.addEventListener('submit', function (event) {
+        const form = event.target;
+        if (form.classList.contains('delete-form')) {
+          // For delete forms, hide overlay after SweetAlert confirmation
+          setTimeout(hideLoading, 0);
+        }
+      });
+    });
+  </script>
+
+  <script>
+    document.documentElement.setAttribute('data-bs-theme', 'dark');
+  </script>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (!window.Capacitor || !window.Capacitor.isNativePlatform()) return;
+
+      const PushNotifications = window.Capacitor.Plugins.PushNotifications;
+      if (!PushNotifications) return;
+
+      function saveDeviceToken(token) {
+        fetch('https://sorarescore.github.io/website-test/save-device-token', {
+          method: 'POST',
+          credentials: 'same-origin',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json',
+            'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').content,
+          },
+          body: JSON.stringify({ device_token: token }),
+        }).catch(() => {});
+      }
+
+      PushNotifications.addListener('registration', function (token) {
+        saveDeviceToken(token.value);
+      });
+
+      PushNotifications.addListener('registrationError', function (error) {
+        console.error('Push registration error', error);
+      });
+
+      PushNotifications.addListener('pushNotificationActionPerformed', function (action) {
+        const url = action.notification && action.notification.data && action.notification.data.url;
+        if (url) window.location.href = url;
+      });
+
+      PushNotifications.requestPermissions().then(function (result) {
+        if (result.receive === 'granted') {
+          PushNotifications.register();
+        }
+      });
+    });
+  </script>
+  
+  <script>window.PS_TEST={"gw": "40", "defaut": "41", "base": "https://sorarescore.github.io/website-test", "semaines": ["0", "40", "41", "43", "44", "45", "Today"]}</script><script src="https://sorarescore.github.io/website-test/site_test.js?v=def61c74"></script></body>
+</html>

@@ -1,0 +1,1650 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head><meta name="robots" content="noindex,nofollow">
+  <meta name="ga-site-verification" content="tRq6KarMtxjZ_Brir7W8FtxP" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO Meta Tags -->
+  <title>SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare</title>
+  <meta name="description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta name="keywords" content="Sorare, SorareScore, Sorare statistics, Sorare data, Sorare predictions, team optimization, fantasy football, player analysis, Sorare scouting, Sorare cards, Sorare strategy, Sorare tools, Sorare data, Sorare stats, Sorare predictions, Sorare analytics, Sorare optimization, fantasy football tools, football data, lineup builder, Sorare player stats, Sorare insights, football predictions">
+  <meta name="author" content="SorareScore">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:title" content="SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare">
+  <meta property="og:description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta property="og:image" content="https://sorarescore.github.io/website-test/images/og-image.jpg">
+  <meta property="og:url" content="https://sorarescore.github.io/website-test/competition-prices">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare">
+  <meta name="twitter:description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta name="twitter:image" content="https://sorarescore.github.io/website-test/images/og-image.jpg">
+  <meta name="csrf-token" content="">
+      
+    <meta name="sorarescore-extension-token" content="21PUGSFspY6SmdivvND8AqFRJE57DUborbC9e1rSba8j8hMcGYjGMGow4gtH2C6W">
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1JT02JBBT5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-1JT02JBBT5');
+  </script>
+
+  <!-- Fonts, Bootstrap & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+  <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js'></script>
+
+  
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--bs-body-color);
+      min-height: 100vh;
+      position: relative;
+              background: linear-gradient(to bottom, #4794ce, #225da0) !important;
+            background-attachment: fixed !important;
+    }
+
+        body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-image: url('https://sorarescore.github.io/website-test/images/field.jpg');
+      background-size: cover;
+      background-position: center bottom;
+      opacity: 0.3;
+      z-index: -1;
+      pointer-events: none;
+    }
+    
+
+    /* Soften blocks */
+    .card, 
+    .landing-card, 
+    .how-it-works,
+    .comp-card {
+        background: linear-gradient(135deg, #1b4060 0%, #2b5478 100%) !important;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1) !important;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3) !important;
+        border-radius: 16px !important;
+    }
+
+    .card-header {        
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05) !important;
+        border-top-left-radius: 16px !important;
+        border-top-right-radius: 16px !important;
+    }
+
+    .list-group-item {
+        background-color: transparent !important;
+        border-color: rgba(0, 0, 0, 0.05) !important;
+    }
+
+    .bg-light-grey {
+        background-color: rgba(255, 255, 255, 0.4) !important;
+    }
+
+    h1, 
+    h2, 
+    h3, 
+    h4, 
+    h5, 
+    h6,
+    .draft-title,
+    .section-title,
+    .how-title,
+    .draft-logo,
+    .logo-main,
+    .logo-sub {
+        color: #ffffff !important;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+        font-weight: 800 !important;
+        letter-spacing: -0.02em;
+    }
+
+    .logo-sub::before, 
+    .logo-sub::after {
+        background: #ffffff !important;
+    }
+
+    .logo-mascot { height: 80px; }
+    .navbar-brand { font-weight: 600; font-size: 1.2rem; }
+
+    /* Force light theme for alerts to keep them colored */
+    .alert {
+        --bs-bg-opacity: 1;
+        --bs-alert-bg: rgba(var(--bs-success-rgb), 0.1);
+        --bs-alert-color: var(--bs-success);
+        --bs-alert-border-color: rgba(var(--bs-success-rgb), 0.2);
+    }
+    .alert-success { 
+        background-color: #d1e7dd !important; 
+        color: #0f5132 !important; 
+        border-color: #badbcc !important; 
+    }
+    .alert-danger { 
+        background-color: #f8d7da !important; 
+        color: #842029 !important; 
+        border-color: #f5c2c7 !important; 
+    }
+    .alert-warning { 
+        background-color: #fff3cd !important; 
+        color: #664d03 !important; 
+        border-color: #ffecb5 !important; 
+    }
+    .alert-info { 
+        background-color: #cff4fc !important; 
+        color: #055160 !important; 
+        border-color: #b6effb !important; 
+    }
+    .alert-primary { 
+        background-color: #cfe2ff !important; 
+        color: #084298 !important; 
+        border-color: #bacbe6 !important; 
+    }
+
+    .hero { 
+      background-color: #e9f1fb; 
+      padding: 40px 0; 
+      border-radius: 16px; 
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+    }
+    .hero h1 { font-size: 2.5rem; font-weight: bold; color: #004080; }
+    .btn-primary { background-color: #007bff; border: none; transition: 0.3s ease; }
+    .btn-primary:hover { background-color: #0056b3; }
+    .footer { background-color: var(--footer-bg); padding: 30px 0; color: #555; }
+    .navbar-nav a { font-weight: 500; margin-left: 20px; transition: color 0.3s ease; }
+    .card-player:hover { transform: scale(1.05); box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); }
+    .dropdown-item:hover {
+      background-color: transparent !important;
+      color: inherit !important;
+    }
+
+    /* Loading overlay styles */
+    .loading-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .loading-overlay.active {
+      display: flex;
+      opacity: 1;
+    }
+    .spinner-border {
+      width: 3rem;
+      height: 3rem;
+      border-width: 0.4em;
+      color: #007bff; /* Matches your btn-primary color */
+    }
+    .loading-overlay .text-center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    #loading-message {
+      max-width: 80%;
+      font-weight: 500;
+      color: #fff;
+      opacity: 0;
+      transition: opacity 0.5s ease;
+    }
+    #loading-message.fade-out {
+      opacity: 0;
+    }
+    #loading-message.fade-in {
+      opacity: 1;
+    }
+    .swal2-container {
+      z-index: 10000; /* Higher than loading-overlay (9999) */
+    }
+
+    @media (min-width: 769px) {
+        .container, .container-lg, .container-md, .container-sm, .container-xl {
+            max-width: 1698px !important;
+        }
+    }
+
+    .hexagon-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .hexagon, .hexagon * {
+        position: relative;
+        width: 35px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: bold;
+        font-size: 16px;
+        text-align: center;
+        text-decoration: none !important;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    }
+
+    .hexagon span {
+        text-decoration: none !important;
+        display: inline-block;
+        width: auto;
+        height: auto;
+    }
+
+    a .hexagon, a:hover .hexagon, a .hexagon span, a:hover .hexagon span, a .hexagon *, a:hover .hexagon * {
+        text-decoration: none !important;
+    }
+
+    .no-underline, .no-underline:hover {
+        text-decoration: none !important;
+    }
+
+    .hexagon::before {
+        content: '';
+        position: absolute;
+        top: 2px;
+        left: 2px;
+        right: 2px;
+        bottom: 2px;
+        background: inherit;
+        border-radius: 5px;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+        z-index: -1;
+    }
+
+
+    .l5-cell {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+
+    .l5-value {
+      background-color: rgb(1, 166, 75);
+      color: white;
+      border-radius: 10%;
+      padding: 4px 6px;
+      display: inline-block;
+      min-width: 25px;
+      text-align: center;
+    }
+
+    .l5-progress {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 70%;
+      margin-top: 4px;
+    }
+
+    .l5-progress-bar {
+      width: 100%;
+      height: 4px;
+      background-color: rgb(51, 51, 51);
+      border-radius: 2px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .l5-progress-bar::before {
+      content: '';
+      display: block;
+      height: 100%;
+      width: inherit;
+      background-color: rgb(240, 154, 26);
+      border-radius: 2px;
+      width: var(--l5-percent, 0%);
+    }
+
+    .l5-percent-text {
+      font-size: 10px;
+      color: white;
+      margin-top: 2px;
+    }
+
+    thead.thead-sticky th {
+        position: sticky;
+        top: 0; /* sticky at the top */
+        background-color: #4576a5 !important; /* Dark blue background */
+        color: white !important;
+        z-index: 2; /* to stay above lines */
+    }
+
+
+
+
+    .form-control, .form-control-sm, .form-select, .form-select-sm, .form-check-input, input, select, textarea {
+        background-color: #397186 !important;
+        color: white !important;
+        border-color: #4a90e2 !important;
+    }
+
+    .form-check-input:checked {
+        background-color: #397186 !important;
+        border-color: #4a90e2 !important;
+    }
+
+    /* Accordion Custom Background */
+    .accordion-item, 
+    .accordion-button, 
+    .accordion-body {
+        background-color: #2b5478 !important;
+        color: white !important;
+    }
+
+    .accordion-button:not(.collapsed) {
+        background-color: #2b5478 !important;
+        color: white !important;
+        box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.1) !important;
+    }
+
+    .accordion-button::after {
+        filter: brightness(0) invert(1) !important;
+    }
+
+    .page-link {
+        background-color: #1a3a5a !important;
+        border-color: #2a557d !important;
+        color: #ffffff !important;
+    }
+    .page-item.active .page-link {
+        background-color: #2f5e8b !important;
+        border-color: #5d86ad !important;
+    }
+    .page-item.disabled .page-link {
+        background-color: #1a3a5a !important;
+        opacity: 0.6;
+        color: #ffffff !important;
+    }
+  </style>
+</head>
+<body>
+  <!-- Loading overlay -->
+  <div id="loading-overlay" class="loading-overlay">
+    <div class="text-center">
+      <div class="spinner-border" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+      <p id="loading-message" class="mt-3"></p>
+    </div>
+  </div>
+
+      <!-- Include Bootstrap Icons CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+:root {
+    --background: #1a1a1a;
+    --text-primary: #f8f9fa;
+    --toogle: #1a3a6e;
+    --text-secondary: #e9ecef;
+    --text-muted: #dee2e6;
+    --hero-bg: #2a2a2a;
+    --footer-bg: #2b3b52;
+    --navbar-bg: #2b3b52;
+    --navbar-collapse-bg: #3a3a3a;
+    --block-bg: #2a2a2a;
+    --dropdown-bg: #2a2a2a;
+    --dropdown-border: #4b83c8;
+    --autocomplete-bg: #2a2a2a;
+    --autocomplete-border: #444444;
+    --autocomplete-hover: #3a3a3a;
+    --input-bg: #3a3a3a;
+    --input-bg2: #e1e0e0ff;
+    --input-border: #444444;
+    --slider-bg: #2a2a2a;
+    --slider-border: #444444;
+    --carousel-caption-bg: rgba(61, 112, 163, 0.95);
+    --carousel-control-bg: rgba(0, 0, 0, 0.7);
+    --carousel-control-border: #e0e0e0;
+    --shadow: rgba(0, 0, 0, 0.3);
+    --shadow-hover: rgba(0, 0, 0, 0.3);
+    --thead-bg: #2a2a2a;
+    --thead-bg3: #3a3a3a;
+    --hexagon-bg: #3a3a3a;
+    --progress-bar-bg: #444444;
+    --progress-bar-fill: #f09a1a;
+    --progress-text: #b0b0b0;
+    --image-filter: none; /* For sorare_white.png */
+    --bs-card-bg-test: #1b4060;
+    --bs-card-bg-test2: #1b4060;
+    --text-versus: #bdbc55;
+    --bg-light: #383e43;
+    --bs-navbar-toggler-focus-width: 0px;
+    --nav-text-color: #ffffff;
+    --nav-text-color-down: #ffffff;
+}
+
+#player .card-body {
+    flex: 1 1 auto;
+    padding: 4px 3px !important;
+    color: var(--bs-card-color);
+}
+
+.btn-outline-primary {
+  background-color: #007bff;
+  color: #fff;
+  border-color: #007bff;
+}
+.btn-outline-warning {
+  background-color: #ffc107;
+  color: #212529;
+  border-color: #ffc107;
+}
+.btn-outline-success {
+  background-color: #28a745;
+  color: #fff;
+  border-color: #28a745;
+}
+.btn-outline-danger {
+  background-color: #dc3545;
+  color: #fff;
+  border-color: #dc3545;
+}
+
+.bg-light {
+    background-color: var(--bg-light) !important;
+}
+
+.card-body.bg-light-1 {
+    background-color: var(--bg-light) !important;
+}
+
+.card.bg-light-grey {
+    background-color: var(--bs-card-bg-test2) !important;
+}
+
+
+.bg-dark-blue {
+    background-color: #27598d !important;
+}
+
+.table tbody tr {
+    background-color: #0a3a6b !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    background-color: #0b345e !important;
+    color: var(--td-color, var(--text-primary)) !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(even) > * {
+    background-color: #153657 !important;
+    color: var(--td-color, var(--text-primary)) !important;
+}
+
+.table-hover tbody tr:hover > * {
+    background-color: #105a9e !important;
+    color: white !important;
+}
+
+.table th, .table td {
+    color: var(--td-color, var(--text-primary)) !important;
+}
+
+.case {
+    background-color: var(--thead-bg3) !important;
+}
+
+/* Navbar styling */
+.navbar {
+    background-color: var(--navbar-bg) !important;
+    padding: 0.5rem 1rem;
+    min-height: 50px;
+}
+
+.navbar-toggler:focus{
+    text-decoration: none;
+    outline: 0;
+    box-shadow: none !important;
+}
+
+.navbar-toggler {
+    background-color: var(--toogle) !important;    
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 0.8)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.navbar-brand img {
+    height: 40px;
+}
+
+/* Search input */
+#playerSearch {
+    border-radius: 0.4rem;
+    border: 1px solid var(--input-border);
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+    background-color: var(--input-bg2);
+    color: white !important;
+    transition: border 0.2s ease, box-shadow 0.2s ease;
+    width: 200px;
+}
+
+.badge {
+    font-size: 0.75rem;
+    padding: 0.25em 0.5em;
+    border-radius: 0.2rem;
+    display: inline-block;
+    min-width: 25px;
+    text-align: center;
+    color: #fff !important; /* Forces white text by default */
+}
+
+.badge.text-dark {
+    color: var(--text-primary) !important; /* Allows override with text-dark */
+}
+
+.badge-in-season {
+    background-color: #28a745; /* Green for "In season" */
+    color: #fff; /* White text for contrast */
+}
+
+.badge-classic {
+    background-color: #6c757d; /* Gray for "Classic" */
+    color: #fff; /* White text for contrast */
+}
+
+.badge-in-season:hover,
+.badge-classic:hover {
+    opacity: 0.9; /* Subtle hover effect */
+}
+
+#playerSearch::placeholder {
+    color: white !important;
+}
+
+.card{
+    background-color: var(--bs-card-bg-test) !important;
+}
+
+.list-group {
+    --bs-list-group-bg: #365D7F  !important;
+}
+
+.vs-cell, .score-text-cell{
+    color: var(--text-versus) !important;
+}
+
+.text-muted {
+    color: var(--text-primary) !important;
+}
+
+.accordion-button {
+    color: var(--text-primary) !important;
+}
+
+.text-muted .fw-semibold  {
+    color: var(--text-primary) !important;
+}
+
+#playerSearch:focus {
+    outline: none;
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.2);
+}
+
+#autocomplete-list:empty {
+    display: none;
+}
+
+#autocomplete-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--autocomplete-bg);
+    border: 1px solid var(--autocomplete-border);
+    border-radius: 0 0 0.4rem 0.4rem;
+    box-shadow: 0 2px 8px var(--shadow);
+    max-height: 200px;
+    overflow-y: auto;
+    z-index: 1000;
+    margin-top: -1px;
+}
+
+#autocomplete-list li {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+    color: var(--text-primary);
+    transition: background-color 0.15s;
+}
+
+#autocomplete-list li:hover {
+    background-color: var(--autocomplete-hover);
+    cursor: pointer;
+}
+
+.nav-link {
+    font-size: 0.9rem;
+    padding: 0.4rem 0.8rem !important;
+    color: var(--nav-text-color, var(--text-primary)) !important; /* Use custom nav text color */
+}
+
+.dropdown-menu {
+    background: #293d5e;
+    border: 1px solid var(--dropdown-border);
+    border-radius: 6px;
+    box-shadow: 0 4px 10px var(--shadow);
+    padding: 0.5rem 0;
+    min-width: 295px;
+    z-index: 1000;
+    display: none;
+}
+
+.dropdown-menu.show {
+    display: block;
+}
+
+.dropdown-item {
+    color: var(--nav-text-color-down, var(--text-primary)); /* Use custom nav text color */
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding: 0.2rem 0.1rem;
+    display: flex;
+    align-items: center;
+    position: relative;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.text-dark{
+    color: var(--text-primary, var(--text-primary)) !important; /* Use custom nav text color */
+}
+
+.dropdown-item:hover {
+    color: var(--text-secondary) !important;
+    background-color: var(--autocomplete-hover);
+}
+
+.dropdown-item:hover i {
+    transform: scale(1.1);
+}
+
+.dropdown-item i {
+    margin-right: 10px;
+    font-size: 1rem;
+    transition: transform 0.2s ease, color 0.2s ease;
+    color: var(--nav-text-color-down, var(--text-primary)); /* Use custom nav text color for icons */
+}
+
+.dropdown-divider {
+    border-color: var(--dropdown-border);
+    opacity: 0.2;
+}
+
+.nav-link.dropdown-toggle {
+    position: relative;
+    padding-right: 1.6rem !important;
+    color: var(--nav-text-color, var(--text-primary)) !important; /* Use custom nav text color */
+    transition: color 0.2s ease;
+}
+
+.nav-link.dropdown-toggle:hover {
+    color: var(--nav-text-color) !important;
+    opacity: 0.8;
+}
+
+.nav-link.dropdown-toggle::after {
+    border: none;
+    content: '\f0d7';
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+    font-size: 0.7rem;
+    position: absolute;
+    right: 0.6rem;
+    top: 50%;
+    transform: translateY(-50%) rotate(0deg);
+    transition: transform 0.3s ease;
+    color: var(--dropdown-border);
+}
+
+.nav-link.dropdown-toggle.show::after {
+    transform: translateY(-50%) rotate(180deg);
+}
+
+/* Mobile-specific styles */
+@media (max-width: 992px) {
+    .navbar-nav {
+        padding: 1rem 0;
+    }
+    .dropdown-menu {
+        min-width: 100%;
+        border: none;
+        box-shadow: none;
+        background: #293d5e;
+        border-radius: 0;
+        display: block;
+        position: static !important;
+        padding: 0.5rem 1rem;
+    }
+    .dropdown-item {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+        color: var(--nav-text-color, var(--text-primary)); /* Use custom nav text color */
+    }
+    .nav-link {
+        padding: 0.5rem 1rem !important;
+        font-size: 1rem;
+        color: var(--nav-text-color, var(--text-primary)) !important; /* Use custom nav text color */
+    }
+    .nav-link.dropdown-toggle::after {
+        right: 1rem;
+    }
+    .navbar-collapse {
+        background: var(--navbar-bg);
+        border-top: 1px solid var(--autocomplete-border);
+        margin-left: -1rem;
+    }
+    .mobile-dropdown-header {
+        font-weight: 600;
+        color: var(--nav-text-color, var(--text-primary)); /* Use custom nav text color */
+        padding: 0.5rem 1rem;
+        font-size: 1.1rem;
+    }
+
+    .navbar-nav a {
+        color: var(--nav-text-color, var(--text-primary)); /* Use custom nav text color */
+    }
+}
+
+/* Footer styling */
+.footer {
+    background-color: var(--footer-bg) !important;
+    padding: 2rem 0; /* Adjusted padding */
+    border-top: 1px solid var(--input-border); /* Use theme border color */
+}
+
+.footer .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+        justify-content: space-between;
+        max-width: 1698px !important;
+    }
+}
+
+.footer-copyright,
+.footer-partners,
+.footer-partners a {
+    color: var(--nav-text-color, var(--text-primary)) !important; /* White in light mode */
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.footer-partners .partner-label {
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+    font-weight: 600;
+}
+
+.footer-partners a {
+    color: var(--text-muted); /* Slightly dimmer for links */
+    text-decoration: none;
+}
+
+.footer-partners a:hover {
+    color: var(--text-secondary); /* Hover color */
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+}
+
+.social-link {
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.social-link:hover {
+    color: #007bff !important; /* Bootstrap primary blue on hover */
+    transform: translateY(-2px);
+}
+
+.social-link i {
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+}
+
+.social-link:hover i {
+    color: #007bff !important; /* Match hover color */
+}
+
+@media (max-width: 576px) {
+    .social-link span {
+        display: none !important;
+    }
+}
+
+.text-dark{
+    color: var(--text-primary, var(--text-primary)) !important; /* Use custom nav text color */
+}.text-black{
+    color: var(--text-primary, var(--text-primary)) !important; /* Use custom nav text color */
+}
+
+/* Banner */
+    .banner {
+        background-color: #040404;
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+
+    .banner-image {
+        height: 100px;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    @media only screen and (max-width: 600px) {
+        .banner-image {
+            content: url("https://sorarescore.github.io/website-test/images/mobile-banner.jpg");
+            height: 60px;
+        }
+    }
+
+    /* Premium locked style */
+    .dropdown-item.premium-locked {
+        color: #adb5bd !important;
+        opacity: 0.7;
+    }
+    .dropdown-item.premium-locked i {
+        color: #adb5bd !important;
+    }
+    .dropdown-item.premium-locked:hover {
+        background-color: rgba(0,0,0,0.05);
+        cursor: not-allowed;
+    }
+
+    .premium-badge-text {
+        color: white !important;
+    }
+
+/* Stats block for guest users */
+</style>
+
+<nav class="navbar navbar-expand-lg shadow-sm">
+    <div class="container-fluid px-1">
+        <a class="navbar-brand d-flex align-items-center" href="https://sorarescore.github.io/website-test/dashboard.html">
+            <img src="https://sorarescore.github.io/website-test/images/logo.png" alt="Logo" class="me-2">
+        </a>
+
+        <button class="navbar-toggler phone" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <div class="position-relative me-3">
+                <input type="search" id="playerSearch" class="form-control" placeholder="Search" autocomplete="off">
+                <ul id="autocomplete-list" class="list-unstyled mb-0"></ul>
+            </div>
+
+            
+            <ul class="navbar-nav ms-auto align-items-center">
+                                    <!-- Desktop Menu -->
+                    <div class="d-none d-lg-block" style="padding-right:100px;">
+                        <ul class="navbar-nav d-flex flex-row gap-2">
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="scoutingDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-search me-1"></i> Scouting
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="scoutingDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/player-stats.html">🔍 Database - Players</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/database/teams.html">🛡️ Database - Teams</a></li>
+                                    
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/player-stats/lineup.html">🎯 Lineup Builder </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sorare-set.html">🃏 Lineup Builder Divination</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/hot-streaks.html">🔥 Lineup Builder - Hot Streaks</a></li>
+                                    
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/matchups.html">🆚 Matchup </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/matchup-calendar.html">📅 Rivals Calendar </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/transfers.html">📝 Latest transfers & rumors</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/daily-missions.html">🎯 Daily missions <span class="badge bg-success ms-2" style="font-size: 0.6rem;">NEW</span></a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="myClubDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-person-fill me-1"></i> My club
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="myClubDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/mygallery.html">⚽ Gallery</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/lowest-xp-next-level.html">🔝 Cards close to leveling up</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/profit-potential.html">💰 Cards with potential profit </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/profile.html">🛠️ My settings</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="gameweekDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-calendar-event me-1"></i> Gameweek
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="gameweekDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matches.html">⚽ Matches</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/so5-lineups.html">🧑‍🧑‍🧒‍🧒 Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/set-lineups.html">🃏 Set Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/claimed-tasks.html">🔥 Streaks</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/manager-rewards.html">💸 Rewards</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/cash.html">💰 Cash Overview</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/arena.html">🛡️ Arena</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/wheel.html">🎡 Wheel</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="marketDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-shop me-1"></i> Market
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="marketDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players-out-of-contract.html">📂 Players out of contract</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sales/top-sales-volume-today.html">📈 Top sales</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/traders/search.html">🕵️ Search for cards among traders</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/competition-prices.html">📊 Competition price trends</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/best-ratio.html">🎯 Best seal points per Euro </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/gallery-sealed-cards.html">🔓 Recoverable seal points </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="exchangesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-arrow-left-right me-1"></i> Exchanges
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="exchangesDropdown">
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/price-alerts.html">🔔 Price Alerts </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players/interested/cheapest.html">🏷️ Cheapest Cards of followed</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/bundles/marketplace.html">📦 Bundle marketplace</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/received.html">📩 Offers received </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/sent.html">📨 Offers sent </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/blog.html">
+                                    <i class="bi bi-newspaper me-1"></i> Blog
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/extension/presentation.html">
+                                    <i class="bi bi-puzzle me-1"></i> Extension
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/premium.html">
+                                    <span class="badge bg-warning premium-badge-text"><i class="bi bi-star-fill me-1"></i> PREMIUM</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Mobile Menu -->
+                    <div class="d-lg-none">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Scouting</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/player-stats.html">🔍 Database - Players</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/database/teams.html">🛡️ Database - Teams</a></li>
+                                    
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/player-stats/lineup.html">🎯 Lineup Builder</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sorare-set.html">🃏 Lineup Builder Divination</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/hot-streaks.html">🔥 Lineup Builder - Hot Streaks</a></li>
+                                    
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matchups.html">🆚 Matchup</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matchup-calendar.html">📅 Rivals Calendar</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/transfers.html">📝 Latest transfers & rumors</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/daily-missions.html">🎯 Daily missions <span class="badge bg-success ms-2" style="font-size: 0.6rem;">NEW</span></a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">My club</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/mygallery.html">⚽ Gallery</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/lowest-xp-next-level.html">🔝 Cards close to leveling up</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/profit-potential.html">💰 Cards with potential profit </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/profile.html">🛠️ My settings</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Gameweek</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matches.html">⚽ Matches</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/so5-lineups.html">🧑‍🧑‍🧒‍🧒 Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/set-lineups.html">🃏 Set Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/claimed-tasks.html">🔥 Streaks</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/manager-rewards.html">💸 Rewards</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/cash.html">💰 Cash Overview</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/arena.html">🛡️ Arena</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/wheel.html">🎡 Wheel</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Market</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players-out-of-contract.html">📂 Players out of contract</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sales/top-sales-volume-today.html">📈 Top sales</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/traders/search.html">🕵️ Search for cards among traders</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/competition-prices.html">📊 Competition price trends</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/best-ratio.html">🎯 Best seal points per Euro </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/gallery-sealed-cards.html">🔓 Recoverable seal points </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Exchanges</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/price-alerts.html">🔔 Price Alerts </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players/interested/cheapest.html">🏷️ Cheapest Cards of followed</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/bundles/marketplace.html">📦 Bundle marketplace</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/received.html">📩 Offers received </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/sent.html">📨 Offers sent </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="dropdown-item" href="https://sorarescore.github.io/website-test/extension/presentation.html">
+                                    <i class="bi bi-puzzle me-1"></i> Extension
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/premium.html">
+                                    <div class="mobile-dropdown-header"><span class="badge bg-warning text-dark"><i class="bi bi-star-fill me-1"></i> PREMIUM</span></div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                
+                <li class="nav-item ms-2">
+                                                                    <form method="POST" action="#" data-page-absente="/logout" class="d-inline">
+                            <input type="hidden" name="_token" value="" autocomplete="off">                            <button type="submit" class="btn btn-danger btn-logout" aria-label="Log out">
+                                <i class="fas fa-sign-out-alt"></i>
+                            </button>
+                        </form>
+                                    </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  localStorage.removeItem('hasReloaded');
+});
+
+document.addEventListener('DOMContentLoaded', () => {
+    const html = document.documentElement;
+    html.setAttribute('data-theme', 'dark');
+    html.setAttribute('data-bs-theme', 'dark');
+    localStorage.setItem('theme', 'dark');
+
+    // Player search
+    const searchInput = document.getElementById('playerSearch');
+    const resultsList = document.getElementById('autocomplete-list');
+    let timeout;
+    let results = [];
+
+    if (searchInput && resultsList) {
+        searchInput.addEventListener('input', () => {
+            clearTimeout(timeout);
+            const query = searchInput.value.trim();
+
+            if (query.length < 2) {
+                resultsList.innerHTML = '';
+                return;
+            }
+
+            timeout = setTimeout(() => {
+                fetch(`/api/player-search?query=${encodeURIComponent(query)}`)
+                    .then(res => res.json())
+                    .then(data => {
+                        results = data;
+                        resultsList.innerHTML = '';
+
+                        data.forEach(item => {
+                            const li = document.createElement('li');
+                            li.textContent = item.type === 'user' ? `👤 ${item.name}` : 
+                                            item.type === 'team' ? `👥 ${item.name}` : 
+                                            `⚽ ${item.name}`;
+                            li.addEventListener('click', () => {
+                                window.location.href = item.type === 'user' ? `/managers/${item.slug}` : 
+                                                      item.type === 'team' ? `/team/${item.slug}` : 
+                                                      `/player/${item.slug}`;
+                            });
+                            resultsList.appendChild(li);
+                        });
+                    });
+            }, 300);
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!searchInput.contains(e.target) && !resultsList.contains(e.target)) {
+                resultsList.innerHTML = '';
+            }
+        });
+
+        searchInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                const match = results.find(p => p.name.toLowerCase() === searchInput.value.trim().toLowerCase());
+                if (match) {
+                    window.location.href = match.type === 'user' ? `/managers/${match.slug}` : 
+                                          match.type === 'team' ? `/team/${match.slug}` : 
+                                          `/player/${match.slug}`;
+                }
+            }
+        });
+    }    
+
+    // Initialize tooltips
+    const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+    tooltipTriggerList.forEach(tooltipTriggerEl => {
+        new bootstrap.Tooltip(tooltipTriggerEl);
+    });
+});
+</script>  
+  <main class="py-3" style="min-height: 70vh;">
+    <div class="container mx-auto px-4 py-8">
+    <h1 class="text-2xl font-bold mb-2">Competition Price Trends</h1>
+    <p class="text-gray-600 mb-6">Data based on the top 1,000 most expensive cards (In-Season & Classic included).</p>
+
+    <div class="bg-white rounded-lg shadow p-6 mb-8">
+        <form action="https://sorarescore.github.io/website-test/competition-prices.html" method="GET" class="space-y-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                                    <label class="inline-flex items-center">
+                        <input type="checkbox" name="competitions[]" value="all_star" 
+                               class="form-checkbox h-5 w-5 text-blue-600"
+                               checked
+                               onchange="this.form.submit()">
+                        <span class="ml-2 text-gray-700">All Star</span>
+                    </label>
+                                    <label class="inline-flex items-center">
+                        <input type="checkbox" name="competitions[]" value="champion" 
+                               class="form-checkbox h-5 w-5 text-blue-600"
+                               
+                               onchange="this.form.submit()">
+                        <span class="ml-2 text-gray-700">Champion</span>
+                    </label>
+                                    <label class="inline-flex items-center">
+                        <input type="checkbox" name="competitions[]" value="challenger" 
+                               class="form-checkbox h-5 w-5 text-blue-600"
+                               
+                               onchange="this.form.submit()">
+                        <span class="ml-2 text-gray-700">Challenger</span>
+                    </label>
+                                    <label class="inline-flex items-center">
+                        <input type="checkbox" name="competitions[]" value="contender" 
+                               class="form-checkbox h-5 w-5 text-blue-600"
+                               
+                               onchange="this.form.submit()">
+                        <span class="ml-2 text-gray-700">Contender</span>
+                    </label>
+                                    <label class="inline-flex items-center">
+                        <input type="checkbox" name="competitions[]" value="u23" 
+                               class="form-checkbox h-5 w-5 text-blue-600"
+                               
+                               onchange="this.form.submit()">
+                        <span class="ml-2 text-gray-700">U23</span>
+                    </label>
+                                    <label class="inline-flex items-center">
+                        <input type="checkbox" name="competitions[]" value="england_1" 
+                               class="form-checkbox h-5 w-5 text-blue-600"
+                               
+                               onchange="this.form.submit()">
+                        <span class="ml-2 text-gray-700">England 1</span>
+                    </label>
+                                    <label class="inline-flex items-center">
+                        <input type="checkbox" name="competitions[]" value="spain_1" 
+                               class="form-checkbox h-5 w-5 text-blue-600"
+                               
+                               onchange="this.form.submit()">
+                        <span class="ml-2 text-gray-700">Spain 1</span>
+                    </label>
+                                    <label class="inline-flex items-center">
+                        <input type="checkbox" name="competitions[]" value="germany_1" 
+                               class="form-checkbox h-5 w-5 text-blue-600"
+                               
+                               onchange="this.form.submit()">
+                        <span class="ml-2 text-gray-700">Germany 1</span>
+                    </label>
+                                    <label class="inline-flex items-center">
+                        <input type="checkbox" name="competitions[]" value="france_1" 
+                               class="form-checkbox h-5 w-5 text-blue-600"
+                               
+                               onchange="this.form.submit()">
+                        <span class="ml-2 text-gray-700">France 1</span>
+                    </label>
+                                    <label class="inline-flex items-center">
+                        <input type="checkbox" name="competitions[]" value="belgium" 
+                               class="form-checkbox h-5 w-5 text-blue-600"
+                               
+                               onchange="this.form.submit()">
+                        <span class="ml-2 text-gray-700">Belgium</span>
+                    </label>
+                                    <label class="inline-flex items-center">
+                        <input type="checkbox" name="competitions[]" value="netherlands" 
+                               class="form-checkbox h-5 w-5 text-blue-600"
+                               
+                               onchange="this.form.submit()">
+                        <span class="ml-2 text-gray-700">Netherlands</span>
+                    </label>
+                                    <label class="inline-flex items-center">
+                        <input type="checkbox" name="competitions[]" value="usa" 
+                               class="form-checkbox h-5 w-5 text-blue-600"
+                               
+                               onchange="this.form.submit()">
+                        <span class="ml-2 text-gray-700">USA</span>
+                    </label>
+                                    <label class="inline-flex items-center">
+                        <input type="checkbox" name="competitions[]" value="europe" 
+                               class="form-checkbox h-5 w-5 text-blue-600"
+                               
+                               onchange="this.form.submit()">
+                        <span class="ml-2 text-gray-700">Europe</span>
+                    </label>
+                                    <label class="inline-flex items-center">
+                        <input type="checkbox" name="competitions[]" value="america" 
+                               class="form-checkbox h-5 w-5 text-blue-600"
+                               
+                               onchange="this.form.submit()">
+                        <span class="ml-2 text-gray-700">America</span>
+                    </label>
+                                    <label class="inline-flex items-center">
+                        <input type="checkbox" name="competitions[]" value="asia" 
+                               class="form-checkbox h-5 w-5 text-blue-600"
+                               
+                               onchange="this.form.submit()">
+                        <span class="ml-2 text-gray-700">Asia</span>
+                    </label>
+                            </div>
+        </form>
+    </div>
+
+    <div class="bg-white rounded-lg shadow p-6">
+        <canvas id="pricesChart" height="400"></canvas>
+    </div>
+</div>
+
+<br/><br/>
+
+  </main>
+
+      <!--center>
+  <a href="https://sorare.com/fr/football/my-club/horus-trading" target="_blank">
+    <img src="https://sorarescore.github.io/website-test/images/horus_banner.jpg" alt="Horus Trading" class="horus">
+  </a>
+</center-->
+
+<br/>
+
+<footer class="footer mt-1 py-1 border-top">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+    <div class="text-center text-md-start mb-md-0">
+      <p class="text-muted">     
+        <span class="fw">Partners : </span>  
+        <a href="https://x.com/SorareClub_FR" target="_blank" class="text-decoration-none text-muted fw-small">
+          SorareClub_FR
+        </a>, &nbsp;    
+        <a href="https://sorarefeed.com" target="_blank" class="text-decoration-none text-muted fw-small">
+          SorareFeed
+        </a>
+      </p>
+      <p class="mb-0">
+        <a href="https://sorarescore.github.io/website-test/cgv.html" class="text-decoration-none text-muted fw-small">
+          CGV
+        </a>
+      </p>
+    </div>
+
+    <div class="text-center text-md-end">
+      <div class="social-links text-muted d-flex flex-wrap gap-3 mb-3 p-3">
+        Follow us on : 
+                  <a
+            href="https://x.com/SorareScore"
+            class="text-muted text-decoration-none d-flex align-items-center gap-1 social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="messages.follow_us_on Twitter/X"
+          >
+            <i class="fab fa-x-twitter fa-lg text-muted"></i>
+            <span class="d-none d-sm-inline">Twitter/X</span>
+          </a>
+                  <a
+            href="https://discord.com/channels/1407330134276444261"
+            class="text-muted text-decoration-none d-flex align-items-center gap-1 social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="messages.follow_us_on Discord"
+          >
+            <i class="fab fa-discord fa-lg text-muted"></i>
+            <span class="d-none d-sm-inline">Discord</span>
+          </a>
+                  <a
+            href="https://www.youtube.com/@SorareScore"
+            class="text-muted text-decoration-none d-flex align-items-center gap-1 social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="messages.follow_us_on YouTube"
+          >
+            <i class="fab fa-youtube fa-lg text-muted"></i>
+            <span class="d-none d-sm-inline">YouTube</span>
+          </a>
+              </div>
+
+      <style>
+      .horus {
+        max-width: 80%;
+        height: auto;
+        max-height:60px;
+      }
+
+      .social-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-bottom: 1rem;
+      }
+
+      .social-link {
+        transition: color 0.3s ease, transform 0.2s ease;
+      }
+
+      .social-link:hover {
+        color: #007bff !important;
+        transform: translateY(-2px);
+      }
+
+      @media (max-width: 576px) {
+        .social-link span {
+          display: none !important;
+        }
+        .horus {
+          max-width: 80%;
+          height: auto;
+        }
+      }
+      </style>
+      <!--p class="mb-0">
+        <a href="mailto:contact@soraredeal.com" class="text-dark text-decoration-none">
+          <i class="fas fa-envelope me-1"></i> Contact us
+        </a>
+      </p-->   
+    </div>
+  </div>
+</footer>
+  
+  <!-- CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/css/tom-select.css" rel="stylesheet">
+
+  <!-- JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" 
+          integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" 
+          crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/js/tom-select.complete.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <script>
+      document.addEventListener('DOMContentLoaded', function() {
+
+          
+          
+                });
+  </script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const loadingOverlay = document.getElementById('loading-overlay');
+      const loadingMessage = document.getElementById('loading-message');
+      let loadingTimeout;
+      let messageInterval;
+
+      // Array of friendly messages
+      const messages = [
+        "Lacing up the cleats, just a sec!",
+        "The ref’s checking VAR, almost there!",
+        "Dribbling past bugs to get you sorted!",
+        "Penalty kick in progress, hold still!",
+        "The coach is tweaking the tactics, hang tight!",
+        "Pumping up the ball, nearly ready!"
+      ];
+
+      // Function to rotate messages
+      function rotateMessage() {
+        if (!loadingOverlay.classList.contains('active')) return;
+        loadingMessage.classList.add('fade-out');
+        setTimeout(() => {
+          const randomMessage = messages[Math.floor(Math.random() * messages.length)];
+          loadingMessage.textContent = randomMessage;
+          loadingMessage.classList.remove('fade-out');
+          loadingMessage.classList.add('fade-in');
+        }, 500); // Match fade-out duration
+      }
+
+      // Function to show loading overlay with message rotation
+      function showLoading() {
+        clearTimeout(loadingTimeout);
+        clearInterval(messageInterval);
+        loadingOverlay.classList.add('active');
+        rotateMessage(); // Show initial message
+        messageInterval = setInterval(rotateMessage, 10000); // Rotate every 10 seconds
+        // Auto-hide after 120 seconds if something goes wrong
+        loadingTimeout = setTimeout(() => {
+          hideLoading();
+        }, 1200000);
+      }
+
+      // Function to hide loading overlay
+      function hideLoading() {
+        clearTimeout(loadingTimeout);
+        clearInterval(messageInterval);
+        loadingOverlay.classList.remove('active');
+        loadingMessage.textContent = ''; // Clear message
+      }
+
+      // Show loading indicator on link clicks (only for navigation links)
+      document.querySelectorAll('a[href]').forEach(link => {
+        link.addEventListener('click', function (event) {
+          // Skip links that don't trigger page navigation or are excluded
+          if (
+            this.target === '_blank' ||
+            this.href.includes('javascript:') ||
+            this.href.includes('#') ||
+            this.download ||
+            this.classList.contains('no-loading') ||
+            this.closest('.delete-form') // Exclude delete buttons
+          ) {
+            return;
+          }
+          showLoading();
+        });
+      });
+
+      // Show loading indicator on form submissions (exclude delete forms)
+      document.querySelectorAll('form').forEach(form => {
+        form.addEventListener('submit', function (event) {
+          // Skip forms with no-loading class or delete forms
+          if (
+            form.classList.contains('no-loading') ||
+            form.classList.contains('delete-form')
+          ) {
+            return;
+          }
+          showLoading();
+        });
+      });
+
+      // Hide loading indicator when the page is fully loaded
+      window.addEventListener('load', hideLoading);
+
+      // Handle browser back/forward navigation (cached pages)
+      window.addEventListener('pageshow', function (event) {
+        if (event.persisted) {
+          hideLoading();
+        }
+      });
+
+      // Ensure overlay is hidden after AJAX or programmatic form submissions
+      document.addEventListener('submit', function (event) {
+        const form = event.target;
+        if (form.classList.contains('delete-form')) {
+          // For delete forms, hide overlay after SweetAlert confirmation
+          setTimeout(hideLoading, 0);
+        }
+      });
+    });
+  </script>
+
+  <script>
+    document.documentElement.setAttribute('data-bs-theme', 'dark');
+  </script>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (!window.Capacitor || !window.Capacitor.isNativePlatform()) return;
+
+      const PushNotifications = window.Capacitor.Plugins.PushNotifications;
+      if (!PushNotifications) return;
+
+      function saveDeviceToken(token) {
+        fetch('https://sorarescore.github.io/website-test/save-device-token', {
+          method: 'POST',
+          credentials: 'same-origin',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json',
+            'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').content,
+          },
+          body: JSON.stringify({ device_token: token }),
+        }).catch(() => {});
+      }
+
+      PushNotifications.addListener('registration', function (token) {
+        saveDeviceToken(token.value);
+      });
+
+      PushNotifications.addListener('registrationError', function (error) {
+        console.error('Push registration error', error);
+      });
+
+      PushNotifications.addListener('pushNotificationActionPerformed', function (action) {
+        const url = action.notification && action.notification.data && action.notification.data.url;
+        if (url) window.location.href = url;
+      });
+
+      PushNotifications.requestPermissions().then(function (result) {
+        if (result.receive === 'granted') {
+          PushNotifications.register();
+        }
+      });
+    });
+  </script>
+  
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+    const ctx = document.getElementById('pricesChart').getContext('2d');
+    // Filter data to only show every second point
+    const allPricesData = [{"id":60,"date":"2026-01-12","all_star":20065,"champion":15926,"challenger":3997,"contender":5562,"u23":10838,"england_1":5467,"spain_1":4607,"germany_1":4905,"france_1":3691,"belgium":1552,"netherlands":2392,"usa":1555,"europe":19448,"america":2736,"asia":1294,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":59,"date":"2026-01-13","all_star":20725,"champion":16311,"challenger":3861,"contender":5706,"u23":11057,"england_1":5514,"spain_1":4683,"germany_1":5182,"france_1":3672,"belgium":1553,"netherlands":2431,"usa":1481,"europe":19870,"america":2743,"asia":1359,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":58,"date":"2026-01-14","all_star":20721,"champion":16294,"challenger":3642,"contender":5808,"u23":11016,"england_1":5568,"spain_1":4561,"germany_1":5207,"france_1":3700,"belgium":1591,"netherlands":2373,"usa":1584,"europe":19789,"america":3006,"asia":1274,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":57,"date":"2026-01-15","all_star":20721,"champion":16294,"challenger":3642,"contender":5808,"u23":11016,"england_1":5568,"spain_1":4561,"germany_1":5207,"france_1":3700,"belgium":1591,"netherlands":2373,"usa":1584,"europe":19789,"america":3006,"asia":1274,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":56,"date":"2026-01-16","all_star":20713,"champion":16292,"challenger":3851,"contender":5917,"u23":10760,"england_1":5556,"spain_1":4564,"germany_1":5174,"france_1":3679,"belgium":1629,"netherlands":2309,"usa":1570,"europe":19946,"america":2931,"asia":1272,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":55,"date":"2026-01-17","all_star":21082,"champion":16553,"challenger":3849,"contender":5875,"u23":10946,"england_1":5507,"spain_1":4668,"germany_1":5210,"france_1":3832,"belgium":1719,"netherlands":2394,"usa":1528,"europe":20338,"america":2864,"asia":1229,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":54,"date":"2026-01-18","all_star":20950,"champion":16469,"challenger":3928,"contender":5906,"u23":11209,"england_1":5593,"spain_1":4633,"germany_1":5029,"france_1":3840,"belgium":1728,"netherlands":2328,"usa":1660,"europe":20221,"america":2957,"asia":1240,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":53,"date":"2026-01-19","all_star":20858,"champion":16376,"challenger":3889,"contender":5814,"u23":11098,"england_1":5495,"spain_1":4617,"germany_1":5029,"france_1":3849,"belgium":1755,"netherlands":2318,"usa":1569,"europe":20111,"america":2879,"asia":1226,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":52,"date":"2026-01-20","all_star":20832,"champion":16115,"challenger":3864,"contender":5982,"u23":10829,"england_1":5380,"spain_1":4664,"germany_1":4751,"france_1":3773,"belgium":1670,"netherlands":2276,"usa":1607,"europe":19820,"america":3136,"asia":1203,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":51,"date":"2026-01-21","all_star":19851,"champion":15423,"challenger":3745,"contender":5650,"u23":10478,"england_1":5165,"spain_1":4539,"germany_1":4546,"france_1":3580,"belgium":1669,"netherlands":2137,"usa":1601,"europe":18894,"america":3027,"asia":1188,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":50,"date":"2026-01-22","all_star":19851,"champion":15423,"challenger":3745,"contender":5650,"u23":10478,"england_1":5165,"spain_1":4539,"germany_1":4546,"france_1":3580,"belgium":1669,"netherlands":2137,"usa":1601,"europe":18894,"america":3027,"asia":1188,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":49,"date":"2026-01-23","all_star":19673,"champion":15195,"challenger":3901,"contender":5379,"u23":10381,"england_1":5060,"spain_1":4386,"germany_1":4416,"france_1":3667,"belgium":1659,"netherlands":2163,"usa":1545,"europe":18894,"america":2686,"asia":1148,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":48,"date":"2026-01-24","all_star":19673,"champion":15195,"challenger":3901,"contender":5379,"u23":10381,"england_1":5060,"spain_1":4386,"germany_1":4416,"france_1":3667,"belgium":1659,"netherlands":2163,"usa":1545,"europe":18894,"america":2686,"asia":1148,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":47,"date":"2026-01-25","all_star":20609,"champion":15988,"challenger":4034,"contender":5513,"u23":11025,"england_1":5188,"spain_1":4819,"germany_1":4585,"france_1":3870,"belgium":1712,"netherlands":2317,"usa":1717,"europe":19755,"america":2857,"asia":1273,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":46,"date":"2026-01-26","all_star":20371,"champion":15965,"challenger":3972,"contender":5544,"u23":10935,"england_1":5197,"spain_1":4835,"germany_1":4525,"france_1":3904,"belgium":1700,"netherlands":2104,"usa":1669,"europe":19498,"america":2835,"asia":1300,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":45,"date":"2026-01-27","all_star":19830,"champion":15309,"challenger":3975,"contender":5558,"u23":10628,"england_1":4821,"spain_1":4678,"germany_1":4416,"france_1":3605,"belgium":1678,"netherlands":2061,"usa":1679,"europe":18928,"america":2918,"asia":1302,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":44,"date":"2026-01-28","all_star":19948,"champion":15407,"challenger":3983,"contender":5461,"u23":10674,"england_1":4978,"spain_1":4473,"germany_1":4305,"france_1":3657,"belgium":1618,"netherlands":1987,"usa":1723,"europe":19060,"america":2953,"asia":1217,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":43,"date":"2026-01-29","all_star":19292,"champion":14759,"challenger":3850,"contender":5568,"u23":10297,"england_1":4842,"spain_1":4212,"germany_1":4123,"france_1":3506,"belgium":1574,"netherlands":1902,"usa":1705,"europe":18372,"america":2956,"asia":1303,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":42,"date":"2026-01-30","all_star":19060,"champion":14554,"challenger":3739,"contender":5399,"u23":10003,"england_1":4878,"spain_1":3981,"germany_1":4089,"france_1":3473,"belgium":1560,"netherlands":1849,"usa":1753,"europe":18032,"america":3063,"asia":1083,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":41,"date":"2026-01-31","all_star":18786,"champion":14219,"challenger":3485,"contender":5164,"u23":9895,"england_1":4876,"spain_1":4133,"germany_1":3629,"france_1":3127,"belgium":1649,"netherlands":1844,"usa":1737,"europe":17651,"america":3036,"asia":1014,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":40,"date":"2026-02-01","all_star":19185,"champion":14786,"challenger":3750,"contender":5125,"u23":10185,"england_1":4817,"spain_1":4123,"germany_1":4030,"france_1":3605,"belgium":1599,"netherlands":1830,"usa":1754,"europe":18234,"america":3026,"asia":969,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":39,"date":"2026-02-02","all_star":18445,"champion":14174,"challenger":3664,"contender":5004,"u23":9745,"england_1":4687,"spain_1":3867,"germany_1":3858,"france_1":3520,"belgium":1549,"netherlands":1788,"usa":1702,"europe":17553,"america":2925,"asia":962,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":38,"date":"2026-02-03","all_star":17727,"champion":13695,"challenger":3738,"contender":4621,"u23":9444,"england_1":4500,"spain_1":3860,"germany_1":3604,"france_1":3480,"belgium":1480,"netherlands":1750,"usa":1729,"europe":16927,"america":2915,"asia":900,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":37,"date":"2026-02-04","all_star":19872,"champion":13647,"challenger":4045,"contender":7256,"u23":10128,"england_1":4559,"spain_1":3830,"germany_1":3565,"france_1":3464,"belgium":1477,"netherlands":1710,"usa":1724,"europe":17057,"america":2939,"asia":3926,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":36,"date":"2026-02-05","all_star":19458,"champion":12875,"challenger":3874,"contender":4536,"u23":9744,"england_1":4261,"spain_1":3609,"germany_1":3304,"france_1":3299,"belgium":1413,"netherlands":1674,"usa":1663,"europe":16224,"america":2835,"asia":527,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":35,"date":"2026-02-06","all_star":19306,"champion":12438,"challenger":3676,"contender":4359,"u23":9363,"england_1":4127,"spain_1":3534,"germany_1":3230,"france_1":3045,"belgium":1359,"netherlands":1655,"usa":1709,"europe":15545,"america":2841,"asia":526,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":34,"date":"2026-02-07","all_star":18461,"champion":12337,"challenger":3668,"contender":4336,"u23":9133,"england_1":3946,"spain_1":3606,"germany_1":3192,"france_1":3142,"belgium":1360,"netherlands":1755,"usa":1681,"europe":15415,"america":2906,"asia":523,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":33,"date":"2026-02-08","all_star":19781,"champion":13492,"challenger":3894,"contender":4743,"u23":9804,"england_1":4396,"spain_1":3960,"germany_1":3366,"france_1":3298,"belgium":1472,"netherlands":1837,"usa":1877,"europe":16820,"america":3110,"asia":564,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":32,"date":"2026-02-09","all_star":19781,"champion":13492,"challenger":3894,"contender":4743,"u23":9804,"england_1":4396,"spain_1":3960,"germany_1":3366,"france_1":3298,"belgium":1472,"netherlands":1837,"usa":1877,"europe":16820,"america":3110,"asia":564,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":31,"date":"2026-02-10","all_star":19382,"champion":14990,"challenger":3866,"contender":5149,"u23":10281,"england_1":4645,"spain_1":4375,"germany_1":4181,"france_1":3480,"belgium":1580,"netherlands":2008,"usa":1674,"europe":18509,"america":2866,"asia":599,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":30,"date":"2026-02-11","all_star":19382,"champion":14990,"challenger":3866,"contender":5149,"u23":10281,"england_1":4645,"spain_1":4375,"germany_1":4181,"france_1":3480,"belgium":1580,"netherlands":2008,"usa":1674,"europe":18509,"america":2866,"asia":599,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":29,"date":"2026-02-12","all_star":31888,"champion":12977,"challenger":3546,"contender":4573,"u23":12996,"england_1":4478,"spain_1":3719,"germany_1":3242,"france_1":3081,"belgium":1305,"netherlands":1660,"usa":20417,"europe":15850,"america":21236,"asia":3612,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":28,"date":"2026-02-13","all_star":26431,"champion":12698,"challenger":3160,"contender":4482,"u23":11269,"england_1":4387,"spain_1":3705,"germany_1":3179,"france_1":2990,"belgium":1851,"netherlands":1575,"usa":13833,"europe":15479,"america":14729,"asia":2750,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":27,"date":"2026-02-14","all_star":27049,"champion":12586,"challenger":3562,"contender":4677,"u23":11411,"england_1":4231,"spain_1":3728,"germany_1":3177,"france_1":2986,"belgium":1359,"netherlands":1689,"usa":13833,"europe":15619,"america":14797,"asia":3693,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":26,"date":"2026-02-15","all_star":26940,"champion":12586,"challenger":3474,"contender":4577,"u23":11340,"england_1":4231,"spain_1":3728,"germany_1":3177,"france_1":2986,"belgium":1344,"netherlands":1686,"usa":13833,"europe":15517,"america":14799,"asia":3635,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":25,"date":"2026-02-16","all_star":26977,"champion":12586,"challenger":3536,"contender":4682,"u23":11372,"england_1":4231,"spain_1":3728,"germany_1":3177,"france_1":2986,"belgium":1346,"netherlands":1696,"usa":13833,"europe":15597,"america":14799,"asia":3622,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":24,"date":"2026-02-17","all_star":26620,"champion":12881,"challenger":3448,"contender":4914,"u23":11026,"england_1":3907,"spain_1":3764,"germany_1":3538,"france_1":3202,"belgium":1402,"netherlands":1733,"usa":13358,"europe":16080,"america":14142,"asia":3363,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":23,"date":"2026-02-18","all_star":28012,"champion":12328,"challenger":3382,"contender":4897,"u23":11351,"england_1":3869,"spain_1":3502,"germany_1":3479,"france_1":2969,"belgium":1331,"netherlands":1513,"usa":13281,"europe":15504,"america":14012,"asia":6679,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":22,"date":"2026-02-19","all_star":24668,"champion":9455,"challenger":3381,"contender":4538,"u23":10447,"england_1":2298,"spain_1":2074,"germany_1":3357,"france_1":2212,"belgium":1330,"netherlands":1623,"usa":11623,"europe":13060,"america":12386,"asia":6443,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":21,"date":"2026-02-20","all_star":24668,"champion":9455,"challenger":3381,"contender":4538,"u23":10447,"england_1":2298,"spain_1":2074,"germany_1":3357,"france_1":2212,"belgium":1330,"netherlands":1623,"usa":11623,"europe":13060,"america":12386,"asia":6443,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":20,"date":"2026-02-21","all_star":25314,"champion":10926,"challenger":3371,"contender":4922,"u23":11164,"england_1":2303,"spain_1":2708,"germany_1":3449,"france_1":3066,"belgium":1319,"netherlands":1645,"usa":11975,"europe":14501,"america":12730,"asia":5170,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":19,"date":"2026-02-22","all_star":24332,"champion":12645,"challenger":3380,"contender":4876,"u23":10222,"england_1":3945,"spain_1":3555,"germany_1":3607,"france_1":3070,"belgium":1345,"netherlands":1643,"usa":9942,"europe":15878,"america":10694,"asia":5007,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":18,"date":"2026-02-23","all_star":24401,"champion":12390,"challenger":3333,"contender":4788,"u23":10418,"england_1":3905,"spain_1":3450,"germany_1":3571,"france_1":3018,"belgium":1347,"netherlands":1646,"usa":11103,"europe":15512,"america":11811,"asia":4773,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":17,"date":"2026-02-24","all_star":22060,"champion":11653,"challenger":3228,"contender":4745,"u23":9592,"england_1":3751,"spain_1":3454,"germany_1":3308,"france_1":2893,"belgium":1307,"netherlands":1618,"usa":9662,"europe":14602,"america":10381,"asia":4377,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":16,"date":"2026-02-25","all_star":21664,"champion":11350,"challenger":3155,"contender":5063,"u23":9196,"england_1":3549,"spain_1":3332,"germany_1":3308,"france_1":2826,"belgium":1289,"netherlands":1528,"usa":9266,"europe":14232,"america":10363,"asia":4127,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":15,"date":"2026-02-26","all_star":21664,"champion":11350,"challenger":3155,"contender":5063,"u23":9196,"england_1":3549,"spain_1":3332,"germany_1":3308,"france_1":2826,"belgium":1289,"netherlands":1528,"usa":9266,"europe":14232,"america":10363,"asia":4127,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":14,"date":"2026-02-27","all_star":22877,"champion":10968,"challenger":3073,"contender":6005,"u23":9149,"england_1":3577,"spain_1":3306,"germany_1":3011,"france_1":2476,"belgium":1320,"netherlands":1521,"usa":8938,"europe":14612,"america":10366,"asia":4117,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":13,"date":"2026-02-28","all_star":22877,"champion":10968,"challenger":3073,"contender":6005,"u23":9149,"england_1":3577,"spain_1":3306,"germany_1":3011,"france_1":2476,"belgium":1320,"netherlands":1521,"usa":8938,"europe":14612,"america":10366,"asia":4117,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":12,"date":"2026-03-01","all_star":23616,"champion":11244,"challenger":3137,"contender":7150,"u23":9215,"england_1":3774,"spain_1":3394,"germany_1":3096,"france_1":2759,"belgium":1338,"netherlands":1614,"usa":7776,"europe":15831,"america":9455,"asia":4222,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":11,"date":"2026-03-02","all_star":25283,"champion":11466,"challenger":3664,"contender":7437,"u23":9678,"england_1":3849,"spain_1":3457,"germany_1":3039,"france_1":2776,"belgium":1283,"netherlands":1605,"usa":8194,"europe":16202,"america":10419,"asia":3967,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":10,"date":"2026-03-03","all_star":24527,"champion":11479,"challenger":3619,"contender":7161,"u23":10085,"england_1":3958,"spain_1":3444,"germany_1":3008,"france_1":2728,"belgium":1276,"netherlands":1600,"usa":7908,"europe":16160,"america":9766,"asia":3662,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":9,"date":"2026-03-04","all_star":24527,"champion":11479,"challenger":3619,"contender":7161,"u23":10085,"england_1":3958,"spain_1":3444,"germany_1":3008,"france_1":2728,"belgium":1276,"netherlands":1600,"usa":7908,"europe":16160,"america":9766,"asia":3662,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":8,"date":"2026-03-05","all_star":20887,"champion":11491,"challenger":3133,"contender":6416,"u23":9331,"england_1":4055,"spain_1":3332,"germany_1":2901,"france_1":2628,"belgium":1256,"netherlands":1526,"usa":5753,"europe":14943,"america":8075,"asia":3105,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":7,"date":"2026-03-06","all_star":22242,"champion":11052,"challenger":3367,"contender":7451,"u23":9630,"england_1":3925,"spain_1":3297,"germany_1":2893,"france_1":2580,"belgium":1227,"netherlands":1447,"usa":6570,"europe":15153,"america":9374,"asia":3017,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":6,"date":"2026-03-07","all_star":24901,"champion":10646,"challenger":3585,"contender":8103,"u23":9148,"england_1":3683,"spain_1":3174,"germany_1":2877,"france_1":2546,"belgium":1245,"netherlands":1458,"usa":8161,"europe":16081,"america":10391,"asia":3146,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":5,"date":"2026-03-08","all_star":26080,"champion":10646,"challenger":3660,"contender":8030,"u23":9350,"england_1":3379,"spain_1":3201,"germany_1":3023,"france_1":2629,"belgium":1262,"netherlands":1510,"usa":8065,"europe":15619,"america":10574,"asia":3418,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":4,"date":"2026-03-09","all_star":25612,"champion":10627,"challenger":3577,"contender":8898,"u23":9464,"england_1":3478,"spain_1":3251,"germany_1":2837,"france_1":2611,"belgium":1258,"netherlands":1486,"usa":7507,"europe":16061,"america":10301,"asia":3221,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":3,"date":"2026-03-10","all_star":24277,"champion":10717,"challenger":3459,"contender":9134,"u23":9861,"england_1":3478,"spain_1":3305,"germany_1":2907,"france_1":2639,"belgium":1210,"netherlands":1462,"usa":7127,"europe":15996,"america":10322,"asia":3184,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":2,"date":"2026-03-11","all_star":24277,"champion":10717,"challenger":3459,"contender":9136,"u23":9861,"england_1":3478,"spain_1":3305,"germany_1":2907,"france_1":2639,"belgium":1210,"netherlands":1462,"usa":7127,"europe":15996,"america":10322,"asia":3184,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"},{"id":1,"date":"2026-03-12","all_star":23112,"champion":10702,"challenger":3169,"contender":8648,"u23":9157,"england_1":3485,"spain_1":3335,"germany_1":2956,"france_1":2592,"belgium":1196,"netherlands":1443,"usa":6411,"europe":15473,"america":9407,"asia":3015,"created_at":"2026-03-13T10:10:22.000000Z","updated_at":"2026-03-13T10:10:22.000000Z"}];
+    const pricesData = allPricesData.filter((_, index) => index % 2 === 0);
+    
+    const selectedCompetitions = ["all_star"];
+    const competitionLabels = {"all_star":"All Star","champion":"Champion","challenger":"Challenger","contender":"Contender","u23":"U23","england_1":"England 1","spain_1":"Spain 1","germany_1":"Germany 1","france_1":"France 1","belgium":"Belgium","netherlands":"Netherlands","usa":"USA","europe":"Europe","america":"America","asia":"Asia"};
+
+    console.log('Prices Data:', pricesData);
+    console.log('Selected Competitions:', selectedCompetitions);
+
+    // Filter labels to only include months
+    const labels = pricesData.map(item => {
+        const date = new Date(item.date);
+        return date.toLocaleDateString('en-US', { day: 'numeric', month: 'short', year: 'numeric' });
+    });
+
+    const colors = [
+        '#3b82f6', '#ef4444', '#10b981', '#f59e0b', '#6366f1', 
+        '#ec4899', '#8b5cf6', '#14b8a6', '#f97316', '#06b6d4',
+        '#d946ef', '#84cc16', '#475569', '#991b1b', '#1e40af'
+    ];
+
+    const datasets = selectedCompetitions.map((comp, index) => {
+        return {
+            label: competitionLabels[comp],
+            data: pricesData.map(item => item[comp]),
+            borderColor: colors[index % colors.length],
+            backgroundColor: colors[index % colors.length] + '20',
+            borderWidth: 2,
+            tension: 0.3,
+            fill: false
+        };
+    });
+
+    new Chart(ctx, {
+        type: 'line',
+        data: {
+            labels: labels,
+            datasets: datasets
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            scales: {
+                x: {
+                    title: {
+                        display: true,
+                        text: 'Date'
+                    },
+                    ticks: {
+                        maxRotation: 45,
+                        minRotation: 45,
+                        autoSkip: true,
+                        maxTicksLimit: 20
+                    }
+                },
+                y: {
+                    title: {
+                        display: true,
+                        text: 'Price (Top 100)'
+                    },
+                    beginAtZero: true
+                }
+            },
+            plugins: {
+                legend: {
+                    position: 'top',
+                },
+                tooltip: {
+                    mode: 'index',
+                    intersect: false,
+                }
+            }
+        }
+    });
+</script>
+<script src="https://sorarescore.github.io/website-test/site_test.js?v=71a224fa"></script></body>
+</html>

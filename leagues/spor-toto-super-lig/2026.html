@@ -1,0 +1,2337 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head><meta name="robots" content="noindex,nofollow">
+  <meta name="ga-site-verification" content="tRq6KarMtxjZ_Brir7W8FtxP" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO Meta Tags -->
+  <title>SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare</title>
+  <meta name="description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta name="keywords" content="Sorare, SorareScore, Sorare statistics, Sorare data, Sorare predictions, team optimization, fantasy football, player analysis, Sorare scouting, Sorare cards, Sorare strategy, Sorare tools, Sorare data, Sorare stats, Sorare predictions, Sorare analytics, Sorare optimization, fantasy football tools, football data, lineup builder, Sorare player stats, Sorare insights, football predictions">
+  <meta name="author" content="SorareScore">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:title" content="SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare">
+  <meta property="og:description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta property="og:image" content="https://sorarescore.github.io/website-test/images/og-image.jpg">
+  <meta property="og:url" content="https://sorarescore.github.io/website-test/leagues/spor-toto-super-lig/2026">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare">
+  <meta name="twitter:description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta name="twitter:image" content="https://sorarescore.github.io/website-test/images/og-image.jpg">
+  <meta name="csrf-token" content="">
+      
+    <meta name="sorarescore-extension-token" content="21PUGSFspY6SmdivvND8AqFRJE57DUborbC9e1rSba8j8hMcGYjGMGow4gtH2C6W">
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1JT02JBBT5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-1JT02JBBT5');
+  </script>
+
+  <!-- Fonts, Bootstrap & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+  <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js'></script>
+
+  
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--bs-body-color);
+      min-height: 100vh;
+      position: relative;
+              background: linear-gradient(to bottom, #4794ce, #225da0) !important;
+            background-attachment: fixed !important;
+    }
+
+        body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-image: url('https://sorarescore.github.io/website-test/images/field.jpg');
+      background-size: cover;
+      background-position: center bottom;
+      opacity: 0.3;
+      z-index: -1;
+      pointer-events: none;
+    }
+    
+
+    /* Soften blocks */
+    .card, 
+    .landing-card, 
+    .how-it-works,
+    .comp-card {
+        background: linear-gradient(135deg, #1b4060 0%, #2b5478 100%) !important;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1) !important;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3) !important;
+        border-radius: 16px !important;
+    }
+
+    .card-header {        
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05) !important;
+        border-top-left-radius: 16px !important;
+        border-top-right-radius: 16px !important;
+    }
+
+    .list-group-item {
+        background-color: transparent !important;
+        border-color: rgba(0, 0, 0, 0.05) !important;
+    }
+
+    .bg-light-grey {
+        background-color: rgba(255, 255, 255, 0.4) !important;
+    }
+
+    h1, 
+    h2, 
+    h3, 
+    h4, 
+    h5, 
+    h6,
+    .draft-title,
+    .section-title,
+    .how-title,
+    .draft-logo,
+    .logo-main,
+    .logo-sub {
+        color: #ffffff !important;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+        font-weight: 800 !important;
+        letter-spacing: -0.02em;
+    }
+
+    .logo-sub::before, 
+    .logo-sub::after {
+        background: #ffffff !important;
+    }
+
+    .logo-mascot { height: 80px; }
+    .navbar-brand { font-weight: 600; font-size: 1.2rem; }
+
+    /* Force light theme for alerts to keep them colored */
+    .alert {
+        --bs-bg-opacity: 1;
+        --bs-alert-bg: rgba(var(--bs-success-rgb), 0.1);
+        --bs-alert-color: var(--bs-success);
+        --bs-alert-border-color: rgba(var(--bs-success-rgb), 0.2);
+    }
+    .alert-success { 
+        background-color: #d1e7dd !important; 
+        color: #0f5132 !important; 
+        border-color: #badbcc !important; 
+    }
+    .alert-danger { 
+        background-color: #f8d7da !important; 
+        color: #842029 !important; 
+        border-color: #f5c2c7 !important; 
+    }
+    .alert-warning { 
+        background-color: #fff3cd !important; 
+        color: #664d03 !important; 
+        border-color: #ffecb5 !important; 
+    }
+    .alert-info { 
+        background-color: #cff4fc !important; 
+        color: #055160 !important; 
+        border-color: #b6effb !important; 
+    }
+    .alert-primary { 
+        background-color: #cfe2ff !important; 
+        color: #084298 !important; 
+        border-color: #bacbe6 !important; 
+    }
+
+    .hero { 
+      background-color: #e9f1fb; 
+      padding: 40px 0; 
+      border-radius: 16px; 
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+    }
+    .hero h1 { font-size: 2.5rem; font-weight: bold; color: #004080; }
+    .btn-primary { background-color: #007bff; border: none; transition: 0.3s ease; }
+    .btn-primary:hover { background-color: #0056b3; }
+    .footer { background-color: var(--footer-bg); padding: 30px 0; color: #555; }
+    .navbar-nav a { font-weight: 500; margin-left: 20px; transition: color 0.3s ease; }
+    .card-player:hover { transform: scale(1.05); box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); }
+    .dropdown-item:hover {
+      background-color: transparent !important;
+      color: inherit !important;
+    }
+
+    /* Loading overlay styles */
+    .loading-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .loading-overlay.active {
+      display: flex;
+      opacity: 1;
+    }
+    .spinner-border {
+      width: 3rem;
+      height: 3rem;
+      border-width: 0.4em;
+      color: #007bff; /* Matches your btn-primary color */
+    }
+    .loading-overlay .text-center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    #loading-message {
+      max-width: 80%;
+      font-weight: 500;
+      color: #fff;
+      opacity: 0;
+      transition: opacity 0.5s ease;
+    }
+    #loading-message.fade-out {
+      opacity: 0;
+    }
+    #loading-message.fade-in {
+      opacity: 1;
+    }
+    .swal2-container {
+      z-index: 10000; /* Higher than loading-overlay (9999) */
+    }
+
+    @media (min-width: 769px) {
+        .container, .container-lg, .container-md, .container-sm, .container-xl {
+            max-width: 1698px !important;
+        }
+    }
+
+    .hexagon-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .hexagon, .hexagon * {
+        position: relative;
+        width: 35px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: bold;
+        font-size: 16px;
+        text-align: center;
+        text-decoration: none !important;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    }
+
+    .hexagon span {
+        text-decoration: none !important;
+        display: inline-block;
+        width: auto;
+        height: auto;
+    }
+
+    a .hexagon, a:hover .hexagon, a .hexagon span, a:hover .hexagon span, a .hexagon *, a:hover .hexagon * {
+        text-decoration: none !important;
+    }
+
+    .no-underline, .no-underline:hover {
+        text-decoration: none !important;
+    }
+
+    .hexagon::before {
+        content: '';
+        position: absolute;
+        top: 2px;
+        left: 2px;
+        right: 2px;
+        bottom: 2px;
+        background: inherit;
+        border-radius: 5px;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+        z-index: -1;
+    }
+
+
+    .l5-cell {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+
+    .l5-value {
+      background-color: rgb(1, 166, 75);
+      color: white;
+      border-radius: 10%;
+      padding: 4px 6px;
+      display: inline-block;
+      min-width: 25px;
+      text-align: center;
+    }
+
+    .l5-progress {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 70%;
+      margin-top: 4px;
+    }
+
+    .l5-progress-bar {
+      width: 100%;
+      height: 4px;
+      background-color: rgb(51, 51, 51);
+      border-radius: 2px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .l5-progress-bar::before {
+      content: '';
+      display: block;
+      height: 100%;
+      width: inherit;
+      background-color: rgb(240, 154, 26);
+      border-radius: 2px;
+      width: var(--l5-percent, 0%);
+    }
+
+    .l5-percent-text {
+      font-size: 10px;
+      color: white;
+      margin-top: 2px;
+    }
+
+    thead.thead-sticky th {
+        position: sticky;
+        top: 0; /* sticky at the top */
+        background-color: #4576a5 !important; /* Dark blue background */
+        color: white !important;
+        z-index: 2; /* to stay above lines */
+    }
+
+
+
+
+    .form-control, .form-control-sm, .form-select, .form-select-sm, .form-check-input, input, select, textarea {
+        background-color: #397186 !important;
+        color: white !important;
+        border-color: #4a90e2 !important;
+    }
+
+    .form-check-input:checked {
+        background-color: #397186 !important;
+        border-color: #4a90e2 !important;
+    }
+
+    /* Accordion Custom Background */
+    .accordion-item, 
+    .accordion-button, 
+    .accordion-body {
+        background-color: #2b5478 !important;
+        color: white !important;
+    }
+
+    .accordion-button:not(.collapsed) {
+        background-color: #2b5478 !important;
+        color: white !important;
+        box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.1) !important;
+    }
+
+    .accordion-button::after {
+        filter: brightness(0) invert(1) !important;
+    }
+
+    .page-link {
+        background-color: #1a3a5a !important;
+        border-color: #2a557d !important;
+        color: #ffffff !important;
+    }
+    .page-item.active .page-link {
+        background-color: #2f5e8b !important;
+        border-color: #5d86ad !important;
+    }
+    .page-item.disabled .page-link {
+        background-color: #1a3a5a !important;
+        opacity: 0.6;
+        color: #ffffff !important;
+    }
+  </style>
+</head>
+<body>
+  <!-- Loading overlay -->
+  <div id="loading-overlay" class="loading-overlay">
+    <div class="text-center">
+      <div class="spinner-border" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+      <p id="loading-message" class="mt-3"></p>
+    </div>
+  </div>
+
+      <!-- Include Bootstrap Icons CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+:root {
+    --background: #1a1a1a;
+    --text-primary: #f8f9fa;
+    --toogle: #1a3a6e;
+    --text-secondary: #e9ecef;
+    --text-muted: #dee2e6;
+    --hero-bg: #2a2a2a;
+    --footer-bg: #2b3b52;
+    --navbar-bg: #2b3b52;
+    --navbar-collapse-bg: #3a3a3a;
+    --block-bg: #2a2a2a;
+    --dropdown-bg: #2a2a2a;
+    --dropdown-border: #4b83c8;
+    --autocomplete-bg: #2a2a2a;
+    --autocomplete-border: #444444;
+    --autocomplete-hover: #3a3a3a;
+    --input-bg: #3a3a3a;
+    --input-bg2: #e1e0e0ff;
+    --input-border: #444444;
+    --slider-bg: #2a2a2a;
+    --slider-border: #444444;
+    --carousel-caption-bg: rgba(61, 112, 163, 0.95);
+    --carousel-control-bg: rgba(0, 0, 0, 0.7);
+    --carousel-control-border: #e0e0e0;
+    --shadow: rgba(0, 0, 0, 0.3);
+    --shadow-hover: rgba(0, 0, 0, 0.3);
+    --thead-bg: #2a2a2a;
+    --thead-bg3: #3a3a3a;
+    --hexagon-bg: #3a3a3a;
+    --progress-bar-bg: #444444;
+    --progress-bar-fill: #f09a1a;
+    --progress-text: #b0b0b0;
+    --image-filter: none; /* For sorare_white.png */
+    --bs-card-bg-test: #1b4060;
+    --bs-card-bg-test2: #1b4060;
+    --text-versus: #bdbc55;
+    --bg-light: #383e43;
+    --bs-navbar-toggler-focus-width: 0px;
+    --nav-text-color: #ffffff;
+    --nav-text-color-down: #ffffff;
+}
+
+#player .card-body {
+    flex: 1 1 auto;
+    padding: 4px 3px !important;
+    color: var(--bs-card-color);
+}
+
+.btn-outline-primary {
+  background-color: #007bff;
+  color: #fff;
+  border-color: #007bff;
+}
+.btn-outline-warning {
+  background-color: #ffc107;
+  color: #212529;
+  border-color: #ffc107;
+}
+.btn-outline-success {
+  background-color: #28a745;
+  color: #fff;
+  border-color: #28a745;
+}
+.btn-outline-danger {
+  background-color: #dc3545;
+  color: #fff;
+  border-color: #dc3545;
+}
+
+.bg-light {
+    background-color: var(--bg-light) !important;
+}
+
+.card-body.bg-light-1 {
+    background-color: var(--bg-light) !important;
+}
+
+.card.bg-light-grey {
+    background-color: var(--bs-card-bg-test2) !important;
+}
+
+
+.bg-dark-blue {
+    background-color: #27598d !important;
+}
+
+.table tbody tr {
+    background-color: #0a3a6b !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    background-color: #0b345e !important;
+    color: var(--td-color, var(--text-primary)) !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(even) > * {
+    background-color: #153657 !important;
+    color: var(--td-color, var(--text-primary)) !important;
+}
+
+.table-hover tbody tr:hover > * {
+    background-color: #105a9e !important;
+    color: white !important;
+}
+
+.table th, .table td {
+    color: var(--td-color, var(--text-primary)) !important;
+}
+
+.case {
+    background-color: var(--thead-bg3) !important;
+}
+
+/* Navbar styling */
+.navbar {
+    background-color: var(--navbar-bg) !important;
+    padding: 0.5rem 1rem;
+    min-height: 50px;
+}
+
+.navbar-toggler:focus{
+    text-decoration: none;
+    outline: 0;
+    box-shadow: none !important;
+}
+
+.navbar-toggler {
+    background-color: var(--toogle) !important;    
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 0.8)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.navbar-brand img {
+    height: 40px;
+}
+
+/* Search input */
+#playerSearch {
+    border-radius: 0.4rem;
+    border: 1px solid var(--input-border);
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+    background-color: var(--input-bg2);
+    color: white !important;
+    transition: border 0.2s ease, box-shadow 0.2s ease;
+    width: 200px;
+}
+
+.badge {
+    font-size: 0.75rem;
+    padding: 0.25em 0.5em;
+    border-radius: 0.2rem;
+    display: inline-block;
+    min-width: 25px;
+    text-align: center;
+    color: #fff !important; /* Forces white text by default */
+}
+
+.badge.text-dark {
+    color: var(--text-primary) !important; /* Allows override with text-dark */
+}
+
+.badge-in-season {
+    background-color: #28a745; /* Green for "In season" */
+    color: #fff; /* White text for contrast */
+}
+
+.badge-classic {
+    background-color: #6c757d; /* Gray for "Classic" */
+    color: #fff; /* White text for contrast */
+}
+
+.badge-in-season:hover,
+.badge-classic:hover {
+    opacity: 0.9; /* Subtle hover effect */
+}
+
+#playerSearch::placeholder {
+    color: white !important;
+}
+
+.card{
+    background-color: var(--bs-card-bg-test) !important;
+}
+
+.list-group {
+    --bs-list-group-bg: #365D7F  !important;
+}
+
+.vs-cell, .score-text-cell{
+    color: var(--text-versus) !important;
+}
+
+.text-muted {
+    color: var(--text-primary) !important;
+}
+
+.accordion-button {
+    color: var(--text-primary) !important;
+}
+
+.text-muted .fw-semibold  {
+    color: var(--text-primary) !important;
+}
+
+#playerSearch:focus {
+    outline: none;
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.2);
+}
+
+#autocomplete-list:empty {
+    display: none;
+}
+
+#autocomplete-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--autocomplete-bg);
+    border: 1px solid var(--autocomplete-border);
+    border-radius: 0 0 0.4rem 0.4rem;
+    box-shadow: 0 2px 8px var(--shadow);
+    max-height: 200px;
+    overflow-y: auto;
+    z-index: 1000;
+    margin-top: -1px;
+}
+
+#autocomplete-list li {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+    color: var(--text-primary);
+    transition: background-color 0.15s;
+}
+
+#autocomplete-list li:hover {
+    background-color: var(--autocomplete-hover);
+    cursor: pointer;
+}
+
+.nav-link {
+    font-size: 0.9rem;
+    padding: 0.4rem 0.8rem !important;
+    color: var(--nav-text-color, var(--text-primary)) !important; /* Use custom nav text color */
+}
+
+.dropdown-menu {
+    background: #293d5e;
+    border: 1px solid var(--dropdown-border);
+    border-radius: 6px;
+    box-shadow: 0 4px 10px var(--shadow);
+    padding: 0.5rem 0;
+    min-width: 295px;
+    z-index: 1000;
+    display: none;
+}
+
+.dropdown-menu.show {
+    display: block;
+}
+
+.dropdown-item {
+    color: var(--nav-text-color-down, var(--text-primary)); /* Use custom nav text color */
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding: 0.2rem 0.1rem;
+    display: flex;
+    align-items: center;
+    position: relative;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.text-dark{
+    color: var(--text-primary, var(--text-primary)) !important; /* Use custom nav text color */
+}
+
+.dropdown-item:hover {
+    color: var(--text-secondary) !important;
+    background-color: var(--autocomplete-hover);
+}
+
+.dropdown-item:hover i {
+    transform: scale(1.1);
+}
+
+.dropdown-item i {
+    margin-right: 10px;
+    font-size: 1rem;
+    transition: transform 0.2s ease, color 0.2s ease;
+    color: var(--nav-text-color-down, var(--text-primary)); /* Use custom nav text color for icons */
+}
+
+.dropdown-divider {
+    border-color: var(--dropdown-border);
+    opacity: 0.2;
+}
+
+.nav-link.dropdown-toggle {
+    position: relative;
+    padding-right: 1.6rem !important;
+    color: var(--nav-text-color, var(--text-primary)) !important; /* Use custom nav text color */
+    transition: color 0.2s ease;
+}
+
+.nav-link.dropdown-toggle:hover {
+    color: var(--nav-text-color) !important;
+    opacity: 0.8;
+}
+
+.nav-link.dropdown-toggle::after {
+    border: none;
+    content: '\f0d7';
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+    font-size: 0.7rem;
+    position: absolute;
+    right: 0.6rem;
+    top: 50%;
+    transform: translateY(-50%) rotate(0deg);
+    transition: transform 0.3s ease;
+    color: var(--dropdown-border);
+}
+
+.nav-link.dropdown-toggle.show::after {
+    transform: translateY(-50%) rotate(180deg);
+}
+
+/* Mobile-specific styles */
+@media (max-width: 992px) {
+    .navbar-nav {
+        padding: 1rem 0;
+    }
+    .dropdown-menu {
+        min-width: 100%;
+        border: none;
+        box-shadow: none;
+        background: #293d5e;
+        border-radius: 0;
+        display: block;
+        position: static !important;
+        padding: 0.5rem 1rem;
+    }
+    .dropdown-item {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+        color: var(--nav-text-color, var(--text-primary)); /* Use custom nav text color */
+    }
+    .nav-link {
+        padding: 0.5rem 1rem !important;
+        font-size: 1rem;
+        color: var(--nav-text-color, var(--text-primary)) !important; /* Use custom nav text color */
+    }
+    .nav-link.dropdown-toggle::after {
+        right: 1rem;
+    }
+    .navbar-collapse {
+        background: var(--navbar-bg);
+        border-top: 1px solid var(--autocomplete-border);
+        margin-left: -1rem;
+    }
+    .mobile-dropdown-header {
+        font-weight: 600;
+        color: var(--nav-text-color, var(--text-primary)); /* Use custom nav text color */
+        padding: 0.5rem 1rem;
+        font-size: 1.1rem;
+    }
+
+    .navbar-nav a {
+        color: var(--nav-text-color, var(--text-primary)); /* Use custom nav text color */
+    }
+}
+
+/* Footer styling */
+.footer {
+    background-color: var(--footer-bg) !important;
+    padding: 2rem 0; /* Adjusted padding */
+    border-top: 1px solid var(--input-border); /* Use theme border color */
+}
+
+.footer .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+        justify-content: space-between;
+        max-width: 1698px !important;
+    }
+}
+
+.footer-copyright,
+.footer-partners,
+.footer-partners a {
+    color: var(--nav-text-color, var(--text-primary)) !important; /* White in light mode */
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.footer-partners .partner-label {
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+    font-weight: 600;
+}
+
+.footer-partners a {
+    color: var(--text-muted); /* Slightly dimmer for links */
+    text-decoration: none;
+}
+
+.footer-partners a:hover {
+    color: var(--text-secondary); /* Hover color */
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+}
+
+.social-link {
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.social-link:hover {
+    color: #007bff !important; /* Bootstrap primary blue on hover */
+    transform: translateY(-2px);
+}
+
+.social-link i {
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+}
+
+.social-link:hover i {
+    color: #007bff !important; /* Match hover color */
+}
+
+@media (max-width: 576px) {
+    .social-link span {
+        display: none !important;
+    }
+}
+
+.text-dark{
+    color: var(--text-primary, var(--text-primary)) !important; /* Use custom nav text color */
+}.text-black{
+    color: var(--text-primary, var(--text-primary)) !important; /* Use custom nav text color */
+}
+
+/* Banner */
+    .banner {
+        background-color: #040404;
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+
+    .banner-image {
+        height: 100px;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    @media only screen and (max-width: 600px) {
+        .banner-image {
+            content: url("https://sorarescore.github.io/website-test/images/mobile-banner.jpg");
+            height: 60px;
+        }
+    }
+
+    /* Premium locked style */
+    .dropdown-item.premium-locked {
+        color: #adb5bd !important;
+        opacity: 0.7;
+    }
+    .dropdown-item.premium-locked i {
+        color: #adb5bd !important;
+    }
+    .dropdown-item.premium-locked:hover {
+        background-color: rgba(0,0,0,0.05);
+        cursor: not-allowed;
+    }
+
+    .premium-badge-text {
+        color: white !important;
+    }
+
+/* Stats block for guest users */
+</style>
+
+<nav class="navbar navbar-expand-lg shadow-sm">
+    <div class="container-fluid px-1">
+        <a class="navbar-brand d-flex align-items-center" href="https://sorarescore.github.io/website-test/dashboard.html">
+            <img src="https://sorarescore.github.io/website-test/images/logo.png" alt="Logo" class="me-2">
+        </a>
+
+        <button class="navbar-toggler phone" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <div class="position-relative me-3">
+                <input type="search" id="playerSearch" class="form-control" placeholder="Search" autocomplete="off">
+                <ul id="autocomplete-list" class="list-unstyled mb-0"></ul>
+            </div>
+
+            
+            <ul class="navbar-nav ms-auto align-items-center">
+                                    <!-- Desktop Menu -->
+                    <div class="d-none d-lg-block" style="padding-right:100px;">
+                        <ul class="navbar-nav d-flex flex-row gap-2">
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="scoutingDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-search me-1"></i> Scouting
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="scoutingDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/player-stats.html">🔍 Database - Players</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/database/teams.html">🛡️ Database - Teams</a></li>
+                                    
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/player-stats/lineup.html">🎯 Lineup Builder </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sorare-set.html">🃏 Lineup Builder Divination</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/hot-streaks.html">🔥 Lineup Builder - Hot Streaks</a></li>
+                                    
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/matchups.html">🆚 Matchup </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/matchup-calendar.html">📅 Rivals Calendar </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/transfers.html">📝 Latest transfers & rumors</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/daily-missions.html">🎯 Daily missions <span class="badge bg-success ms-2" style="font-size: 0.6rem;">NEW</span></a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="myClubDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-person-fill me-1"></i> My club
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="myClubDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/mygallery.html">⚽ Gallery</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/lowest-xp-next-level.html">🔝 Cards close to leveling up</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/profit-potential.html">💰 Cards with potential profit </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/profile.html">🛠️ My settings</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="gameweekDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-calendar-event me-1"></i> Gameweek
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="gameweekDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matches.html">⚽ Matches</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/so5-lineups.html">🧑‍🧑‍🧒‍🧒 Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/set-lineups.html">🃏 Set Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/claimed-tasks.html">🔥 Streaks</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/manager-rewards.html">💸 Rewards</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/cash.html">💰 Cash Overview</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/arena.html">🛡️ Arena</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/wheel.html">🎡 Wheel</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="marketDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-shop me-1"></i> Market
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="marketDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players-out-of-contract.html">📂 Players out of contract</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sales/top-sales-volume-today.html">📈 Top sales</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/traders/search.html">🕵️ Search for cards among traders</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/competition-prices.html">📊 Competition price trends</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/best-ratio.html">🎯 Best seal points per Euro </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/gallery-sealed-cards.html">🔓 Recoverable seal points </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="exchangesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-arrow-left-right me-1"></i> Exchanges
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="exchangesDropdown">
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/price-alerts.html">🔔 Price Alerts </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players/interested/cheapest.html">🏷️ Cheapest Cards of followed</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/bundles/marketplace.html">📦 Bundle marketplace</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/received.html">📩 Offers received </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/sent.html">📨 Offers sent </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/blog.html">
+                                    <i class="bi bi-newspaper me-1"></i> Blog
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/extension/presentation.html">
+                                    <i class="bi bi-puzzle me-1"></i> Extension
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/premium.html">
+                                    <span class="badge bg-warning premium-badge-text"><i class="bi bi-star-fill me-1"></i> PREMIUM</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Mobile Menu -->
+                    <div class="d-lg-none">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Scouting</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/player-stats.html">🔍 Database - Players</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/database/teams.html">🛡️ Database - Teams</a></li>
+                                    
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/player-stats/lineup.html">🎯 Lineup Builder</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sorare-set.html">🃏 Lineup Builder Divination</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/hot-streaks.html">🔥 Lineup Builder - Hot Streaks</a></li>
+                                    
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matchups.html">🆚 Matchup</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matchup-calendar.html">📅 Rivals Calendar</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/transfers.html">📝 Latest transfers & rumors</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/daily-missions.html">🎯 Daily missions <span class="badge bg-success ms-2" style="font-size: 0.6rem;">NEW</span></a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">My club</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/mygallery.html">⚽ Gallery</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/lowest-xp-next-level.html">🔝 Cards close to leveling up</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/profit-potential.html">💰 Cards with potential profit </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/profile.html">🛠️ My settings</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Gameweek</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matches.html">⚽ Matches</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/so5-lineups.html">🧑‍🧑‍🧒‍🧒 Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/set-lineups.html">🃏 Set Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/claimed-tasks.html">🔥 Streaks</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/manager-rewards.html">💸 Rewards</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/cash.html">💰 Cash Overview</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/arena.html">🛡️ Arena</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/wheel.html">🎡 Wheel</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Market</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players-out-of-contract.html">📂 Players out of contract</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sales/top-sales-volume-today.html">📈 Top sales</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/traders/search.html">🕵️ Search for cards among traders</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/competition-prices.html">📊 Competition price trends</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/best-ratio.html">🎯 Best seal points per Euro </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/gallery-sealed-cards.html">🔓 Recoverable seal points </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Exchanges</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/price-alerts.html">🔔 Price Alerts </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players/interested/cheapest.html">🏷️ Cheapest Cards of followed</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/bundles/marketplace.html">📦 Bundle marketplace</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/received.html">📩 Offers received </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/sent.html">📨 Offers sent </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="dropdown-item" href="https://sorarescore.github.io/website-test/extension/presentation.html">
+                                    <i class="bi bi-puzzle me-1"></i> Extension
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/premium.html">
+                                    <div class="mobile-dropdown-header"><span class="badge bg-warning text-dark"><i class="bi bi-star-fill me-1"></i> PREMIUM</span></div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                
+                <li class="nav-item ms-2">
+                                                                    <form method="POST" action="#" data-page-absente="/logout" class="d-inline">
+                            <input type="hidden" name="_token" value="" autocomplete="off">                            <button type="submit" class="btn btn-danger btn-logout" aria-label="Log out">
+                                <i class="fas fa-sign-out-alt"></i>
+                            </button>
+                        </form>
+                                    </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  localStorage.removeItem('hasReloaded');
+});
+
+document.addEventListener('DOMContentLoaded', () => {
+    const html = document.documentElement;
+    html.setAttribute('data-theme', 'dark');
+    html.setAttribute('data-bs-theme', 'dark');
+    localStorage.setItem('theme', 'dark');
+
+    // Player search
+    const searchInput = document.getElementById('playerSearch');
+    const resultsList = document.getElementById('autocomplete-list');
+    let timeout;
+    let results = [];
+
+    if (searchInput && resultsList) {
+        searchInput.addEventListener('input', () => {
+            clearTimeout(timeout);
+            const query = searchInput.value.trim();
+
+            if (query.length < 2) {
+                resultsList.innerHTML = '';
+                return;
+            }
+
+            timeout = setTimeout(() => {
+                fetch(`/api/player-search?query=${encodeURIComponent(query)}`)
+                    .then(res => res.json())
+                    .then(data => {
+                        results = data;
+                        resultsList.innerHTML = '';
+
+                        data.forEach(item => {
+                            const li = document.createElement('li');
+                            li.textContent = item.type === 'user' ? `👤 ${item.name}` : 
+                                            item.type === 'team' ? `👥 ${item.name}` : 
+                                            `⚽ ${item.name}`;
+                            li.addEventListener('click', () => {
+                                window.location.href = item.type === 'user' ? `/managers/${item.slug}` : 
+                                                      item.type === 'team' ? `/team/${item.slug}` : 
+                                                      `/player/${item.slug}`;
+                            });
+                            resultsList.appendChild(li);
+                        });
+                    });
+            }, 300);
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!searchInput.contains(e.target) && !resultsList.contains(e.target)) {
+                resultsList.innerHTML = '';
+            }
+        });
+
+        searchInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                const match = results.find(p => p.name.toLowerCase() === searchInput.value.trim().toLowerCase());
+                if (match) {
+                    window.location.href = match.type === 'user' ? `/managers/${match.slug}` : 
+                                          match.type === 'team' ? `/team/${match.slug}` : 
+                                          `/player/${match.slug}`;
+                }
+            }
+        });
+    }    
+
+    // Initialize tooltips
+    const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+    tooltipTriggerList.forEach(tooltipTriggerEl => {
+        new bootstrap.Tooltip(tooltipTriggerEl);
+    });
+});
+</script>  
+  <main class="py-3" style="min-height: 70vh;">
+    
+<br/>
+<div class="container mx-auto">
+    <div class="row justify-content-center">
+        <!-- League Title and Logo (Centered) -->
+        <div class="col-md-12 text-center mb-4">
+            <div class="d-flex justify-content-center align-items-center flex-wrap">
+                                    <img src="https://assets.sorare.com/competition/9554493f-989b-4667-aa8c-3ac12df017aa/picture/low_res-910aa9730406880d59e77db0557c5938.png" alt="Süper Lig logo" class="me-2" style="height: 70px; object-fit: contain;">
+                                <h3 class="mb-0">
+                    Süper Lig Standings - Season 2026-2027
+                </h3>
+            </div>
+        </div>
+
+        <!-- Standings, Past Matches, Next Matches -->
+        <div class="col-md-12" style="max-width: 1300px; width: 100%;">
+            <div class="row">
+                <!-- League Standings -->
+                                    <div class="col-md-8 mb-4">
+                        <div class="card h-100">
+                            <div class="card-header d-flex justify-content-between align-items-center">
+                                <h5 class="mb-0">Süper Lig Standings</h5>
+                                <a href="https://sorarescore.github.io/website-test/leagues/spor-toto-super-lig/2026.html" class="text-decoration-none text-light">
+                                    <h5 class="mb-0">View All</h5>
+                                </a>
+                            </div>
+                            <div class="card-body p-0">
+                                <div class="table-responsive">
+                                    <table class="table table-striped table-hover mb-0">
+                                        <thead class="bg-dark-blue text-white thead-sticky">
+                                            <tr>
+                                                <th class="text-white">#</th>
+                                                <th class="text-white">Team</th>
+                                                <th class="text-white">Pts</th>
+                                                <th class="text-white">MP</th>
+                                                <th class="text-white">W</th>
+                                                <th class="text-white">D</th>
+                                                <th class="text-white">L</th>
+                                                <th class="text-white">GF</th>
+                                                <th class="text-white">GA</th>
+                                            </tr>
+                                        </thead>
+                                    <tbody>
+                                                                                    <tr class="">
+                                                <td>1</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/galatasaray-istanbul" class="text-decoration-none text-muted">
+                                                                                                                Galatasaray...
+                                                    </a>
+                                                </td>
+                                                <td>38</td>
+                                                <td>15</td>
+                                                <td>12</td>
+                                                <td>2</td>
+                                                <td>1</td>
+                                                <td>37</td>
+                                                <td>19</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>2</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/trabzonspor-trabzon" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/00dea78e-f653-4287-8257-0f9671cbd08a/unlicensed_picture/0604368194791d74d4917a78c8f66b6a.png" alt="Trabzonspor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Trabzonspor...
+                                                    </a>
+                                                </td>
+                                                <td>34</td>
+                                                <td>15</td>
+                                                <td>11</td>
+                                                <td>1</td>
+                                                <td>3</td>
+                                                <td>32</td>
+                                                <td>11</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>3</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/besiktas-istanbul" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/3fcd2234-b356-4339-a65c-24e1f43810ad/unlicensed_picture/1bc9bb1bc54cdbb7477aa5b61b6e45c5.png" alt="Beşiktaş Jimnastik Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Beşiktaş Jim...
+                                                    </a>
+                                                </td>
+                                                <td>32</td>
+                                                <td>15</td>
+                                                <td>10</td>
+                                                <td>2</td>
+                                                <td>3</td>
+                                                <td>37</td>
+                                                <td>18</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>4</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/amed-diyarbakir" class="text-decoration-none text-muted">
+                                                                                                                Amed Sportif...
+                                                    </a>
+                                                </td>
+                                                <td>30</td>
+                                                <td>15</td>
+                                                <td>9</td>
+                                                <td>3</td>
+                                                <td>3</td>
+                                                <td>35</td>
+                                                <td>19</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>5</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/fenerbahce-istanbul" class="text-decoration-none text-muted">
+                                                                                                                Fenerbahçe S...
+                                                    </a>
+                                                </td>
+                                                <td>27</td>
+                                                <td>15</td>
+                                                <td>8</td>
+                                                <td>3</td>
+                                                <td>4</td>
+                                                <td>39</td>
+                                                <td>15</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>6</td>
+                                                <td>
+                                                    <a href="https://sorarescore.github.io/website-test/team/kasimpasa-istanbul.html" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/ce30480a-b4a6-4e17-b1e1-79442ec5af00/unlicensed_picture/70f3d9b79f9670cacaf65bc79e1175ac.png" alt="Kasımpaşa Spor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Kasımpaşa Sp...
+                                                    </a>
+                                                </td>
+                                                <td>27</td>
+                                                <td>15</td>
+                                                <td>7</td>
+                                                <td>6</td>
+                                                <td>2</td>
+                                                <td>23</td>
+                                                <td>16</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>7</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/kocaelispor-izmet" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/be78c9c0-aa14-4a3a-948b-e37ce418607d/unlicensed_picture/324fea9c004c3206e69c12ebe702116b.png" alt="Kocaelispor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Kocaelispor...
+                                                    </a>
+                                                </td>
+                                                <td>27</td>
+                                                <td>15</td>
+                                                <td>8</td>
+                                                <td>3</td>
+                                                <td>4</td>
+                                                <td>20</td>
+                                                <td>14</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>8</td>
+                                                <td>
+                                                    <a href="https://sorarescore.github.io/website-test/team/istanbul-basaksehir-istanbul.html" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/de27eb35-9c60-4d97-a968-92de6ac3c9ac/unlicensed_picture/b3093fd2a55e2de44d2f7c5918f2fc09.png" alt="İstanbul Başakşehir Futbol Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                İstanbul Baş...
+                                                    </a>
+                                                </td>
+                                                <td>24</td>
+                                                <td>15</td>
+                                                <td>7</td>
+                                                <td>3</td>
+                                                <td>5</td>
+                                                <td>30</td>
+                                                <td>24</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>9</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/rizespor-rize" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/3be43e24-740c-4c9c-88e9-8ba8498e365f/unlicensed_picture/e4aa5f436381203c5ad96d9f15d36fc7.png" alt="Çaykur Rize Spor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Çaykur Rize...
+                                                    </a>
+                                                </td>
+                                                <td>23</td>
+                                                <td>15</td>
+                                                <td>7</td>
+                                                <td>2</td>
+                                                <td>6</td>
+                                                <td>22</td>
+                                                <td>21</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>10</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/goztepe-izmir" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/13d8c9b1-ed46-4453-ac5e-52ba6614d5b6/unlicensed_picture/b9c2c2b91e324c9c0546c8fd1c023268.png" alt="Göztepe Spor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Göztepe Spor...
+                                                    </a>
+                                                </td>
+                                                <td>22</td>
+                                                <td>15</td>
+                                                <td>6</td>
+                                                <td>4</td>
+                                                <td>5</td>
+                                                <td>27</td>
+                                                <td>22</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>11</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/yeni-corumspor-corum" class="text-decoration-none text-muted">
+                                                                                                                Yeni Çorumsp...
+                                                    </a>
+                                                </td>
+                                                <td>16</td>
+                                                <td>15</td>
+                                                <td>5</td>
+                                                <td>1</td>
+                                                <td>9</td>
+                                                <td>23</td>
+                                                <td>33</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>12</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/genclerbirligi-ankara" class="text-decoration-none text-muted">
+                                                                                                                Gençlerbirli...
+                                                    </a>
+                                                </td>
+                                                <td>15</td>
+                                                <td>15</td>
+                                                <td>4</td>
+                                                <td>3</td>
+                                                <td>8</td>
+                                                <td>15</td>
+                                                <td>26</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>13</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/bb-erzurumspor-erzurum" class="text-decoration-none text-muted">
+                                                                                                                Büyükşehir B...
+                                                    </a>
+                                                </td>
+                                                <td>15</td>
+                                                <td>15</td>
+                                                <td>4</td>
+                                                <td>3</td>
+                                                <td>8</td>
+                                                <td>12</td>
+                                                <td>24</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>14</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/konyaspor-konya" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/6aa946b7-b6e3-457c-b70d-13ed20ecec01/unlicensed_picture/d35d32172c3b092fc476d1f8ec6cd3f9.png" alt="Tümosan Konyaspor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Tümosan Kony...
+                                                    </a>
+                                                </td>
+                                                <td>14</td>
+                                                <td>15</td>
+                                                <td>4</td>
+                                                <td>2</td>
+                                                <td>9</td>
+                                                <td>13</td>
+                                                <td>22</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>15</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/alanyaspor-alanya" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/8b6dd478-3822-422f-8942-9d254c6f3242/unlicensed_picture/6409c4cb21d5752743c41527c6d4b656.png" alt="Alanyaspor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Alanyaspor K...
+                                                    </a>
+                                                </td>
+                                                <td>13</td>
+                                                <td>15</td>
+                                                <td>3</td>
+                                                <td>4</td>
+                                                <td>8</td>
+                                                <td>13</td>
+                                                <td>25</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>16</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/samsunspor-samsun" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/3043f7c9-4238-4ce2-8a80-1d8ba5f08c88/unlicensed_picture/b6e7d0dbc6b7d13354c5350fb4347b00.png" alt="Samsunspor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Samsunspor K...
+                                                    </a>
+                                                </td>
+                                                <td>13</td>
+                                                <td>15</td>
+                                                <td>4</td>
+                                                <td>1</td>
+                                                <td>10</td>
+                                                <td>19</td>
+                                                <td>36</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>17</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/gazisehir-gaziantep-gaziantep" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/a2e07300-2025-4ef1-aa3e-a871875436b1/unlicensed_picture/477c76ba5494ab9b3d5679dfc3d6b896.png" alt="Gazişehir Gaziantep Futbol Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Gazişehir Ga...
+                                                    </a>
+                                                </td>
+                                                <td>8</td>
+                                                <td>15</td>
+                                                <td>2</td>
+                                                <td>2</td>
+                                                <td>11</td>
+                                                <td>11</td>
+                                                <td>27</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>18</td>
+                                                <td>
+                                                    <a href="https://sorarescore.github.io/website-test/team/eyupspor-istanbul.html" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/fa57973b-4da5-4608-8d87-ca807ec4f0d4/unlicensed_picture/a638ed9bf3f4b2397d0189e97fe6b5d9.png" alt="Eyüp Spor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Eyüp Spor Ku...
+                                                    </a>
+                                                </td>
+                                                <td>4</td>
+                                                <td>15</td>
+                                                <td>1</td>
+                                                <td>1</td>
+                                                <td>13</td>
+                                                <td>4</td>
+                                                <td>40</td>
+                                            </tr>
+                                                                            </tbody>
+                                </table>
+                            </div> <!-- table-responsive -->
+                        </div> <!-- card-body -->
+                    </div> <!-- card -->
+                </div> <!-- col-md-8 -->
+
+                <!-- Matches Column (Last Matches followed by Next Matches) -->
+                <div class="col-md-4 mb-4">
+                    <!-- Last Matches -->
+                                            <div class="card">
+                            <div class="card-header">
+                                <h5 class="mb-0">Last Matches</h5>
+                            </div>
+                            <div class="card-body">
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A354e7d8b-7c0b-4cc3-861c-456c36585d65" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/a2e07300-2025-4ef1-aa3e-a871875436b1/unlicensed_picture/477c76ba5494ab9b3d5679dfc3d6b896.png" alt="Gazişehir Gaziantep Futbol Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Gazişehir Ga...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A354e7d8b-7c0b-4cc3-861c-456c36585d65" target="_blank" class="text-decoration-none text-muted">
+                                            1 - 3
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A354e7d8b-7c0b-4cc3-861c-456c36585d65" target="_blank" class="text-decoration-none text-muted">
+                                                Beşiktaş Jim...
+                                                                                                    <img src="https://assets.sorare.com/team/3fcd2234-b356-4339-a65c-24e1f43810ad/unlicensed_picture/1bc9bb1bc54cdbb7477aa5b61b6e45c5.png" alt="Beşiktaş Jimnastik Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A45343cf1-728d-4b22-ace4-2c2e978e059a" target="_blank" class="text-decoration-none text-muted">
+                                                                                                Fenerbahçe S...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A45343cf1-728d-4b22-ace4-2c2e978e059a" target="_blank" class="text-decoration-none text-muted">
+                                            3 - 1
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A45343cf1-728d-4b22-ace4-2c2e978e059a" target="_blank" class="text-decoration-none text-muted">
+                                                Trabzonspor...
+                                                                                                    <img src="https://assets.sorare.com/team/00dea78e-f653-4287-8257-0f9671cbd08a/unlicensed_picture/0604368194791d74d4917a78c8f66b6a.png" alt="Trabzonspor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A750e26e1-8080-419a-9d07-5d2f62e02e13" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/13d8c9b1-ed46-4453-ac5e-52ba6614d5b6/unlicensed_picture/b9c2c2b91e324c9c0546c8fd1c023268.png" alt="Göztepe Spor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Göztepe Spor...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A750e26e1-8080-419a-9d07-5d2f62e02e13" target="_blank" class="text-decoration-none text-muted">
+                                            3 - 1
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A750e26e1-8080-419a-9d07-5d2f62e02e13" target="_blank" class="text-decoration-none text-muted">
+                                                Tümosan Kony...
+                                                                                                    <img src="https://assets.sorare.com/team/6aa946b7-b6e3-457c-b70d-13ed20ecec01/unlicensed_picture/d35d32172c3b092fc476d1f8ec6cd3f9.png" alt="Tümosan Konyaspor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3Ac81dbda9-c2d3-4d2c-ba39-5dd34dcff8eb" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/3be43e24-740c-4c9c-88e9-8ba8498e365f/unlicensed_picture/e4aa5f436381203c5ad96d9f15d36fc7.png" alt="Çaykur Rize Spor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Çaykur Rize...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3Ac81dbda9-c2d3-4d2c-ba39-5dd34dcff8eb" target="_blank" class="text-decoration-none text-muted">
+                                            2 - 0
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3Ac81dbda9-c2d3-4d2c-ba39-5dd34dcff8eb" target="_blank" class="text-decoration-none text-muted">
+                                                İstanbul Baş...
+                                                                                                    <img src="https://assets.sorare.com/team/de27eb35-9c60-4d97-a968-92de6ac3c9ac/unlicensed_picture/b3093fd2a55e2de44d2f7c5918f2fc09.png" alt="İstanbul Başakşehir Futbol Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A39c76115-d07f-441f-a54f-9f872bec17ad" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/be78c9c0-aa14-4a3a-948b-e37ce418607d/unlicensed_picture/324fea9c004c3206e69c12ebe702116b.png" alt="Kocaelispor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Kocaelispor...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A39c76115-d07f-441f-a54f-9f872bec17ad" target="_blank" class="text-decoration-none text-muted">
+                                            2 - 1
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A39c76115-d07f-441f-a54f-9f872bec17ad" target="_blank" class="text-decoration-none text-muted">
+                                                Gençlerbirli...
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A79e1ffb9-2265-45e7-95b3-62a05ea23c8d" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/fa57973b-4da5-4608-8d87-ca807ec4f0d4/unlicensed_picture/a638ed9bf3f4b2397d0189e97fe6b5d9.png" alt="Eyüp Spor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Eyüp Spor Ku...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A79e1ffb9-2265-45e7-95b3-62a05ea23c8d" target="_blank" class="text-decoration-none text-muted">
+                                            0 - 4
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A79e1ffb9-2265-45e7-95b3-62a05ea23c8d" target="_blank" class="text-decoration-none text-muted">
+                                                Galatasaray...
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A862c3153-4115-47ca-b2b5-53ef6d5ba1e5" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/8b6dd478-3822-422f-8942-9d254c6f3242/unlicensed_picture/6409c4cb21d5752743c41527c6d4b656.png" alt="Alanyaspor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Alanyaspor K...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A862c3153-4115-47ca-b2b5-53ef6d5ba1e5" target="_blank" class="text-decoration-none text-muted">
+                                            1 - 2
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A862c3153-4115-47ca-b2b5-53ef6d5ba1e5" target="_blank" class="text-decoration-none text-muted">
+                                                Samsunspor K...
+                                                                                                    <img src="https://assets.sorare.com/team/3043f7c9-4238-4ce2-8a80-1d8ba5f08c88/unlicensed_picture/b6e7d0dbc6b7d13354c5350fb4347b00.png" alt="Samsunspor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3Ac67c85f9-7e24-405e-9135-d8c1834b17f1" target="_blank" class="text-decoration-none text-muted">
+                                                                                                Büyükşehir B...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3Ac67c85f9-7e24-405e-9135-d8c1834b17f1" target="_blank" class="text-decoration-none text-muted">
+                                            0 - 1
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3Ac67c85f9-7e24-405e-9135-d8c1834b17f1" target="_blank" class="text-decoration-none text-muted">
+                                                Kasımpaşa Sp...
+                                                                                                    <img src="https://assets.sorare.com/team/ce30480a-b4a6-4e17-b1e1-79442ec5af00/unlicensed_picture/70f3d9b79f9670cacaf65bc79e1175ac.png" alt="Kasımpaşa Spor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A8ea4c365-014c-4dac-a324-e9b7c4ef5d2e" target="_blank" class="text-decoration-none text-muted">
+                                                                                                Yeni Çorumsp...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A8ea4c365-014c-4dac-a324-e9b7c4ef5d2e" target="_blank" class="text-decoration-none text-muted">
+                                            0 - 4
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A8ea4c365-014c-4dac-a324-e9b7c4ef5d2e" target="_blank" class="text-decoration-none text-muted">
+                                                Amed Sportif...
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    
+                    <!-- Next Matches -->
+                                            <div class="card">
+                            <div class="card-header">
+                                <h5 class="mb-0">Next Matches</h5>
+                            </div>
+                            <div class="card-body">
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3Af4c60f2e-bc2e-4ad5-98dd-6bba2121f6ac" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/ce30480a-b4a6-4e17-b1e1-79442ec5af00/unlicensed_picture/70f3d9b79f9670cacaf65bc79e1175ac.png" alt="Kasımpaşa Spor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Kasımpaşa Sp...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3Af4c60f2e-bc2e-4ad5-98dd-6bba2121f6ac" target="_blank" class="text-decoration-none text-muted">
+                                            vs
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3Af4c60f2e-bc2e-4ad5-98dd-6bba2121f6ac" target="_blank" class="text-decoration-none text-muted">
+                                                Fenerbahçe S...
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A56c65d1f-86fa-448b-9e5f-86a701e046b8" target="_blank" class="text-decoration-none text-muted">
+                                                                                                Amed Sportif...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A56c65d1f-86fa-448b-9e5f-86a701e046b8" target="_blank" class="text-decoration-none text-muted">
+                                            vs
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A56c65d1f-86fa-448b-9e5f-86a701e046b8" target="_blank" class="text-decoration-none text-muted">
+                                                Göztepe Spor...
+                                                                                                    <img src="https://assets.sorare.com/team/13d8c9b1-ed46-4453-ac5e-52ba6614d5b6/unlicensed_picture/b9c2c2b91e324c9c0546c8fd1c023268.png" alt="Göztepe Spor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A800a1704-0b8c-4437-995d-b05af34ac779" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/6aa946b7-b6e3-457c-b70d-13ed20ecec01/unlicensed_picture/d35d32172c3b092fc476d1f8ec6cd3f9.png" alt="Tümosan Konyaspor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Tümosan Kony...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A800a1704-0b8c-4437-995d-b05af34ac779" target="_blank" class="text-decoration-none text-muted">
+                                            vs
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A800a1704-0b8c-4437-995d-b05af34ac779" target="_blank" class="text-decoration-none text-muted">
+                                                Eyüp Spor Ku...
+                                                                                                    <img src="https://assets.sorare.com/team/fa57973b-4da5-4608-8d87-ca807ec4f0d4/unlicensed_picture/a638ed9bf3f4b2397d0189e97fe6b5d9.png" alt="Eyüp Spor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A67792b3f-bd95-4a0b-bd94-9de28460b31f" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/de27eb35-9c60-4d97-a968-92de6ac3c9ac/unlicensed_picture/b3093fd2a55e2de44d2f7c5918f2fc09.png" alt="İstanbul Başakşehir Futbol Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                İstanbul Baş...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A67792b3f-bd95-4a0b-bd94-9de28460b31f" target="_blank" class="text-decoration-none text-muted">
+                                            vs
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A67792b3f-bd95-4a0b-bd94-9de28460b31f" target="_blank" class="text-decoration-none text-muted">
+                                                Büyükşehir B...
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A58a1ed6d-e940-482e-9a38-36775c57722c" target="_blank" class="text-decoration-none text-muted">
+                                                                                                Galatasaray...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A58a1ed6d-e940-482e-9a38-36775c57722c" target="_blank" class="text-decoration-none text-muted">
+                                            vs
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A58a1ed6d-e940-482e-9a38-36775c57722c" target="_blank" class="text-decoration-none text-muted">
+                                                Alanyaspor K...
+                                                                                                    <img src="https://assets.sorare.com/team/8b6dd478-3822-422f-8942-9d254c6f3242/unlicensed_picture/6409c4cb21d5752743c41527c6d4b656.png" alt="Alanyaspor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A991ad503-6f0d-4405-80e7-3a21fe0df111" target="_blank" class="text-decoration-none text-muted">
+                                                                                                Gençlerbirli...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A991ad503-6f0d-4405-80e7-3a21fe0df111" target="_blank" class="text-decoration-none text-muted">
+                                            vs
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A991ad503-6f0d-4405-80e7-3a21fe0df111" target="_blank" class="text-decoration-none text-muted">
+                                                Yeni Çorumsp...
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3Ab8378c51-0236-4468-b37c-1ed8d07266b5" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/3043f7c9-4238-4ce2-8a80-1d8ba5f08c88/unlicensed_picture/b6e7d0dbc6b7d13354c5350fb4347b00.png" alt="Samsunspor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Samsunspor K...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3Ab8378c51-0236-4468-b37c-1ed8d07266b5" target="_blank" class="text-decoration-none text-muted">
+                                            vs
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3Ab8378c51-0236-4468-b37c-1ed8d07266b5" target="_blank" class="text-decoration-none text-muted">
+                                                Gazişehir Ga...
+                                                                                                    <img src="https://assets.sorare.com/team/a2e07300-2025-4ef1-aa3e-a871875436b1/unlicensed_picture/477c76ba5494ab9b3d5679dfc3d6b896.png" alt="Gazişehir Gaziantep Futbol Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A35d0c426-db36-4ea8-8916-5e56f5d1fcad" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/3fcd2234-b356-4339-a65c-24e1f43810ad/unlicensed_picture/1bc9bb1bc54cdbb7477aa5b61b6e45c5.png" alt="Beşiktaş Jimnastik Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Beşiktaş Jim...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A35d0c426-db36-4ea8-8916-5e56f5d1fcad" target="_blank" class="text-decoration-none text-muted">
+                                            vs
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A35d0c426-db36-4ea8-8916-5e56f5d1fcad" target="_blank" class="text-decoration-none text-muted">
+                                                Çaykur Rize...
+                                                                                                    <img src="https://assets.sorare.com/team/3be43e24-740c-4c9c-88e9-8ba8498e365f/unlicensed_picture/e4aa5f436381203c5ad96d9f15d36fc7.png" alt="Çaykur Rize Spor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A262b9071-b5ec-45c4-8581-7697d350774d" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/00dea78e-f653-4287-8257-0f9671cbd08a/unlicensed_picture/0604368194791d74d4917a78c8f66b6a.png" alt="Trabzonspor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Trabzonspor...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A262b9071-b5ec-45c4-8581-7697d350774d" target="_blank" class="text-decoration-none text-muted">
+                                            vs
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A262b9071-b5ec-45c4-8581-7697d350774d" target="_blank" class="text-decoration-none text-muted">
+                                                Kocaelispor...
+                                                                                                    <img src="https://assets.sorare.com/team/be78c9c0-aa14-4a3a-948b-e37ce418607d/unlicensed_picture/324fea9c004c3206e69c12ebe702116b.png" alt="Kocaelispor Kulübü logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                                    </div>
+            </div>
+        </div>
+
+        <!-- Top Players -->
+        <div class="container-xxl p-1" style="max-width: 1300px; width: 100%;">
+                            <div class="row m-1 justify-content-md-center">
+                    <div class="col-md-12">
+                        <h3 class="title-section text-uppercase fw-bold text-center my-4 text-muted">Top Players</h3>
+                        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                                                            <div class="col">
+                                    <div class="card player-card">
+                                        <!-- Player Image (Top) -->
+                                        <div class="text-center mt-3">
+                                            <a href="#" data-page-absente="/player/mason-greenwood">
+                                                <img src="https://assets.sorare.com/playerpicture/31af12ed-78b2-48d0-bb6d-5817d8685a54/picture/squared-ce36e3f062882a8595358b560be6823f.png"
+                                                     class="player-img" style="width:100px;" alt="Mason Greenwood">
+                                            </a>
+                                        </div>
+                                        <!-- Card Body -->
+                                        <div class="card-body text-center">
+                                            <a href="#" data-page-absente="/player/mason-greenwood" class="text-decoration-none">
+                                                <h5 class="player-name text-muted">Mason Greenwood</h5>
+                                            </a>
+                                            <div class="player-info mb-2">
+                                                <span>Forward (25)</span>
+                                            </div>
+                                            <!-- L5 Score -->
+                                                                                        <a href="#" data-page-absente="/player/mason-greenwood" class="text-decoration-none">
+                                                <span class="badge badge-score text-white" style="background-color: #01a64b;">L5: 87.5</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="col">
+                                    <div class="card player-card">
+                                        <!-- Player Image (Top) -->
+                                        <div class="text-center mt-3">
+                                            <a href="#" data-page-absente="/player/berkan-ismail-kutlu">
+                                                <img src="https://assets.sorare.com/playerpicture/7e0c9d95-7377-4d85-9b32-578d796076b3/picture/squared-245f85b5390254081ccf7a50e184e039.png"
+                                                     class="player-img" style="width:100px;" alt="Berkan Kutlu">
+                                            </a>
+                                        </div>
+                                        <!-- Card Body -->
+                                        <div class="card-body text-center">
+                                            <a href="#" data-page-absente="/player/berkan-ismail-kutlu" class="text-decoration-none">
+                                                <h5 class="player-name text-muted">Berkan Kutlu</h5>
+                                            </a>
+                                            <div class="player-info mb-2">
+                                                <span>Midfielder (28)</span>
+                                            </div>
+                                            <!-- L5 Score -->
+                                                                                        <a href="#" data-page-absente="/player/berkan-ismail-kutlu" class="text-decoration-none">
+                                                <span class="badge badge-score text-white" style="background-color: #24C791;">L5: 74.0</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="col">
+                                    <div class="card player-card">
+                                        <!-- Player Image (Top) -->
+                                        <div class="text-center mt-3">
+                                            <a href="#" data-page-absente="/player/mohamed-salah-ghaly">
+                                                <img src="https://assets.sorare.com/playerpicture/969ed246-3557-4d16-ab6d-22ffc32301a3/picture/squared-89c8a0153c459831797c7c03d384b994.png"
+                                                     class="player-img" style="width:100px;" alt="Mohamed Salah">
+                                            </a>
+                                        </div>
+                                        <!-- Card Body -->
+                                        <div class="card-body text-center">
+                                            <a href="#" data-page-absente="/player/mohamed-salah-ghaly" class="text-decoration-none">
+                                                <h5 class="player-name text-muted">Mohamed Salah</h5>
+                                            </a>
+                                            <div class="player-info mb-2">
+                                                <span>Forward (34)</span>
+                                            </div>
+                                            <!-- L5 Score -->
+                                                                                        <a href="#" data-page-absente="/player/mohamed-salah-ghaly" class="text-decoration-none">
+                                                <span class="badge badge-score text-white" style="background-color: #24C791;">L5: 74.4</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="col">
+                                    <div class="card player-card">
+                                        <!-- Player Image (Top) -->
+                                        <div class="text-center mt-3">
+                                            <a href="#" data-page-absente="/player/ali-emre-yanar">
+                                                <img src="https://assets.sorare.com/playerpicture/c04d3b5f-13d3-444d-b4bd-8d1861cc83a0/picture/squared-5035118afcd6bd38f830cd39fb0171bf.png"
+                                                     class="player-img" style="width:100px;" alt="Ali Yanar">
+                                            </a>
+                                        </div>
+                                        <!-- Card Body -->
+                                        <div class="card-body text-center">
+                                            <a href="#" data-page-absente="/player/ali-emre-yanar" class="text-decoration-none">
+                                                <h5 class="player-name text-muted">Ali Yanar</h5>
+                                            </a>
+                                            <div class="player-info mb-2">
+                                                <span>Goalkeeper (28)</span>
+                                            </div>
+                                            <!-- L5 Score -->
+                                                                                        <a href="#" data-page-absente="/player/ali-emre-yanar" class="text-decoration-none">
+                                                <span class="badge badge-score text-white" style="background-color: #24C791;">L5: 73.0</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="col">
+                                    <div class="card player-card">
+                                        <!-- Player Image (Top) -->
+                                        <div class="text-center mt-3">
+                                            <a href="#" data-page-absente="/player/andre-onana">
+                                                <img src="https://assets.sorare.com/playerpicture/6711693c-3c7a-41db-a2a3-35d060e4ffbe/picture/squared-24e03932ed115f8c571e67f81d594a7b.png"
+                                                     class="player-img" style="width:100px;" alt="André Onana">
+                                            </a>
+                                        </div>
+                                        <!-- Card Body -->
+                                        <div class="card-body text-center">
+                                            <a href="#" data-page-absente="/player/andre-onana" class="text-decoration-none">
+                                                <h5 class="player-name text-muted">André Onana</h5>
+                                            </a>
+                                            <div class="player-info mb-2">
+                                                <span>Goalkeeper (30)</span>
+                                            </div>
+                                            <!-- L5 Score -->
+                                                                                        <a href="#" data-page-absente="/player/andre-onana" class="text-decoration-none">
+                                                <span class="badge badge-score text-white" style="background-color: #24C791;">L5: 73.3</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="col">
+                                    <div class="card player-card">
+                                        <!-- Player Image (Top) -->
+                                        <div class="text-center mt-3">
+                                            <a href="#" data-page-absente="/player/haris-hajradinovic">
+                                                <img src="https://assets.sorare.com/playerpicture/327629f4-aa73-44cc-8007-db82bcc9b015/picture/squared-29c66938725b91e6d6eb17a6e4e80159.png"
+                                                     class="player-img" style="width:100px;" alt="Haris Hajradinović">
+                                            </a>
+                                        </div>
+                                        <!-- Card Body -->
+                                        <div class="card-body text-center">
+                                            <a href="#" data-page-absente="/player/haris-hajradinovic" class="text-decoration-none">
+                                                <h5 class="player-name text-muted">Haris Hajradinović</h5>
+                                            </a>
+                                            <div class="player-info mb-2">
+                                                <span>Midfielder (32)</span>
+                                            </div>
+                                            <!-- L5 Score -->
+                                                                                        <a href="#" data-page-absente="/player/haris-hajradinovic" class="text-decoration-none">
+                                                <span class="badge badge-score text-white" style="background-color: #24C791;">L5: 72.0</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="col">
+                                    <div class="card player-card">
+                                        <!-- Player Image (Top) -->
+                                        <div class="text-center mt-3">
+                                            <a href="#" data-page-absente="/player/qazim-laci">
+                                                <img src="https://assets.sorare.com/player/557651e2-1a7f-4a4a-a94f-0eb26d966fd9/picture/squared-f17ed66dc819aa96aa0e4023c59d4418.png"
+                                                     class="player-img" style="width:100px;" alt="Qazim Laçi">
+                                            </a>
+                                        </div>
+                                        <!-- Card Body -->
+                                        <div class="card-body text-center">
+                                            <a href="#" data-page-absente="/player/qazim-laci" class="text-decoration-none">
+                                                <h5 class="player-name text-muted">Qazim Laçi</h5>
+                                            </a>
+                                            <div class="player-info mb-2">
+                                                <span>Midfielder (30)</span>
+                                            </div>
+                                            <!-- L5 Score -->
+                                                                                        <a href="#" data-page-absente="/player/qazim-laci" class="text-decoration-none">
+                                                <span class="badge badge-score text-white" style="background-color: #24C791;">L5: 70.5</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="col">
+                                    <div class="card player-card">
+                                        <!-- Player Image (Top) -->
+                                        <div class="text-center mt-3">
+                                            <a href="#" data-page-absente="/player/samuel-ballet">
+                                                <img src="https://frontend-assets.sorare.com/placeholders/player-v2.png"
+                                                     class="player-img" style="width:100px;" alt="Samuel Ballet">
+                                            </a>
+                                        </div>
+                                        <!-- Card Body -->
+                                        <div class="card-body text-center">
+                                            <a href="#" data-page-absente="/player/samuel-ballet" class="text-decoration-none">
+                                                <h5 class="player-name text-muted">Samuel Ballet</h5>
+                                            </a>
+                                            <div class="player-info mb-2">
+                                                <span>Forward (25)</span>
+                                            </div>
+                                            <!-- L5 Score -->
+                                                                                        <a href="#" data-page-absente="/player/samuel-ballet" class="text-decoration-none">
+                                                <span class="badge badge-score text-white" style="background-color: #24C791;">L5: 71.3</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                                    </div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+</div>
+  </main>
+
+      <!--center>
+  <a href="https://sorare.com/fr/football/my-club/horus-trading" target="_blank">
+    <img src="https://sorarescore.github.io/website-test/images/horus_banner.jpg" alt="Horus Trading" class="horus">
+  </a>
+</center-->
+
+<br/>
+
+<footer class="footer mt-1 py-1 border-top">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+    <div class="text-center text-md-start mb-md-0">
+      <p class="text-muted">     
+        <span class="fw">Partners : </span>  
+        <a href="https://x.com/SorareClub_FR" target="_blank" class="text-decoration-none text-muted fw-small">
+          SorareClub_FR
+        </a>, &nbsp;    
+        <a href="https://sorarefeed.com" target="_blank" class="text-decoration-none text-muted fw-small">
+          SorareFeed
+        </a>
+      </p>
+      <p class="mb-0">
+        <a href="https://sorarescore.github.io/website-test/cgv.html" class="text-decoration-none text-muted fw-small">
+          CGV
+        </a>
+      </p>
+    </div>
+
+    <div class="text-center text-md-end">
+      <div class="social-links text-muted d-flex flex-wrap gap-3 mb-3 p-3">
+        Follow us on : 
+                  <a
+            href="https://x.com/SorareScore"
+            class="text-muted text-decoration-none d-flex align-items-center gap-1 social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="messages.follow_us_on Twitter/X"
+          >
+            <i class="fab fa-x-twitter fa-lg text-muted"></i>
+            <span class="d-none d-sm-inline">Twitter/X</span>
+          </a>
+                  <a
+            href="https://discord.com/channels/1407330134276444261"
+            class="text-muted text-decoration-none d-flex align-items-center gap-1 social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="messages.follow_us_on Discord"
+          >
+            <i class="fab fa-discord fa-lg text-muted"></i>
+            <span class="d-none d-sm-inline">Discord</span>
+          </a>
+                  <a
+            href="https://www.youtube.com/@SorareScore"
+            class="text-muted text-decoration-none d-flex align-items-center gap-1 social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="messages.follow_us_on YouTube"
+          >
+            <i class="fab fa-youtube fa-lg text-muted"></i>
+            <span class="d-none d-sm-inline">YouTube</span>
+          </a>
+              </div>
+
+      <style>
+      .horus {
+        max-width: 80%;
+        height: auto;
+        max-height:60px;
+      }
+
+      .social-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-bottom: 1rem;
+      }
+
+      .social-link {
+        transition: color 0.3s ease, transform 0.2s ease;
+      }
+
+      .social-link:hover {
+        color: #007bff !important;
+        transform: translateY(-2px);
+      }
+
+      @media (max-width: 576px) {
+        .social-link span {
+          display: none !important;
+        }
+        .horus {
+          max-width: 80%;
+          height: auto;
+        }
+      }
+      </style>
+      <!--p class="mb-0">
+        <a href="mailto:contact@soraredeal.com" class="text-dark text-decoration-none">
+          <i class="fas fa-envelope me-1"></i> Contact us
+        </a>
+      </p-->   
+    </div>
+  </div>
+</footer>
+  
+  <!-- CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/css/tom-select.css" rel="stylesheet">
+
+  <!-- JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" 
+          integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" 
+          crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/js/tom-select.complete.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <script>
+      document.addEventListener('DOMContentLoaded', function() {
+
+          
+          
+                });
+  </script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const loadingOverlay = document.getElementById('loading-overlay');
+      const loadingMessage = document.getElementById('loading-message');
+      let loadingTimeout;
+      let messageInterval;
+
+      // Array of friendly messages
+      const messages = [
+        "Lacing up the cleats, just a sec!",
+        "The ref’s checking VAR, almost there!",
+        "Dribbling past bugs to get you sorted!",
+        "Penalty kick in progress, hold still!",
+        "The coach is tweaking the tactics, hang tight!",
+        "Pumping up the ball, nearly ready!"
+      ];
+
+      // Function to rotate messages
+      function rotateMessage() {
+        if (!loadingOverlay.classList.contains('active')) return;
+        loadingMessage.classList.add('fade-out');
+        setTimeout(() => {
+          const randomMessage = messages[Math.floor(Math.random() * messages.length)];
+          loadingMessage.textContent = randomMessage;
+          loadingMessage.classList.remove('fade-out');
+          loadingMessage.classList.add('fade-in');
+        }, 500); // Match fade-out duration
+      }
+
+      // Function to show loading overlay with message rotation
+      function showLoading() {
+        clearTimeout(loadingTimeout);
+        clearInterval(messageInterval);
+        loadingOverlay.classList.add('active');
+        rotateMessage(); // Show initial message
+        messageInterval = setInterval(rotateMessage, 10000); // Rotate every 10 seconds
+        // Auto-hide after 120 seconds if something goes wrong
+        loadingTimeout = setTimeout(() => {
+          hideLoading();
+        }, 1200000);
+      }
+
+      // Function to hide loading overlay
+      function hideLoading() {
+        clearTimeout(loadingTimeout);
+        clearInterval(messageInterval);
+        loadingOverlay.classList.remove('active');
+        loadingMessage.textContent = ''; // Clear message
+      }
+
+      // Show loading indicator on link clicks (only for navigation links)
+      document.querySelectorAll('a[href]').forEach(link => {
+        link.addEventListener('click', function (event) {
+          // Skip links that don't trigger page navigation or are excluded
+          if (
+            this.target === '_blank' ||
+            this.href.includes('javascript:') ||
+            this.href.includes('#') ||
+            this.download ||
+            this.classList.contains('no-loading') ||
+            this.closest('.delete-form') // Exclude delete buttons
+          ) {
+            return;
+          }
+          showLoading();
+        });
+      });
+
+      // Show loading indicator on form submissions (exclude delete forms)
+      document.querySelectorAll('form').forEach(form => {
+        form.addEventListener('submit', function (event) {
+          // Skip forms with no-loading class or delete forms
+          if (
+            form.classList.contains('no-loading') ||
+            form.classList.contains('delete-form')
+          ) {
+            return;
+          }
+          showLoading();
+        });
+      });
+
+      // Hide loading indicator when the page is fully loaded
+      window.addEventListener('load', hideLoading);
+
+      // Handle browser back/forward navigation (cached pages)
+      window.addEventListener('pageshow', function (event) {
+        if (event.persisted) {
+          hideLoading();
+        }
+      });
+
+      // Ensure overlay is hidden after AJAX or programmatic form submissions
+      document.addEventListener('submit', function (event) {
+        const form = event.target;
+        if (form.classList.contains('delete-form')) {
+          // For delete forms, hide overlay after SweetAlert confirmation
+          setTimeout(hideLoading, 0);
+        }
+      });
+    });
+  </script>
+
+  <script>
+    document.documentElement.setAttribute('data-bs-theme', 'dark');
+  </script>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (!window.Capacitor || !window.Capacitor.isNativePlatform()) return;
+
+      const PushNotifications = window.Capacitor.Plugins.PushNotifications;
+      if (!PushNotifications) return;
+
+      function saveDeviceToken(token) {
+        fetch('https://sorarescore.github.io/website-test/save-device-token', {
+          method: 'POST',
+          credentials: 'same-origin',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json',
+            'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').content,
+          },
+          body: JSON.stringify({ device_token: token }),
+        }).catch(() => {});
+      }
+
+      PushNotifications.addListener('registration', function (token) {
+        saveDeviceToken(token.value);
+      });
+
+      PushNotifications.addListener('registrationError', function (error) {
+        console.error('Push registration error', error);
+      });
+
+      PushNotifications.addListener('pushNotificationActionPerformed', function (action) {
+        const url = action.notification && action.notification.data && action.notification.data.url;
+        if (url) window.location.href = url;
+      });
+
+      PushNotifications.requestPermissions().then(function (result) {
+        if (result.receive === 'granted') {
+          PushNotifications.register();
+        }
+      });
+    });
+  </script>
+  
+  <script src="https://sorarescore.github.io/website-test/site_test.js?v=71a224fa"></script></body>
+</html>

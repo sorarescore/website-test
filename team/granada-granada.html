@@ -1,0 +1,2732 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head><meta name="robots" content="noindex,nofollow">
+  <meta name="ga-site-verification" content="tRq6KarMtxjZ_Brir7W8FtxP" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO Meta Tags -->
+  <title>SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare</title>
+  <meta name="description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta name="keywords" content="Sorare, SorareScore, Sorare statistics, Sorare data, Sorare predictions, team optimization, fantasy football, player analysis, Sorare scouting, Sorare cards, Sorare strategy, Sorare tools, Sorare data, Sorare stats, Sorare predictions, Sorare analytics, Sorare optimization, fantasy football tools, football data, lineup builder, Sorare player stats, Sorare insights, football predictions">
+  <meta name="author" content="SorareScore">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:title" content="SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare">
+  <meta property="og:description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta property="og:image" content="https://sorarescore.github.io/website-test/images/og-image.jpg">
+  <meta property="og:url" content="https://sorarescore.github.io/website-test/team/granada-granada">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare">
+  <meta name="twitter:description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta name="twitter:image" content="https://sorarescore.github.io/website-test/images/og-image.jpg">
+  <meta name="csrf-token" content="">
+      
+    <meta name="sorarescore-extension-token" content="21PUGSFspY6SmdivvND8AqFRJE57DUborbC9e1rSba8j8hMcGYjGMGow4gtH2C6W">
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1JT02JBBT5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-1JT02JBBT5');
+  </script>
+
+  <!-- Fonts, Bootstrap & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+  <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js'></script>
+
+  
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--bs-body-color);
+      min-height: 100vh;
+      position: relative;
+              background: linear-gradient(to bottom, #4794ce, #225da0) !important;
+            background-attachment: fixed !important;
+    }
+
+        body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-image: url('https://sorarescore.github.io/website-test/images/field.jpg');
+      background-size: cover;
+      background-position: center bottom;
+      opacity: 0.3;
+      z-index: -1;
+      pointer-events: none;
+    }
+    
+
+    /* Soften blocks */
+    .card, 
+    .landing-card, 
+    .how-it-works,
+    .comp-card {
+        background: linear-gradient(135deg, #1b4060 0%, #2b5478 100%) !important;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1) !important;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3) !important;
+        border-radius: 16px !important;
+    }
+
+    .card-header {        
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05) !important;
+        border-top-left-radius: 16px !important;
+        border-top-right-radius: 16px !important;
+    }
+
+    .list-group-item {
+        background-color: transparent !important;
+        border-color: rgba(0, 0, 0, 0.05) !important;
+    }
+
+    .bg-light-grey {
+        background-color: rgba(255, 255, 255, 0.4) !important;
+    }
+
+    h1, 
+    h2, 
+    h3, 
+    h4, 
+    h5, 
+    h6,
+    .draft-title,
+    .section-title,
+    .how-title,
+    .draft-logo,
+    .logo-main,
+    .logo-sub {
+        color: #ffffff !important;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+        font-weight: 800 !important;
+        letter-spacing: -0.02em;
+    }
+
+    .logo-sub::before, 
+    .logo-sub::after {
+        background: #ffffff !important;
+    }
+
+    .logo-mascot { height: 80px; }
+    .navbar-brand { font-weight: 600; font-size: 1.2rem; }
+
+    /* Force light theme for alerts to keep them colored */
+    .alert {
+        --bs-bg-opacity: 1;
+        --bs-alert-bg: rgba(var(--bs-success-rgb), 0.1);
+        --bs-alert-color: var(--bs-success);
+        --bs-alert-border-color: rgba(var(--bs-success-rgb), 0.2);
+    }
+    .alert-success { 
+        background-color: #d1e7dd !important; 
+        color: #0f5132 !important; 
+        border-color: #badbcc !important; 
+    }
+    .alert-danger { 
+        background-color: #f8d7da !important; 
+        color: #842029 !important; 
+        border-color: #f5c2c7 !important; 
+    }
+    .alert-warning { 
+        background-color: #fff3cd !important; 
+        color: #664d03 !important; 
+        border-color: #ffecb5 !important; 
+    }
+    .alert-info { 
+        background-color: #cff4fc !important; 
+        color: #055160 !important; 
+        border-color: #b6effb !important; 
+    }
+    .alert-primary { 
+        background-color: #cfe2ff !important; 
+        color: #084298 !important; 
+        border-color: #bacbe6 !important; 
+    }
+
+    .hero { 
+      background-color: #e9f1fb; 
+      padding: 40px 0; 
+      border-radius: 16px; 
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+    }
+    .hero h1 { font-size: 2.5rem; font-weight: bold; color: #004080; }
+    .btn-primary { background-color: #007bff; border: none; transition: 0.3s ease; }
+    .btn-primary:hover { background-color: #0056b3; }
+    .footer { background-color: var(--footer-bg); padding: 30px 0; color: #555; }
+    .navbar-nav a { font-weight: 500; margin-left: 20px; transition: color 0.3s ease; }
+    .card-player:hover { transform: scale(1.05); box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); }
+    .dropdown-item:hover {
+      background-color: transparent !important;
+      color: inherit !important;
+    }
+
+    /* Loading overlay styles */
+    .loading-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .loading-overlay.active {
+      display: flex;
+      opacity: 1;
+    }
+    .spinner-border {
+      width: 3rem;
+      height: 3rem;
+      border-width: 0.4em;
+      color: #007bff; /* Matches your btn-primary color */
+    }
+    .loading-overlay .text-center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    #loading-message {
+      max-width: 80%;
+      font-weight: 500;
+      color: #fff;
+      opacity: 0;
+      transition: opacity 0.5s ease;
+    }
+    #loading-message.fade-out {
+      opacity: 0;
+    }
+    #loading-message.fade-in {
+      opacity: 1;
+    }
+    .swal2-container {
+      z-index: 10000; /* Higher than loading-overlay (9999) */
+    }
+
+    @media (min-width: 769px) {
+        .container, .container-lg, .container-md, .container-sm, .container-xl {
+            max-width: 1698px !important;
+        }
+    }
+
+    .hexagon-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .hexagon, .hexagon * {
+        position: relative;
+        width: 35px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: bold;
+        font-size: 16px;
+        text-align: center;
+        text-decoration: none !important;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    }
+
+    .hexagon span {
+        text-decoration: none !important;
+        display: inline-block;
+        width: auto;
+        height: auto;
+    }
+
+    a .hexagon, a:hover .hexagon, a .hexagon span, a:hover .hexagon span, a .hexagon *, a:hover .hexagon * {
+        text-decoration: none !important;
+    }
+
+    .no-underline, .no-underline:hover {
+        text-decoration: none !important;
+    }
+
+    .hexagon::before {
+        content: '';
+        position: absolute;
+        top: 2px;
+        left: 2px;
+        right: 2px;
+        bottom: 2px;
+        background: inherit;
+        border-radius: 5px;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+        z-index: -1;
+    }
+
+
+    .l5-cell {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+
+    .l5-value {
+      background-color: rgb(1, 166, 75);
+      color: white;
+      border-radius: 10%;
+      padding: 4px 6px;
+      display: inline-block;
+      min-width: 25px;
+      text-align: center;
+    }
+
+    .l5-progress {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 70%;
+      margin-top: 4px;
+    }
+
+    .l5-progress-bar {
+      width: 100%;
+      height: 4px;
+      background-color: rgb(51, 51, 51);
+      border-radius: 2px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .l5-progress-bar::before {
+      content: '';
+      display: block;
+      height: 100%;
+      width: inherit;
+      background-color: rgb(240, 154, 26);
+      border-radius: 2px;
+      width: var(--l5-percent, 0%);
+    }
+
+    .l5-percent-text {
+      font-size: 10px;
+      color: white;
+      margin-top: 2px;
+    }
+
+    thead.thead-sticky th {
+        position: sticky;
+        top: 0; /* sticky at the top */
+        background-color: #4576a5 !important; /* Dark blue background */
+        color: white !important;
+        z-index: 2; /* to stay above lines */
+    }
+
+
+
+
+    .form-control, .form-control-sm, .form-select, .form-select-sm, .form-check-input, input, select, textarea {
+        background-color: #397186 !important;
+        color: white !important;
+        border-color: #4a90e2 !important;
+    }
+
+    .form-check-input:checked {
+        background-color: #397186 !important;
+        border-color: #4a90e2 !important;
+    }
+
+    /* Accordion Custom Background */
+    .accordion-item, 
+    .accordion-button, 
+    .accordion-body {
+        background-color: #2b5478 !important;
+        color: white !important;
+    }
+
+    .accordion-button:not(.collapsed) {
+        background-color: #2b5478 !important;
+        color: white !important;
+        box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.1) !important;
+    }
+
+    .accordion-button::after {
+        filter: brightness(0) invert(1) !important;
+    }
+
+    .page-link {
+        background-color: #1a3a5a !important;
+        border-color: #2a557d !important;
+        color: #ffffff !important;
+    }
+    .page-item.active .page-link {
+        background-color: #2f5e8b !important;
+        border-color: #5d86ad !important;
+    }
+    .page-item.disabled .page-link {
+        background-color: #1a3a5a !important;
+        opacity: 0.6;
+        color: #ffffff !important;
+    }
+  </style>
+</head>
+<body>
+  <!-- Loading overlay -->
+  <div id="loading-overlay" class="loading-overlay">
+    <div class="text-center">
+      <div class="spinner-border" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+      <p id="loading-message" class="mt-3"></p>
+    </div>
+  </div>
+
+      <!-- Include Bootstrap Icons CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+:root {
+    --background: #1a1a1a;
+    --text-primary: #f8f9fa;
+    --toogle: #1a3a6e;
+    --text-secondary: #e9ecef;
+    --text-muted: #dee2e6;
+    --hero-bg: #2a2a2a;
+    --footer-bg: #2b3b52;
+    --navbar-bg: #2b3b52;
+    --navbar-collapse-bg: #3a3a3a;
+    --block-bg: #2a2a2a;
+    --dropdown-bg: #2a2a2a;
+    --dropdown-border: #4b83c8;
+    --autocomplete-bg: #2a2a2a;
+    --autocomplete-border: #444444;
+    --autocomplete-hover: #3a3a3a;
+    --input-bg: #3a3a3a;
+    --input-bg2: #e1e0e0ff;
+    --input-border: #444444;
+    --slider-bg: #2a2a2a;
+    --slider-border: #444444;
+    --carousel-caption-bg: rgba(61, 112, 163, 0.95);
+    --carousel-control-bg: rgba(0, 0, 0, 0.7);
+    --carousel-control-border: #e0e0e0;
+    --shadow: rgba(0, 0, 0, 0.3);
+    --shadow-hover: rgba(0, 0, 0, 0.3);
+    --thead-bg: #2a2a2a;
+    --thead-bg3: #3a3a3a;
+    --hexagon-bg: #3a3a3a;
+    --progress-bar-bg: #444444;
+    --progress-bar-fill: #f09a1a;
+    --progress-text: #b0b0b0;
+    --image-filter: none; /* For sorare_white.png */
+    --bs-card-bg-test: #1b4060;
+    --bs-card-bg-test2: #1b4060;
+    --text-versus: #bdbc55;
+    --bg-light: #383e43;
+    --bs-navbar-toggler-focus-width: 0px;
+    --nav-text-color: #ffffff;
+    --nav-text-color-down: #ffffff;
+}
+
+#player .card-body {
+    flex: 1 1 auto;
+    padding: 4px 3px !important;
+    color: var(--bs-card-color);
+}
+
+.btn-outline-primary {
+  background-color: #007bff;
+  color: #fff;
+  border-color: #007bff;
+}
+.btn-outline-warning {
+  background-color: #ffc107;
+  color: #212529;
+  border-color: #ffc107;
+}
+.btn-outline-success {
+  background-color: #28a745;
+  color: #fff;
+  border-color: #28a745;
+}
+.btn-outline-danger {
+  background-color: #dc3545;
+  color: #fff;
+  border-color: #dc3545;
+}
+
+.bg-light {
+    background-color: var(--bg-light) !important;
+}
+
+.card-body.bg-light-1 {
+    background-color: var(--bg-light) !important;
+}
+
+.card.bg-light-grey {
+    background-color: var(--bs-card-bg-test2) !important;
+}
+
+
+.bg-dark-blue {
+    background-color: #27598d !important;
+}
+
+.table tbody tr {
+    background-color: #0a3a6b !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    background-color: #0b345e !important;
+    color: var(--td-color, var(--text-primary)) !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(even) > * {
+    background-color: #153657 !important;
+    color: var(--td-color, var(--text-primary)) !important;
+}
+
+.table-hover tbody tr:hover > * {
+    background-color: #105a9e !important;
+    color: white !important;
+}
+
+.table th, .table td {
+    color: var(--td-color, var(--text-primary)) !important;
+}
+
+.case {
+    background-color: var(--thead-bg3) !important;
+}
+
+/* Navbar styling */
+.navbar {
+    background-color: var(--navbar-bg) !important;
+    padding: 0.5rem 1rem;
+    min-height: 50px;
+}
+
+.navbar-toggler:focus{
+    text-decoration: none;
+    outline: 0;
+    box-shadow: none !important;
+}
+
+.navbar-toggler {
+    background-color: var(--toogle) !important;    
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 0.8)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.navbar-brand img {
+    height: 40px;
+}
+
+/* Search input */
+#playerSearch {
+    border-radius: 0.4rem;
+    border: 1px solid var(--input-border);
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+    background-color: var(--input-bg2);
+    color: white !important;
+    transition: border 0.2s ease, box-shadow 0.2s ease;
+    width: 200px;
+}
+
+.badge {
+    font-size: 0.75rem;
+    padding: 0.25em 0.5em;
+    border-radius: 0.2rem;
+    display: inline-block;
+    min-width: 25px;
+    text-align: center;
+    color: #fff !important; /* Forces white text by default */
+}
+
+.badge.text-dark {
+    color: var(--text-primary) !important; /* Allows override with text-dark */
+}
+
+.badge-in-season {
+    background-color: #28a745; /* Green for "In season" */
+    color: #fff; /* White text for contrast */
+}
+
+.badge-classic {
+    background-color: #6c757d; /* Gray for "Classic" */
+    color: #fff; /* White text for contrast */
+}
+
+.badge-in-season:hover,
+.badge-classic:hover {
+    opacity: 0.9; /* Subtle hover effect */
+}
+
+#playerSearch::placeholder {
+    color: white !important;
+}
+
+.card{
+    background-color: var(--bs-card-bg-test) !important;
+}
+
+.list-group {
+    --bs-list-group-bg: #365D7F  !important;
+}
+
+.vs-cell, .score-text-cell{
+    color: var(--text-versus) !important;
+}
+
+.text-muted {
+    color: var(--text-primary) !important;
+}
+
+.accordion-button {
+    color: var(--text-primary) !important;
+}
+
+.text-muted .fw-semibold  {
+    color: var(--text-primary) !important;
+}
+
+#playerSearch:focus {
+    outline: none;
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.2);
+}
+
+#autocomplete-list:empty {
+    display: none;
+}
+
+#autocomplete-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--autocomplete-bg);
+    border: 1px solid var(--autocomplete-border);
+    border-radius: 0 0 0.4rem 0.4rem;
+    box-shadow: 0 2px 8px var(--shadow);
+    max-height: 200px;
+    overflow-y: auto;
+    z-index: 1000;
+    margin-top: -1px;
+}
+
+#autocomplete-list li {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+    color: var(--text-primary);
+    transition: background-color 0.15s;
+}
+
+#autocomplete-list li:hover {
+    background-color: var(--autocomplete-hover);
+    cursor: pointer;
+}
+
+.nav-link {
+    font-size: 0.9rem;
+    padding: 0.4rem 0.8rem !important;
+    color: var(--nav-text-color, var(--text-primary)) !important; /* Use custom nav text color */
+}
+
+.dropdown-menu {
+    background: #293d5e;
+    border: 1px solid var(--dropdown-border);
+    border-radius: 6px;
+    box-shadow: 0 4px 10px var(--shadow);
+    padding: 0.5rem 0;
+    min-width: 295px;
+    z-index: 1000;
+    display: none;
+}
+
+.dropdown-menu.show {
+    display: block;
+}
+
+.dropdown-item {
+    color: var(--nav-text-color-down, var(--text-primary)); /* Use custom nav text color */
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding: 0.2rem 0.1rem;
+    display: flex;
+    align-items: center;
+    position: relative;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.text-dark{
+    color: var(--text-primary, var(--text-primary)) !important; /* Use custom nav text color */
+}
+
+.dropdown-item:hover {
+    color: var(--text-secondary) !important;
+    background-color: var(--autocomplete-hover);
+}
+
+.dropdown-item:hover i {
+    transform: scale(1.1);
+}
+
+.dropdown-item i {
+    margin-right: 10px;
+    font-size: 1rem;
+    transition: transform 0.2s ease, color 0.2s ease;
+    color: var(--nav-text-color-down, var(--text-primary)); /* Use custom nav text color for icons */
+}
+
+.dropdown-divider {
+    border-color: var(--dropdown-border);
+    opacity: 0.2;
+}
+
+.nav-link.dropdown-toggle {
+    position: relative;
+    padding-right: 1.6rem !important;
+    color: var(--nav-text-color, var(--text-primary)) !important; /* Use custom nav text color */
+    transition: color 0.2s ease;
+}
+
+.nav-link.dropdown-toggle:hover {
+    color: var(--nav-text-color) !important;
+    opacity: 0.8;
+}
+
+.nav-link.dropdown-toggle::after {
+    border: none;
+    content: '\f0d7';
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+    font-size: 0.7rem;
+    position: absolute;
+    right: 0.6rem;
+    top: 50%;
+    transform: translateY(-50%) rotate(0deg);
+    transition: transform 0.3s ease;
+    color: var(--dropdown-border);
+}
+
+.nav-link.dropdown-toggle.show::after {
+    transform: translateY(-50%) rotate(180deg);
+}
+
+/* Mobile-specific styles */
+@media (max-width: 992px) {
+    .navbar-nav {
+        padding: 1rem 0;
+    }
+    .dropdown-menu {
+        min-width: 100%;
+        border: none;
+        box-shadow: none;
+        background: #293d5e;
+        border-radius: 0;
+        display: block;
+        position: static !important;
+        padding: 0.5rem 1rem;
+    }
+    .dropdown-item {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+        color: var(--nav-text-color, var(--text-primary)); /* Use custom nav text color */
+    }
+    .nav-link {
+        padding: 0.5rem 1rem !important;
+        font-size: 1rem;
+        color: var(--nav-text-color, var(--text-primary)) !important; /* Use custom nav text color */
+    }
+    .nav-link.dropdown-toggle::after {
+        right: 1rem;
+    }
+    .navbar-collapse {
+        background: var(--navbar-bg);
+        border-top: 1px solid var(--autocomplete-border);
+        margin-left: -1rem;
+    }
+    .mobile-dropdown-header {
+        font-weight: 600;
+        color: var(--nav-text-color, var(--text-primary)); /* Use custom nav text color */
+        padding: 0.5rem 1rem;
+        font-size: 1.1rem;
+    }
+
+    .navbar-nav a {
+        color: var(--nav-text-color, var(--text-primary)); /* Use custom nav text color */
+    }
+}
+
+/* Footer styling */
+.footer {
+    background-color: var(--footer-bg) !important;
+    padding: 2rem 0; /* Adjusted padding */
+    border-top: 1px solid var(--input-border); /* Use theme border color */
+}
+
+.footer .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+        justify-content: space-between;
+        max-width: 1698px !important;
+    }
+}
+
+.footer-copyright,
+.footer-partners,
+.footer-partners a {
+    color: var(--nav-text-color, var(--text-primary)) !important; /* White in light mode */
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.footer-partners .partner-label {
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+    font-weight: 600;
+}
+
+.footer-partners a {
+    color: var(--text-muted); /* Slightly dimmer for links */
+    text-decoration: none;
+}
+
+.footer-partners a:hover {
+    color: var(--text-secondary); /* Hover color */
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+}
+
+.social-link {
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.social-link:hover {
+    color: #007bff !important; /* Bootstrap primary blue on hover */
+    transform: translateY(-2px);
+}
+
+.social-link i {
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+}
+
+.social-link:hover i {
+    color: #007bff !important; /* Match hover color */
+}
+
+@media (max-width: 576px) {
+    .social-link span {
+        display: none !important;
+    }
+}
+
+.text-dark{
+    color: var(--text-primary, var(--text-primary)) !important; /* Use custom nav text color */
+}.text-black{
+    color: var(--text-primary, var(--text-primary)) !important; /* Use custom nav text color */
+}
+
+/* Banner */
+    .banner {
+        background-color: #040404;
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+
+    .banner-image {
+        height: 100px;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    @media only screen and (max-width: 600px) {
+        .banner-image {
+            content: url("https://sorarescore.github.io/website-test/images/mobile-banner.jpg");
+            height: 60px;
+        }
+    }
+
+    /* Premium locked style */
+    .dropdown-item.premium-locked {
+        color: #adb5bd !important;
+        opacity: 0.7;
+    }
+    .dropdown-item.premium-locked i {
+        color: #adb5bd !important;
+    }
+    .dropdown-item.premium-locked:hover {
+        background-color: rgba(0,0,0,0.05);
+        cursor: not-allowed;
+    }
+
+    .premium-badge-text {
+        color: white !important;
+    }
+
+/* Stats block for guest users */
+</style>
+
+<nav class="navbar navbar-expand-lg shadow-sm">
+    <div class="container-fluid px-1">
+        <a class="navbar-brand d-flex align-items-center" href="https://sorarescore.github.io/website-test/dashboard.html">
+            <img src="https://sorarescore.github.io/website-test/images/logo.png" alt="Logo" class="me-2">
+        </a>
+
+        <button class="navbar-toggler phone" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <div class="position-relative me-3">
+                <input type="search" id="playerSearch" class="form-control" placeholder="Search" autocomplete="off">
+                <ul id="autocomplete-list" class="list-unstyled mb-0"></ul>
+            </div>
+
+            
+            <ul class="navbar-nav ms-auto align-items-center">
+                                    <!-- Desktop Menu -->
+                    <div class="d-none d-lg-block" style="padding-right:100px;">
+                        <ul class="navbar-nav d-flex flex-row gap-2">
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="scoutingDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-search me-1"></i> Scouting
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="scoutingDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/player-stats.html">🔍 Database - Players</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/database/teams.html">🛡️ Database - Teams</a></li>
+                                    
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/player-stats/lineup.html">🎯 Lineup Builder </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sorare-set.html">🃏 Lineup Builder Divination</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/hot-streaks.html">🔥 Lineup Builder - Hot Streaks</a></li>
+                                    
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/matchups.html">🆚 Matchup </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/matchup-calendar.html">📅 Rivals Calendar </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/transfers.html">📝 Latest transfers & rumors</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/daily-missions.html">🎯 Daily missions <span class="badge bg-success ms-2" style="font-size: 0.6rem;">NEW</span></a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="myClubDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-person-fill me-1"></i> My club
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="myClubDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/mygallery.html">⚽ Gallery</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/lowest-xp-next-level.html">🔝 Cards close to leveling up</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/profit-potential.html">💰 Cards with potential profit </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/profile.html">🛠️ My settings</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="gameweekDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-calendar-event me-1"></i> Gameweek
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="gameweekDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matches.html">⚽ Matches</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/so5-lineups.html">🧑‍🧑‍🧒‍🧒 Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/set-lineups.html">🃏 Set Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/claimed-tasks.html">🔥 Streaks</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/manager-rewards.html">💸 Rewards</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/cash.html">💰 Cash Overview</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/arena.html">🛡️ Arena</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/wheel.html">🎡 Wheel</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="marketDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-shop me-1"></i> Market
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="marketDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players-out-of-contract.html">📂 Players out of contract</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sales/top-sales-volume-today.html">📈 Top sales</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/traders/search.html">🕵️ Search for cards among traders</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/competition-prices.html">📊 Competition price trends</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/best-ratio.html">🎯 Best seal points per Euro </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/gallery-sealed-cards.html">🔓 Recoverable seal points </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="exchangesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-arrow-left-right me-1"></i> Exchanges
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="exchangesDropdown">
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/price-alerts.html">🔔 Price Alerts </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players/interested/cheapest.html">🏷️ Cheapest Cards of followed</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/bundles/marketplace.html">📦 Bundle marketplace</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/received.html">📩 Offers received </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/sent.html">📨 Offers sent </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/blog.html">
+                                    <i class="bi bi-newspaper me-1"></i> Blog
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/extension/presentation.html">
+                                    <i class="bi bi-puzzle me-1"></i> Extension
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/premium.html">
+                                    <span class="badge bg-warning premium-badge-text"><i class="bi bi-star-fill me-1"></i> PREMIUM</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Mobile Menu -->
+                    <div class="d-lg-none">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Scouting</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/player-stats.html">🔍 Database - Players</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/database/teams.html">🛡️ Database - Teams</a></li>
+                                    
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/player-stats/lineup.html">🎯 Lineup Builder</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sorare-set.html">🃏 Lineup Builder Divination</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/hot-streaks.html">🔥 Lineup Builder - Hot Streaks</a></li>
+                                    
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matchups.html">🆚 Matchup</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matchup-calendar.html">📅 Rivals Calendar</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/transfers.html">📝 Latest transfers & rumors</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/daily-missions.html">🎯 Daily missions <span class="badge bg-success ms-2" style="font-size: 0.6rem;">NEW</span></a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">My club</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/mygallery.html">⚽ Gallery</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/lowest-xp-next-level.html">🔝 Cards close to leveling up</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/profit-potential.html">💰 Cards with potential profit </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/profile.html">🛠️ My settings</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Gameweek</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matches.html">⚽ Matches</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/so5-lineups.html">🧑‍🧑‍🧒‍🧒 Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/set-lineups.html">🃏 Set Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/claimed-tasks.html">🔥 Streaks</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/manager-rewards.html">💸 Rewards</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/cash.html">💰 Cash Overview</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/arena.html">🛡️ Arena</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/wheel.html">🎡 Wheel</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Market</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players-out-of-contract.html">📂 Players out of contract</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sales/top-sales-volume-today.html">📈 Top sales</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/traders/search.html">🕵️ Search for cards among traders</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/competition-prices.html">📊 Competition price trends</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/best-ratio.html">🎯 Best seal points per Euro </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/gallery-sealed-cards.html">🔓 Recoverable seal points </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Exchanges</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/price-alerts.html">🔔 Price Alerts </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players/interested/cheapest.html">🏷️ Cheapest Cards of followed</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/bundles/marketplace.html">📦 Bundle marketplace</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/received.html">📩 Offers received </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/sent.html">📨 Offers sent </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="dropdown-item" href="https://sorarescore.github.io/website-test/extension/presentation.html">
+                                    <i class="bi bi-puzzle me-1"></i> Extension
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/premium.html">
+                                    <div class="mobile-dropdown-header"><span class="badge bg-warning text-dark"><i class="bi bi-star-fill me-1"></i> PREMIUM</span></div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                
+                <li class="nav-item ms-2">
+                                                                    <form method="POST" action="#" data-page-absente="/logout" class="d-inline">
+                            <input type="hidden" name="_token" value="" autocomplete="off">                            <button type="submit" class="btn btn-danger btn-logout" aria-label="Log out">
+                                <i class="fas fa-sign-out-alt"></i>
+                            </button>
+                        </form>
+                                    </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  localStorage.removeItem('hasReloaded');
+});
+
+document.addEventListener('DOMContentLoaded', () => {
+    const html = document.documentElement;
+    html.setAttribute('data-theme', 'dark');
+    html.setAttribute('data-bs-theme', 'dark');
+    localStorage.setItem('theme', 'dark');
+
+    // Player search
+    const searchInput = document.getElementById('playerSearch');
+    const resultsList = document.getElementById('autocomplete-list');
+    let timeout;
+    let results = [];
+
+    if (searchInput && resultsList) {
+        searchInput.addEventListener('input', () => {
+            clearTimeout(timeout);
+            const query = searchInput.value.trim();
+
+            if (query.length < 2) {
+                resultsList.innerHTML = '';
+                return;
+            }
+
+            timeout = setTimeout(() => {
+                fetch(`/api/player-search?query=${encodeURIComponent(query)}`)
+                    .then(res => res.json())
+                    .then(data => {
+                        results = data;
+                        resultsList.innerHTML = '';
+
+                        data.forEach(item => {
+                            const li = document.createElement('li');
+                            li.textContent = item.type === 'user' ? `👤 ${item.name}` : 
+                                            item.type === 'team' ? `👥 ${item.name}` : 
+                                            `⚽ ${item.name}`;
+                            li.addEventListener('click', () => {
+                                window.location.href = item.type === 'user' ? `/managers/${item.slug}` : 
+                                                      item.type === 'team' ? `/team/${item.slug}` : 
+                                                      `/player/${item.slug}`;
+                            });
+                            resultsList.appendChild(li);
+                        });
+                    });
+            }, 300);
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!searchInput.contains(e.target) && !resultsList.contains(e.target)) {
+                resultsList.innerHTML = '';
+            }
+        });
+
+        searchInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                const match = results.find(p => p.name.toLowerCase() === searchInput.value.trim().toLowerCase());
+                if (match) {
+                    window.location.href = match.type === 'user' ? `/managers/${match.slug}` : 
+                                          match.type === 'team' ? `/team/${match.slug}` : 
+                                          `/player/${match.slug}`;
+                }
+            }
+        });
+    }    
+
+    // Initialize tooltips
+    const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+    tooltipTriggerList.forEach(tooltipTriggerEl => {
+        new bootstrap.Tooltip(tooltipTriggerEl);
+    });
+});
+</script>  
+  <main class="py-3" style="min-height: 70vh;">
+    
+<br/>
+<div class="container">
+    <div class="row justify-content-center">
+        <!-- Team Title and Logo (Centered) -->
+        <div class="col-md-12 text-center mb-4">
+            <div class="d-flex justify-content-center align-items-center flex-wrap">
+                                    <img src="https://assets.sorare.com/team/0defed7f-7953-4ad2-9163-4ab4bf061189/unlicensed_picture/81ea0feae41db6b8dbf2ffe587e4f760.png" alt="Granada CF logo" class="me-2" style="height: 70px; object-fit: contain;">
+                                <h3 class="mb-0">
+                    Granada CF
+                </h3>
+            </div>
+        </div>
+
+        <!-- Standings, Last Matches, Next Matches (Side by Side) -->
+        <div class="col-md-12">
+            <div class="row">
+                <!-- League Standings -->
+                                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-header d-flex justify-content-between align-items-center">
+                                <h5 class="mb-0">Segunda División Standings</h5>
+                                
+                                                                    <div class="d-flex justify-content-center">
+                                                                                    <a href="https://sorarescore.github.io/website-test/leagues/segunda-division-es/2026.html"
+                                            class="d-flex align-items-center text-decoration-none">
+                                                                                                    <img src="https://assets.sorare.com/competition/445a99a5-7be4-44b6-a33f-34c1a1649098/picture/low_res-851df5fbbbfcba831b83a5beac3efab1.png" alt="Segunda División logo"
+                                                        style="width: 30px; height: 30px; object-fit: contain; margin-right: 8px;">
+                                                                                                <h5 class="text-muted">View all</h5>
+                                            </a>
+                                                                            </div>
+                                                            </div>
+                            <div class="card-body">
+                                <table class="table table-sm">
+                                    <thead>
+                                        <tr>
+                                            <th>#</th>
+                                            <th>Team</th>
+                                            <th>Pts</th>
+                                            <th>MP</th>
+                                            <th>W</th>
+                                            <th>D</th>
+                                            <th>L</th>
+                                            <th>GF</th>
+                                            <th>GA</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                                                                    <tr class="">
+                                                <td>2</td>
+                                                <td>
+                                                    <a href="https://sorarescore.github.io/website-test/team/deportivo-la-coruna-a-coruna.html" class="text-decoration-none text-muted">
+                                                                                                            <img src="https://assets.sorare.com/team/3a49b1aa-a3f2-41ba-b12f-9216c3d18083/picture/low_res-b906e8c6870e5eaf71814496d59298f8.png" alt="Real Club Deportivo de La Coruña logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                        Real Club De... <!-- Truncate team name -->
+                                                    </a>
+                                                </td>
+                                                <td>77</td>
+                                                <td>42</td>
+                                                <td>22</td>
+                                                <td>11</td>
+                                                <td>9</td>
+                                                <td>65</td>
+                                                <td>44</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>3</td>
+                                                <td>
+                                                    <a href="https://sorarescore.github.io/website-test/team/almeria-almeria.html" class="text-decoration-none text-muted">
+                                                                                                            <img src="https://assets.sorare.com/team/db3b9bc4-92a4-4059-a04c-de1d1d7d99e1/unlicensed_picture/2d019a3e0382a5106a51158077a657ea.png" alt="UD Almería logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                        UD Almería <!-- Truncate team name -->
+                                                    </a>
+                                                </td>
+                                                <td>74</td>
+                                                <td>42</td>
+                                                <td>22</td>
+                                                <td>8</td>
+                                                <td>12</td>
+                                                <td>81</td>
+                                                <td>63</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>4</td>
+                                                <td>
+                                                    <a href="https://sorarescore.github.io/website-test/team/malaga-malaga.html" class="text-decoration-none text-muted">
+                                                                                                            <img src="https://assets.sorare.com/team/c807e159-c7e5-438f-ac41-56adbb89f3e5/picture/low_res-ccf6d7f6537d5ad53c85976c3f1f2bdd.png" alt="Málaga CF logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                        Málaga CF <!-- Truncate team name -->
+                                                    </a>
+                                                </td>
+                                                <td>73</td>
+                                                <td>42</td>
+                                                <td>21</td>
+                                                <td>10</td>
+                                                <td>11</td>
+                                                <td>75</td>
+                                                <td>52</td>
+                                            </tr>
+                                                                            </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                
+                <!-- Last 5 Matches -->
+                                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-header">
+                                <h5 class="mb-0">Last 5 Matches</h5>
+                            </div>
+                            <div class="card-body">
+                                                                    <div class="d-flex align-items-center mb-2">                                        
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3Ae848d6a2-b062-4b3b-89d3-a3e1edf6ecba" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/0defed7f-7953-4ad2-9163-4ab4bf061189/unlicensed_picture/81ea0feae41db6b8dbf2ffe587e4f760.png" alt="Granada CF logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Granada CF <!-- Truncate home team name -->
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3Ae848d6a2-b062-4b3b-89d3-a3e1edf6ecba" target="_blank" class="text-decoration-none text-muted">
+                                                0 - 0
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3Ae848d6a2-b062-4b3b-89d3-a3e1edf6ecba" target="_blank" class="text-decoration-none text-muted">
+                                                Girona FC <!-- Truncate away team name -->
+                                                                                                    <img src="https://assets.sorare.com/team/40df4cd5-1e37-47d7-8068-d62f38fd0d2a/unlicensed_picture/c603b52c658b347f644028e36d6e318c.png" alt="Girona FC logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                            </a>
+                                        </div>                                        
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">                                        
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A0f7df05f-cee5-4a0e-8d24-16b13c4e7b2d" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/0defed7f-7953-4ad2-9163-4ab4bf061189/unlicensed_picture/81ea0feae41db6b8dbf2ffe587e4f760.png" alt="Granada CF logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Granada CF <!-- Truncate home team name -->
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A0f7df05f-cee5-4a0e-8d24-16b13c4e7b2d" target="_blank" class="text-decoration-none text-muted">
+                                                0 - 2
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A0f7df05f-cee5-4a0e-8d24-16b13c4e7b2d" target="_blank" class="text-decoration-none text-muted">
+                                                CD Tenerife <!-- Truncate away team name -->
+                                                                                                    <img src="https://assets.sorare.com/team/391ab657-023f-4e85-a5c5-4fa141599a82/unlicensed_picture/7574084de7b6a2e8771679228f4695f8.png" alt="CD Tenerife logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                            </a>
+                                        </div>                                        
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">                                        
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A010f990b-ecab-436b-9a5e-ccea04e447ce" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/f017fc20-bea0-4a2b-98c1-1abd113f4d59/unlicensed_picture/358ffe241f13d1499a9d8b5da8ea4ef3.png" alt="Real Sporting de Gijón logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Real Sportin... <!-- Truncate home team name -->
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A010f990b-ecab-436b-9a5e-ccea04e447ce" target="_blank" class="text-decoration-none text-muted">
+                                                0 - 0
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A010f990b-ecab-436b-9a5e-ccea04e447ce" target="_blank" class="text-decoration-none text-muted">
+                                                Granada CF <!-- Truncate away team name -->
+                                                                                                    <img src="https://assets.sorare.com/team/0defed7f-7953-4ad2-9163-4ab4bf061189/unlicensed_picture/81ea0feae41db6b8dbf2ffe587e4f760.png" alt="Granada CF logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                            </a>
+                                        </div>                                        
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">                                        
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3Abe37558b-bf00-48e2-8776-2ea76e5458ce" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/0defed7f-7953-4ad2-9163-4ab4bf061189/unlicensed_picture/81ea0feae41db6b8dbf2ffe587e4f760.png" alt="Granada CF logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Granada CF <!-- Truncate home team name -->
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3Abe37558b-bf00-48e2-8776-2ea76e5458ce" target="_blank" class="text-decoration-none text-muted">
+                                                3 - 1
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3Abe37558b-bf00-48e2-8776-2ea76e5458ce" target="_blank" class="text-decoration-none text-muted">
+                                                Agrupación D... <!-- Truncate away team name -->
+                                                                                            </a>
+                                        </div>                                        
+                                    </div>
+                                                            </div>
+                        </div>
+                    </div>
+                
+                <!-- Next 5 Matches -->
+                                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-header">
+                                <h5 class="mb-0">Next 5 Matches</h5>
+                            </div>
+                            <div class="card-body">
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A8ce4c5ab-c388-4e21-8aa7-268a39bbceff" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/e3297277-9885-4a5b-8b02-280eaeba36c6/unlicensed_picture/344058a94cf5b900f9e10cd17ee8688c.png" alt="CD Castellón logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                CD Castellón <!-- Truncate home team name -->
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A8ce4c5ab-c388-4e21-8aa7-268a39bbceff" target="_blank" class="text-decoration-none text-muted">
+                                                vs
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A8ce4c5ab-c388-4e21-8aa7-268a39bbceff" target="_blank" class="text-decoration-none text-muted">
+                                                Granada CF <!-- Truncate away team name -->
+                                                                                                    <img src="https://assets.sorare.com/team/0defed7f-7953-4ad2-9163-4ab4bf061189/unlicensed_picture/81ea0feae41db6b8dbf2ffe587e4f760.png" alt="Granada CF logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3Ab0eada0e-30f6-4a33-8c85-3850c356fb2f" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/0defed7f-7953-4ad2-9163-4ab4bf061189/unlicensed_picture/81ea0feae41db6b8dbf2ffe587e4f760.png" alt="Granada CF logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Granada CF <!-- Truncate home team name -->
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3Ab0eada0e-30f6-4a33-8c85-3850c356fb2f" target="_blank" class="text-decoration-none text-muted">
+                                                vs
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3Ab0eada0e-30f6-4a33-8c85-3850c356fb2f" target="_blank" class="text-decoration-none text-muted">
+                                                UD Almería <!-- Truncate away team name -->
+                                                                                                    <img src="https://assets.sorare.com/team/db3b9bc4-92a4-4059-a04c-de1d1d7d99e1/unlicensed_picture/2d019a3e0382a5106a51158077a657ea.png" alt="UD Almería logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A183dec25-98b9-4401-8416-874e28ad598a" target="_blank" class="text-decoration-none text-muted">
+                                                                                                Real Club Ce... <!-- Truncate home team name -->
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A183dec25-98b9-4401-8416-874e28ad598a" target="_blank" class="text-decoration-none text-muted">
+                                                vs
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A183dec25-98b9-4401-8416-874e28ad598a" target="_blank" class="text-decoration-none text-muted">
+                                                Granada CF <!-- Truncate away team name -->
+                                                                                                    <img src="https://assets.sorare.com/team/0defed7f-7953-4ad2-9163-4ab4bf061189/unlicensed_picture/81ea0feae41db6b8dbf2ffe587e4f760.png" alt="Granada CF logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3Af1f6cd6b-af4f-40c3-aee9-6fc45c281a68" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/0defed7f-7953-4ad2-9163-4ab4bf061189/unlicensed_picture/81ea0feae41db6b8dbf2ffe587e4f760.png" alt="Granada CF logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Granada CF <!-- Truncate home team name -->
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3Af1f6cd6b-af4f-40c3-aee9-6fc45c281a68" target="_blank" class="text-decoration-none text-muted">
+                                                vs
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3Af1f6cd6b-af4f-40c3-aee9-6fc45c281a68" target="_blank" class="text-decoration-none text-muted">
+                                                Real Socieda... <!-- Truncate away team name -->
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </div>
+                            </div>
+        </div>
+
+        <!-- Players Grouped by Position -->
+        <div class="container-xxl p-1">
+                                                <div class="row m-1 justify-content-md-center">
+                        <div class="col-md-12">
+                            <div class="title-section text-uppercase fw-bold text-center my-3 text-muted" style="font-size: 1.5rem;">Goalkeepers</div>
+                            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-3">
+                                                                    <div class="col">
+                                        <div class="card h-100 text-dark rounded-3 border-0 shadow-sm" style="transition: transform 0.3s ease-in-out;">
+                                            <!-- Card Header -->
+                                            <div class="card-header text-light p-2" style="background:#6d97c1; border-top-left-radius: 1rem !important; border-top-right-radius: 1rem !important;">
+                                                <div class="row align-items-center">
+                                                    <div class="col-auto">
+                                                        <a href="#" data-page-absente="/player/alberto-flores-lopez" class="text-light text-decoration-none">
+                                                            <h5 class="mb-0">Alberto Flores</h5>
+                                                        </a>
+                                                        <span class="text-sm" style="font-size: 0.9rem;">
+                                                            Goalkeeper (23)
+                                                        </span>
+                                                    </div>
+                                                    <div class="col text-end">
+                                                        <a href="#" data-page-absente="/player/alberto-flores-lopez" target="_blank">
+                                                            <img src="https://assets.sorare.com/playerpicture/2c0a3eb8-082a-42bf-ba47-48c0eef13147/picture/squared-e2c5679b1e0bf335d90afbc3fa407fcf.png"
+                                                                 class="img-fluid" style="width: 70px; height: 70px; object-fit: cover; border-radius: 8px;">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Card Body -->
+                                            <div class="card-body p-2">
+                                                <div class="row align-items-center">
+                                                    <!-- Scores and Progress -->
+                                                    <div class="col-7">
+                                                        <div class="d-flex flex-row gap-1">
+                                                                                                                        <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L5</span><br>
+                                                                <a href="#" data-page-absente="/player/alberto-flores-lopez">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">55.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 100%;" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L10</span><br>
+                                                                <a href="#" data-page-absente="/player/alberto-flores-lopez">
+                                                                    <span class="badge text-white" style="background-color: #24C791; font-size: 0.9rem;">64.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 66.666666666667%;" aria-valuenow="66.666666666667" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L40</span><br>
+                                                                <a href="#" data-page-absente="/player/alberto-flores-lopez">
+                                                                    <span class="badge text-white" style="background-color: #24C791; font-size: 0.9rem;">64.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 73.333333333333%;" aria-valuenow="73.333333333333" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                        </div>                                                
+                                                    </div>
+                                                    <!-- Player Info -->
+                                                    <div class="col-5 text-end">
+                                                        <div class="text-sm" style="font-size: 0.9rem;">
+                                                            <div>#1</div>
+                                                                                                                            <div>STARTER</div>
+                                                                                                                                                                                    <div>U23</div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                                    <div class="col">
+                                        <div class="card h-100 text-dark rounded-3 border-0 shadow-sm" style="transition: transform 0.3s ease-in-out;">
+                                            <!-- Card Header -->
+                                            <div class="card-header text-light p-2" style="background:#6d97c1; border-top-left-radius: 1rem !important; border-top-right-radius: 1rem !important;">
+                                                <div class="row align-items-center">
+                                                    <div class="col-auto">
+                                                        <a href="#" data-page-absente="/player/raul-lizoain-cruz" class="text-light text-decoration-none">
+                                                            <h5 class="mb-0">Raúl Lizoain</h5>
+                                                        </a>
+                                                        <span class="text-sm" style="font-size: 0.9rem;">
+                                                            Goalkeeper (35)
+                                                        </span>
+                                                    </div>
+                                                    <div class="col text-end">
+                                                        <a href="#" data-page-absente="/player/raul-lizoain-cruz" target="_blank">
+                                                            <img src="https://assets.sorare.com/playerpicture/a639dfc4-ff3a-4ca0-852e-8494b68164b6/picture/squared-71fee646cd559bff59ca601818d781bf.png"
+                                                                 class="img-fluid" style="width: 70px; height: 70px; object-fit: cover; border-radius: 8px;">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Card Body -->
+                                            <div class="card-body p-2">
+                                                <div class="row align-items-center">
+                                                    <!-- Scores and Progress -->
+                                                    <div class="col-7">
+                                                        <div class="d-flex flex-row gap-1">
+                                                                                                                        <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L5</span><br>
+                                                                <a href="#" data-page-absente="/player/raul-lizoain-cruz">
+                                                                    <span class="badge text-white" style="background-color: #dc3545; font-size: 0.9rem;">0.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L10</span><br>
+                                                                <a href="#" data-page-absente="/player/raul-lizoain-cruz">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">46.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L40</span><br>
+                                                                <a href="#" data-page-absente="/player/raul-lizoain-cruz">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">53.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 126.66666666667%;" aria-valuenow="126.66666666667" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                        </div>                                                
+                                                    </div>
+                                                    <!-- Player Info -->
+                                                    <div class="col-5 text-end">
+                                                        <div class="text-sm" style="font-size: 0.9rem;">
+                                                            <div>#13</div>
+                                                                                                                            <div>NOT_PLAYING</div>
+                                                                                                                                                                                    <div></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </div>
+                                                                <div class="row m-1 justify-content-md-center">
+                        <div class="col-md-12">
+                            <div class="title-section text-uppercase fw-bold text-center my-3 text-muted" style="font-size: 1.5rem;">Defenders</div>
+                            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-3">
+                                                                    <div class="col">
+                                        <div class="card h-100 text-dark rounded-3 border-0 shadow-sm" style="transition: transform 0.3s ease-in-out;">
+                                            <!-- Card Header -->
+                                            <div class="card-header text-light p-2" style="background:#6d97c1; border-top-left-radius: 1rem !important; border-top-right-radius: 1rem !important;">
+                                                <div class="row align-items-center">
+                                                    <div class="col-auto">
+                                                        <a href="#" data-page-absente="/player/benedikt-gimber" class="text-light text-decoration-none">
+                                                            <h5 class="mb-0">Benedikt Gimber</h5>
+                                                        </a>
+                                                        <span class="text-sm" style="font-size: 0.9rem;">
+                                                            Defender (29)
+                                                        </span>
+                                                    </div>
+                                                    <div class="col text-end">
+                                                        <a href="#" data-page-absente="/player/benedikt-gimber" target="_blank">
+                                                            <img src="https://assets.sorare.com/playerpicture/8170840f-9cdb-4be5-84ab-d5182ec04c3a/picture/squared-89932a9943eb3a136d797dde912c724b.png"
+                                                                 class="img-fluid" style="width: 70px; height: 70px; object-fit: cover; border-radius: 8px;">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Card Body -->
+                                            <div class="card-body p-2">
+                                                <div class="row align-items-center">
+                                                    <!-- Scores and Progress -->
+                                                    <div class="col-7">
+                                                        <div class="d-flex flex-row gap-1">
+                                                                                                                        <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L5</span><br>
+                                                                <a href="#" data-page-absente="/player/benedikt-gimber">
+                                                                    <span class="badge text-white" style="background-color: #EFD01D; font-size: 0.9rem;">40.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 20%;" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L10</span><br>
+                                                                <a href="#" data-page-absente="/player/benedikt-gimber">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">58.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 6.6666666666667%;" aria-valuenow="6.6666666666667" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L40</span><br>
+                                                                <a href="#" data-page-absente="/player/benedikt-gimber">
+                                                                    <span class="badge text-white" style="background-color: #EFD01D; font-size: 0.9rem;">43.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 120%;" aria-valuenow="120" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                        </div>                                                
+                                                    </div>
+                                                    <!-- Player Info -->
+                                                    <div class="col-5 text-end">
+                                                        <div class="text-sm" style="font-size: 0.9rem;">
+                                                            <div>#23</div>
+                                                                                                                            <div>NOT_PLAYING</div>
+                                                                                                                                                                                    <div></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                                    <div class="col">
+                                        <div class="card h-100 text-dark rounded-3 border-0 shadow-sm" style="transition: transform 0.3s ease-in-out;">
+                                            <!-- Card Header -->
+                                            <div class="card-header text-light p-2" style="background:#6d97c1; border-top-left-radius: 1rem !important; border-top-right-radius: 1rem !important;">
+                                                <div class="row align-items-center">
+                                                    <div class="col-auto">
+                                                        <a href="#" data-page-absente="/player/sergio-lopez-galache" class="text-light text-decoration-none">
+                                                            <h5 class="mb-0">Sergio López</h5>
+                                                        </a>
+                                                        <span class="text-sm" style="font-size: 0.9rem;">
+                                                            Defender (27)
+                                                        </span>
+                                                    </div>
+                                                    <div class="col text-end">
+                                                        <a href="#" data-page-absente="/player/sergio-lopez-galache" target="_blank">
+                                                            <img src="https://assets.sorare.com/playerpicture/24038655-0d7d-46e3-8651-7926d31675e0/picture/squared-9800010383421188c6d44fa5fea06630.png"
+                                                                 class="img-fluid" style="width: 70px; height: 70px; object-fit: cover; border-radius: 8px;">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Card Body -->
+                                            <div class="card-body p-2">
+                                                <div class="row align-items-center">
+                                                    <!-- Scores and Progress -->
+                                                    <div class="col-7">
+                                                        <div class="d-flex flex-row gap-1">
+                                                                                                                        <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L5</span><br>
+                                                                <a href="#" data-page-absente="/player/sergio-lopez-galache">
+                                                                    <span class="badge text-white" style="background-color: #EFD01D; font-size: 0.9rem;">43.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 80%;" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L10</span><br>
+                                                                <a href="#" data-page-absente="/player/sergio-lopez-galache">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">48.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 60%;" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L40</span><br>
+                                                                <a href="#" data-page-absente="/player/sergio-lopez-galache">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">47.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 220%;" aria-valuenow="220" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                        </div>                                                
+                                                    </div>
+                                                    <!-- Player Info -->
+                                                    <div class="col-5 text-end">
+                                                        <div class="text-sm" style="font-size: 0.9rem;">
+                                                            <div>#18</div>
+                                                                                                                            <div>STARTER</div>
+                                                                                                                                                                                    <div></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                                    <div class="col">
+                                        <div class="card h-100 text-dark rounded-3 border-0 shadow-sm" style="transition: transform 0.3s ease-in-out;">
+                                            <!-- Card Header -->
+                                            <div class="card-header text-light p-2" style="background:#6d97c1; border-top-left-radius: 1rem !important; border-top-right-radius: 1rem !important;">
+                                                <div class="row align-items-center">
+                                                    <div class="col-auto">
+                                                        <a href="#" data-page-absente="/player/baila-diallo" class="text-light text-decoration-none">
+                                                            <h5 class="mb-0">Baïla Diallo</h5>
+                                                        </a>
+                                                        <span class="text-sm" style="font-size: 0.9rem;">
+                                                            Defender (25)
+                                                        </span>
+                                                    </div>
+                                                    <div class="col text-end">
+                                                        <a href="#" data-page-absente="/player/baila-diallo" target="_blank">
+                                                            <img src="https://assets.sorare.com/player/ffcd3d72-685e-40b0-8f7c-196b3f54b266/picture/squared-8c6f5bc5e0b08f009660318bae6a393f.png"
+                                                                 class="img-fluid" style="width: 70px; height: 70px; object-fit: cover; border-radius: 8px;">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Card Body -->
+                                            <div class="card-body p-2">
+                                                <div class="row align-items-center">
+                                                    <!-- Scores and Progress -->
+                                                    <div class="col-7">
+                                                        <div class="d-flex flex-row gap-1">
+                                                                                                                        <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L5</span><br>
+                                                                <a href="#" data-page-absente="/player/baila-diallo">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">48.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 60%;" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L10</span><br>
+                                                                <a href="#" data-page-absente="/player/baila-diallo">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">45.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 40%;" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L40</span><br>
+                                                                <a href="#" data-page-absente="/player/baila-diallo">
+                                                                    <span class="badge text-white" style="background-color: #EFD01D; font-size: 0.9rem;">44.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 186.66666666667%;" aria-valuenow="186.66666666667" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                        </div>                                                
+                                                    </div>
+                                                    <!-- Player Info -->
+                                                    <div class="col-5 text-end">
+                                                        <div class="text-sm" style="font-size: 0.9rem;">
+                                                            <div>#22</div>
+                                                                                                                            <div>STARTER</div>
+                                                                                                                                                                                    <div></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                                    <div class="col">
+                                        <div class="card h-100 text-dark rounded-3 border-0 shadow-sm" style="transition: transform 0.3s ease-in-out;">
+                                            <!-- Card Header -->
+                                            <div class="card-header text-light p-2" style="background:#6d97c1; border-top-left-radius: 1rem !important; border-top-right-radius: 1rem !important;">
+                                                <div class="row align-items-center">
+                                                    <div class="col-auto">
+                                                        <a href="#" data-page-absente="/player/diego-varela-pampin" class="text-light text-decoration-none">
+                                                            <h5 class="mb-0">Diego Pampín</h5>
+                                                        </a>
+                                                        <span class="text-sm" style="font-size: 0.9rem;">
+                                                            Defender (26)
+                                                        </span>
+                                                    </div>
+                                                    <div class="col text-end">
+                                                        <a href="#" data-page-absente="/player/diego-varela-pampin" target="_blank">
+                                                            <img src="https://assets.sorare.com/playerpicture/506d5871-d821-4626-be85-c1f0bb1d5632/picture/squared-08e4c606cd63fc773a99c8951f064da3.png"
+                                                                 class="img-fluid" style="width: 70px; height: 70px; object-fit: cover; border-radius: 8px;">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Card Body -->
+                                            <div class="card-body p-2">
+                                                <div class="row align-items-center">
+                                                    <!-- Scores and Progress -->
+                                                    <div class="col-7">
+                                                        <div class="d-flex flex-row gap-1">
+                                                                                                                        <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L5</span><br>
+                                                                <a href="#" data-page-absente="/player/diego-varela-pampin">
+                                                                    <span class="badge text-white" style="background-color: #F09A1A; font-size: 0.9rem;">22.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 40%;" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L10</span><br>
+                                                                <a href="#" data-page-absente="/player/diego-varela-pampin">
+                                                                    <span class="badge text-white" style="background-color: #EFD01D; font-size: 0.9rem;">44.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 46.666666666667%;" aria-valuenow="46.666666666667" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L40</span><br>
+                                                                <a href="#" data-page-absente="/player/diego-varela-pampin">
+                                                                    <span class="badge text-white" style="background-color: #EFD01D; font-size: 0.9rem;">40.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 113.33333333333%;" aria-valuenow="113.33333333333" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                        </div>                                                
+                                                    </div>
+                                                    <!-- Player Info -->
+                                                    <div class="col-5 text-end">
+                                                        <div class="text-sm" style="font-size: 0.9rem;">
+                                                            <div>#16</div>
+                                                                                                                            <div>REGULAR</div>
+                                                                                                                                                                                    <div></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                                    <div class="col">
+                                        <div class="card h-100 text-dark rounded-3 border-0 shadow-sm" style="transition: transform 0.3s ease-in-out;">
+                                            <!-- Card Header -->
+                                            <div class="card-header text-light p-2" style="background:#6d97c1; border-top-left-radius: 1rem !important; border-top-right-radius: 1rem !important;">
+                                                <div class="row align-items-center">
+                                                    <div class="col-auto">
+                                                        <a href="#" data-page-absente="/player/pau-casadesus-castro" class="text-light text-decoration-none">
+                                                            <h5 class="mb-0">Pau Casadesús</h5>
+                                                        </a>
+                                                        <span class="text-sm" style="font-size: 0.9rem;">
+                                                            Defender (23)
+                                                        </span>
+                                                    </div>
+                                                    <div class="col text-end">
+                                                        <a href="#" data-page-absente="/player/pau-casadesus-castro" target="_blank">
+                                                            <img src="https://assets.sorare.com/player/a50e978a-03f8-404d-875e-230e91fe5c8a/picture/squared-c1500ca3aa69f4c7ac79d049a3859650.png"
+                                                                 class="img-fluid" style="width: 70px; height: 70px; object-fit: cover; border-radius: 8px;">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Card Body -->
+                                            <div class="card-body p-2">
+                                                <div class="row align-items-center">
+                                                    <!-- Scores and Progress -->
+                                                    <div class="col-7">
+                                                        <div class="d-flex flex-row gap-1">
+                                                                                                                        <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L5</span><br>
+                                                                <a href="#" data-page-absente="/player/pau-casadesus-castro">
+                                                                    <span class="badge text-white" style="background-color: #dc3545; font-size: 0.9rem;">0.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L10</span><br>
+                                                                <a href="#" data-page-absente="/player/pau-casadesus-castro">
+                                                                    <span class="badge text-white" style="background-color: #EFD01D; font-size: 0.9rem;">37.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 13.333333333333%;" aria-valuenow="13.333333333333" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L40</span><br>
+                                                                <a href="#" data-page-absente="/player/pau-casadesus-castro">
+                                                                    <span class="badge text-white" style="background-color: #EFD01D; font-size: 0.9rem;">40.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 66.666666666667%;" aria-valuenow="66.666666666667" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                        </div>                                                
+                                                    </div>
+                                                    <!-- Player Info -->
+                                                    <div class="col-5 text-end">
+                                                        <div class="text-sm" style="font-size: 0.9rem;">
+                                                            <div>#2</div>
+                                                                                                                            <div>NOT_PLAYING</div>
+                                                                                                                                                                                    <div>U23</div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                                    <div class="col">
+                                        <div class="card h-100 text-dark rounded-3 border-0 shadow-sm" style="transition: transform 0.3s ease-in-out;">
+                                            <!-- Card Header -->
+                                            <div class="card-header text-light p-2" style="background:#6d97c1; border-top-left-radius: 1rem !important; border-top-right-radius: 1rem !important;">
+                                                <div class="row align-items-center">
+                                                    <div class="col-auto">
+                                                        <a href="https://sorarescore.github.io/website-test/player/diego-hormigo-iturralde.html" class="text-light text-decoration-none">
+                                                            <h5 class="mb-0">Diego Hormigo</h5>
+                                                        </a>
+                                                        <span class="text-sm" style="font-size: 0.9rem;">
+                                                            Defender (23)
+                                                        </span>
+                                                    </div>
+                                                    <div class="col text-end">
+                                                        <a href="https://sorarescore.github.io/website-test/player/diego-hormigo-iturralde.html" target="_blank">
+                                                            <img src="https://assets.sorare.com/player/ed423f5d-9dfe-4e51-9838-9c33682b9cfd/picture/squared-8684db0f5dd77d468c1901ddf036e0e2.png"
+                                                                 class="img-fluid" style="width: 70px; height: 70px; object-fit: cover; border-radius: 8px;">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Card Body -->
+                                            <div class="card-body p-2">
+                                                <div class="row align-items-center">
+                                                    <!-- Scores and Progress -->
+                                                    <div class="col-7">
+                                                        <div class="d-flex flex-row gap-1">
+                                                                                                                        <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L5</span><br>
+                                                                <a href="https://sorarescore.github.io/website-test/player/diego-hormigo-iturralde.html">
+                                                                    <span class="badge text-white" style="background-color: #EFD01D; font-size: 0.9rem;">33.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 100%;" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L10</span><br>
+                                                                <a href="https://sorarescore.github.io/website-test/player/diego-hormigo-iturralde.html">
+                                                                    <span class="badge text-white" style="background-color: #EFD01D; font-size: 0.9rem;">34.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 53.333333333333%;" aria-valuenow="53.333333333333" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L40</span><br>
+                                                                <a href="https://sorarescore.github.io/website-test/player/diego-hormigo-iturralde.html">
+                                                                    <span class="badge text-white" style="background-color: #EFD01D; font-size: 0.9rem;">34.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 160%;" aria-valuenow="160" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                        </div>                                                
+                                                    </div>
+                                                    <!-- Player Info -->
+                                                    <div class="col-5 text-end">
+                                                        <div class="text-sm" style="font-size: 0.9rem;">
+                                                            <div>#3</div>
+                                                                                                                            <div>SUPER_SUBSTITUTE</div>
+                                                                                                                                                                                    <div>U23</div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </div>
+                                                                <div class="row m-1 justify-content-md-center">
+                        <div class="col-md-12">
+                            <div class="title-section text-uppercase fw-bold text-center my-3 text-muted" style="font-size: 1.5rem;">Midfielders</div>
+                            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-3">
+                                                                    <div class="col">
+                                        <div class="card h-100 text-dark rounded-3 border-0 shadow-sm" style="transition: transform 0.3s ease-in-out;">
+                                            <!-- Card Header -->
+                                            <div class="card-header text-light p-2" style="background:#6d97c1; border-top-left-radius: 1rem !important; border-top-right-radius: 1rem !important;">
+                                                <div class="row align-items-center">
+                                                    <div class="col-auto">
+                                                        <a href="#" data-page-absente="/player/gerard-gumbau-garriga" class="text-light text-decoration-none">
+                                                            <h5 class="mb-0"> Gumbau</h5>
+                                                        </a>
+                                                        <span class="text-sm" style="font-size: 0.9rem;">
+                                                            Midfielder (32)
+                                                        </span>
+                                                    </div>
+                                                    <div class="col text-end">
+                                                        <a href="#" data-page-absente="/player/gerard-gumbau-garriga" target="_blank">
+                                                            <img src="https://assets.sorare.com/playerpicture/22d64f4f-4442-41d7-9406-59879f0c4666/picture/squared-37d4c7933cb9b9c25e9250211a674f60.png"
+                                                                 class="img-fluid" style="width: 70px; height: 70px; object-fit: cover; border-radius: 8px;">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Card Body -->
+                                            <div class="card-body p-2">
+                                                <div class="row align-items-center">
+                                                    <!-- Scores and Progress -->
+                                                    <div class="col-7">
+                                                        <div class="d-flex flex-row gap-1">
+                                                                                                                        <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L5</span><br>
+                                                                <a href="#" data-page-absente="/player/gerard-gumbau-garriga">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">55.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 100%;" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L10</span><br>
+                                                                <a href="#" data-page-absente="/player/gerard-gumbau-garriga">
+                                                                    <span class="badge text-white" style="background-color: #24C791; font-size: 0.9rem;">60.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 66.666666666667%;" aria-valuenow="66.666666666667" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L40</span><br>
+                                                                <a href="#" data-page-absente="/player/gerard-gumbau-garriga">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">51.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 220%;" aria-valuenow="220" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                        </div>                                                
+                                                    </div>
+                                                    <!-- Player Info -->
+                                                    <div class="col-5 text-end">
+                                                        <div class="text-sm" style="font-size: 0.9rem;">
+                                                            <div>#6</div>
+                                                                                                                            <div>REGULAR</div>
+                                                                                                                                                                                    <div></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                                    <div class="col">
+                                        <div class="card h-100 text-dark rounded-3 border-0 shadow-sm" style="transition: transform 0.3s ease-in-out;">
+                                            <!-- Card Header -->
+                                            <div class="card-header text-light p-2" style="background:#6d97c1; border-top-left-radius: 1rem !important; border-top-right-radius: 1rem !important;">
+                                                <div class="row align-items-center">
+                                                    <div class="col-auto">
+                                                        <a href="#" data-page-absente="/player/ruben-alcaraz-jimenez" class="text-light text-decoration-none">
+                                                            <h5 class="mb-0">Rubén Alcaraz</h5>
+                                                        </a>
+                                                        <span class="text-sm" style="font-size: 0.9rem;">
+                                                            Midfielder (35)
+                                                        </span>
+                                                    </div>
+                                                    <div class="col text-end">
+                                                        <a href="#" data-page-absente="/player/ruben-alcaraz-jimenez" target="_blank">
+                                                            <img src="https://assets.sorare.com/playerpicture/33565547-6470-4a15-90be-da01d239b9b6/picture/squared-e981af0d579db5f514acfdc876acea6d.png"
+                                                                 class="img-fluid" style="width: 70px; height: 70px; object-fit: cover; border-radius: 8px;">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Card Body -->
+                                            <div class="card-body p-2">
+                                                <div class="row align-items-center">
+                                                    <!-- Scores and Progress -->
+                                                    <div class="col-7">
+                                                        <div class="d-flex flex-row gap-1">
+                                                                                                                        <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L5</span><br>
+                                                                <a href="#" data-page-absente="/player/ruben-alcaraz-jimenez">
+                                                                    <span class="badge text-white" style="background-color: #EFD01D; font-size: 0.9rem;">43.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 80%;" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L10</span><br>
+                                                                <a href="#" data-page-absente="/player/ruben-alcaraz-jimenez">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">48.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 60%;" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L40</span><br>
+                                                                <a href="#" data-page-absente="/player/ruben-alcaraz-jimenez">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">50.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 220%;" aria-valuenow="220" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                        </div>                                                
+                                                    </div>
+                                                    <!-- Player Info -->
+                                                    <div class="col-5 text-end">
+                                                        <div class="text-sm" style="font-size: 0.9rem;">
+                                                            <div>#4</div>
+                                                                                                                            <div>STARTER</div>
+                                                                                                                                                                                    <div></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                                    <div class="col">
+                                        <div class="card h-100 text-dark rounded-3 border-0 shadow-sm" style="transition: transform 0.3s ease-in-out;">
+                                            <!-- Card Header -->
+                                            <div class="card-header text-light p-2" style="background:#6d97c1; border-top-left-radius: 1rem !important; border-top-right-radius: 1rem !important;">
+                                                <div class="row align-items-center">
+                                                    <div class="col-auto">
+                                                        <a href="#" data-page-absente="/player/pedro-aleman-serna" class="text-light text-decoration-none">
+                                                            <h5 class="mb-0">Pedro Alemañ</h5>
+                                                        </a>
+                                                        <span class="text-sm" style="font-size: 0.9rem;">
+                                                            Midfielder (24)
+                                                        </span>
+                                                    </div>
+                                                    <div class="col text-end">
+                                                        <a href="#" data-page-absente="/player/pedro-aleman-serna" target="_blank">
+                                                            <img src="https://assets.sorare.com/playerpicture/2d87336d-e5a0-4e95-92ce-2decb13ac6d8/picture/squared-82a4f64cb396b228e6bdfbf8d226bd42.png"
+                                                                 class="img-fluid" style="width: 70px; height: 70px; object-fit: cover; border-radius: 8px;">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Card Body -->
+                                            <div class="card-body p-2">
+                                                <div class="row align-items-center">
+                                                    <!-- Scores and Progress -->
+                                                    <div class="col-7">
+                                                        <div class="d-flex flex-row gap-1">
+                                                                                                                        <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L5</span><br>
+                                                                <a href="#" data-page-absente="/player/pedro-aleman-serna">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">48.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 100%;" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L10</span><br>
+                                                                <a href="#" data-page-absente="/player/pedro-aleman-serna">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">46.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 60%;" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L40</span><br>
+                                                                <a href="#" data-page-absente="/player/pedro-aleman-serna">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">47.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 226.66666666667%;" aria-valuenow="226.66666666667" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                        </div>                                                
+                                                    </div>
+                                                    <!-- Player Info -->
+                                                    <div class="col-5 text-end">
+                                                        <div class="text-sm" style="font-size: 0.9rem;">
+                                                            <div>#8</div>
+                                                                                                                            <div>REGULAR</div>
+                                                                                                                                                                                    <div></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </div>
+                                                                <div class="row m-1 justify-content-md-center">
+                        <div class="col-md-12">
+                            <div class="title-section text-uppercase fw-bold text-center my-3 text-muted" style="font-size: 1.5rem;">Forwards</div>
+                            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-3">
+                                                                    <div class="col">
+                                        <div class="card h-100 text-dark rounded-3 border-0 shadow-sm" style="transition: transform 0.3s ease-in-out;">
+                                            <!-- Card Header -->
+                                            <div class="card-header text-light p-2" style="background:#6d97c1; border-top-left-radius: 1rem !important; border-top-right-radius: 1rem !important;">
+                                                <div class="row align-items-center">
+                                                    <div class="col-auto">
+                                                        <a href="#" data-page-absente="/player/jose-manuel-arnaiz-diaz" class="text-light text-decoration-none">
+                                                            <h5 class="mb-0">Jose Arnaiz</h5>
+                                                        </a>
+                                                        <span class="text-sm" style="font-size: 0.9rem;">
+                                                            Forward (31)
+                                                        </span>
+                                                    </div>
+                                                    <div class="col text-end">
+                                                        <a href="#" data-page-absente="/player/jose-manuel-arnaiz-diaz" target="_blank">
+                                                            <img src="https://assets.sorare.com/playerpicture/b622342f-4392-462b-8f0f-377820bdd71d/picture/squared-6c48d5c73be5873dcab53100984d9611.png"
+                                                                 class="img-fluid" style="width: 70px; height: 70px; object-fit: cover; border-radius: 8px;">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Card Body -->
+                                            <div class="card-body p-2">
+                                                <div class="row align-items-center">
+                                                    <!-- Scores and Progress -->
+                                                    <div class="col-7">
+                                                        <div class="d-flex flex-row gap-1">
+                                                                                                                        <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L5</span><br>
+                                                                <a href="#" data-page-absente="/player/jose-manuel-arnaiz-diaz">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">46.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 100%;" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L10</span><br>
+                                                                <a href="#" data-page-absente="/player/jose-manuel-arnaiz-diaz">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">49.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 53.333333333333%;" aria-valuenow="53.333333333333" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L40</span><br>
+                                                                <a href="#" data-page-absente="/player/jose-manuel-arnaiz-diaz">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">51.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 246.66666666667%;" aria-valuenow="246.66666666667" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                        </div>                                                
+                                                    </div>
+                                                    <!-- Player Info -->
+                                                    <div class="col-5 text-end">
+                                                        <div class="text-sm" style="font-size: 0.9rem;">
+                                                            <div>#11</div>
+                                                                                                                            <div>REGULAR</div>
+                                                                                                                                                                                    <div></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                                    <div class="col">
+                                        <div class="card h-100 text-dark rounded-3 border-0 shadow-sm" style="transition: transform 0.3s ease-in-out;">
+                                            <!-- Card Header -->
+                                            <div class="card-header text-light p-2" style="background:#6d97c1; border-top-left-radius: 1rem !important; border-top-right-radius: 1rem !important;">
+                                                <div class="row align-items-center">
+                                                    <div class="col-auto">
+                                                        <a href="#" data-page-absente="/player/jorge-pascual-medina" class="text-light text-decoration-none">
+                                                            <h5 class="mb-0">Jorge Pascual</h5>
+                                                        </a>
+                                                        <span class="text-sm" style="font-size: 0.9rem;">
+                                                            Forward (23)
+                                                        </span>
+                                                    </div>
+                                                    <div class="col text-end">
+                                                        <a href="#" data-page-absente="/player/jorge-pascual-medina" target="_blank">
+                                                            <img src="https://assets.sorare.com/playerpicture/e39ebcba-368d-46e1-bb44-b810ee0c87df/picture/squared-46f08677ac0993c360714b4335a629e8.png"
+                                                                 class="img-fluid" style="width: 70px; height: 70px; object-fit: cover; border-radius: 8px;">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Card Body -->
+                                            <div class="card-body p-2">
+                                                <div class="row align-items-center">
+                                                    <!-- Scores and Progress -->
+                                                    <div class="col-7">
+                                                        <div class="d-flex flex-row gap-1">
+                                                                                                                        <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L5</span><br>
+                                                                <a href="#" data-page-absente="/player/jorge-pascual-medina">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">47.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 100%;" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L10</span><br>
+                                                                <a href="#" data-page-absente="/player/jorge-pascual-medina">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">49.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 66.666666666667%;" aria-valuenow="66.666666666667" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L40</span><br>
+                                                                <a href="#" data-page-absente="/player/jorge-pascual-medina">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">46.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 220%;" aria-valuenow="220" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                        </div>                                                
+                                                    </div>
+                                                    <!-- Player Info -->
+                                                    <div class="col-5 text-end">
+                                                        <div class="text-sm" style="font-size: 0.9rem;">
+                                                            <div>#10</div>
+                                                                                                                            <div>STARTER</div>
+                                                                                                                                                                                    <div>U23</div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                                    <div class="col">
+                                        <div class="card h-100 text-dark rounded-3 border-0 shadow-sm" style="transition: transform 0.3s ease-in-out;">
+                                            <!-- Card Header -->
+                                            <div class="card-header text-light p-2" style="background:#6d97c1; border-top-left-radius: 1rem !important; border-top-right-radius: 1rem !important;">
+                                                <div class="row align-items-center">
+                                                    <div class="col-auto">
+                                                        <a href="#" data-page-absente="/player/kader-bamba" class="text-light text-decoration-none">
+                                                            <h5 class="mb-0">Kader Bamba</h5>
+                                                        </a>
+                                                        <span class="text-sm" style="font-size: 0.9rem;">
+                                                            Forward (32)
+                                                        </span>
+                                                    </div>
+                                                    <div class="col text-end">
+                                                        <a href="#" data-page-absente="/player/kader-bamba" target="_blank">
+                                                            <img src="https://assets.sorare.com/playerpicture/feab8ad6-ac96-410b-a866-48f0756c8f5d/picture/squared-d8f56c55c93e1b9ad987830d4e181a9f.png"
+                                                                 class="img-fluid" style="width: 70px; height: 70px; object-fit: cover; border-radius: 8px;">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Card Body -->
+                                            <div class="card-body p-2">
+                                                <div class="row align-items-center">
+                                                    <!-- Scores and Progress -->
+                                                    <div class="col-7">
+                                                        <div class="d-flex flex-row gap-1">
+                                                                                                                        <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L5</span><br>
+                                                                <a href="#" data-page-absente="/player/kader-bamba">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">48.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 80%;" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L10</span><br>
+                                                                <a href="#" data-page-absente="/player/kader-bamba">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">45.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 46.666666666667%;" aria-valuenow="46.666666666667" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                            <div class="text-center">
+                                                                <span class="text-xs" style="font-size: 0.8rem;">L40</span><br>
+                                                                <a href="#" data-page-absente="/player/kader-bamba">
+                                                                    <span class="badge text-white" style="background-color: #B0C724; font-size: 0.9rem;">50.0</span>
+                                                                </a>
+                                                                                                                                                                                                        <div class="progress mt-1" style="height: 5px;">
+                                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 146.66666666667%;" aria-valuenow="146.66666666667" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                    </div>
+                                                                                                                            </div>
+                                                        </div>                                                
+                                                    </div>
+                                                    <!-- Player Info -->
+                                                    <div class="col-5 text-end">
+                                                        <div class="text-sm" style="font-size: 0.9rem;">
+                                                            <div>#17</div>
+                                                                                                                            <div>STARTER</div>
+                                                                                                                                                                                    <div></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </div>
+                                                </div>
+
+        <style>
+        .transition-transform {
+            transition: transform 0.3s ease-in-out;
+        }
+        .transition-transform:hover {
+            transform: scale(1.05);
+        }
+        .title-section {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #333;
+        }
+        .text-xs {
+            font-size: 0.6rem;
+        }
+        .text-sm {
+            font-size: 0.7rem;
+        }
+        [data-bs-theme="dark"] .table-primary {
+            --bs-table-color: #000;
+            --bs-table-bg: #365078;
+        }
+        </style>
+    </div>
+</div>
+  </main>
+
+      <!--center>
+  <a href="https://sorare.com/fr/football/my-club/horus-trading" target="_blank">
+    <img src="https://sorarescore.github.io/website-test/images/horus_banner.jpg" alt="Horus Trading" class="horus">
+  </a>
+</center-->
+
+<br/>
+
+<footer class="footer mt-1 py-1 border-top">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+    <div class="text-center text-md-start mb-md-0">
+      <p class="text-muted">     
+        <span class="fw">Partners : </span>  
+        <a href="https://x.com/SorareClub_FR" target="_blank" class="text-decoration-none text-muted fw-small">
+          SorareClub_FR
+        </a>, &nbsp;    
+        <a href="https://sorarefeed.com" target="_blank" class="text-decoration-none text-muted fw-small">
+          SorareFeed
+        </a>
+      </p>
+      <p class="mb-0">
+        <a href="https://sorarescore.github.io/website-test/cgv.html" class="text-decoration-none text-muted fw-small">
+          CGV
+        </a>
+      </p>
+    </div>
+
+    <div class="text-center text-md-end">
+      <div class="social-links text-muted d-flex flex-wrap gap-3 mb-3 p-3">
+        Follow us on : 
+                  <a
+            href="https://x.com/SorareScore"
+            class="text-muted text-decoration-none d-flex align-items-center gap-1 social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="messages.follow_us_on Twitter/X"
+          >
+            <i class="fab fa-x-twitter fa-lg text-muted"></i>
+            <span class="d-none d-sm-inline">Twitter/X</span>
+          </a>
+                  <a
+            href="https://discord.com/channels/1407330134276444261"
+            class="text-muted text-decoration-none d-flex align-items-center gap-1 social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="messages.follow_us_on Discord"
+          >
+            <i class="fab fa-discord fa-lg text-muted"></i>
+            <span class="d-none d-sm-inline">Discord</span>
+          </a>
+                  <a
+            href="https://www.youtube.com/@SorareScore"
+            class="text-muted text-decoration-none d-flex align-items-center gap-1 social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="messages.follow_us_on YouTube"
+          >
+            <i class="fab fa-youtube fa-lg text-muted"></i>
+            <span class="d-none d-sm-inline">YouTube</span>
+          </a>
+              </div>
+
+      <style>
+      .horus {
+        max-width: 80%;
+        height: auto;
+        max-height:60px;
+      }
+
+      .social-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-bottom: 1rem;
+      }
+
+      .social-link {
+        transition: color 0.3s ease, transform 0.2s ease;
+      }
+
+      .social-link:hover {
+        color: #007bff !important;
+        transform: translateY(-2px);
+      }
+
+      @media (max-width: 576px) {
+        .social-link span {
+          display: none !important;
+        }
+        .horus {
+          max-width: 80%;
+          height: auto;
+        }
+      }
+      </style>
+      <!--p class="mb-0">
+        <a href="mailto:contact@soraredeal.com" class="text-dark text-decoration-none">
+          <i class="fas fa-envelope me-1"></i> Contact us
+        </a>
+      </p-->   
+    </div>
+  </div>
+</footer>
+  
+  <!-- CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/css/tom-select.css" rel="stylesheet">
+
+  <!-- JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" 
+          integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" 
+          crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/js/tom-select.complete.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <script>
+      document.addEventListener('DOMContentLoaded', function() {
+
+          
+          
+                });
+  </script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const loadingOverlay = document.getElementById('loading-overlay');
+      const loadingMessage = document.getElementById('loading-message');
+      let loadingTimeout;
+      let messageInterval;
+
+      // Array of friendly messages
+      const messages = [
+        "Lacing up the cleats, just a sec!",
+        "The ref’s checking VAR, almost there!",
+        "Dribbling past bugs to get you sorted!",
+        "Penalty kick in progress, hold still!",
+        "The coach is tweaking the tactics, hang tight!",
+        "Pumping up the ball, nearly ready!"
+      ];
+
+      // Function to rotate messages
+      function rotateMessage() {
+        if (!loadingOverlay.classList.contains('active')) return;
+        loadingMessage.classList.add('fade-out');
+        setTimeout(() => {
+          const randomMessage = messages[Math.floor(Math.random() * messages.length)];
+          loadingMessage.textContent = randomMessage;
+          loadingMessage.classList.remove('fade-out');
+          loadingMessage.classList.add('fade-in');
+        }, 500); // Match fade-out duration
+      }
+
+      // Function to show loading overlay with message rotation
+      function showLoading() {
+        clearTimeout(loadingTimeout);
+        clearInterval(messageInterval);
+        loadingOverlay.classList.add('active');
+        rotateMessage(); // Show initial message
+        messageInterval = setInterval(rotateMessage, 10000); // Rotate every 10 seconds
+        // Auto-hide after 120 seconds if something goes wrong
+        loadingTimeout = setTimeout(() => {
+          hideLoading();
+        }, 1200000);
+      }
+
+      // Function to hide loading overlay
+      function hideLoading() {
+        clearTimeout(loadingTimeout);
+        clearInterval(messageInterval);
+        loadingOverlay.classList.remove('active');
+        loadingMessage.textContent = ''; // Clear message
+      }
+
+      // Show loading indicator on link clicks (only for navigation links)
+      document.querySelectorAll('a[href]').forEach(link => {
+        link.addEventListener('click', function (event) {
+          // Skip links that don't trigger page navigation or are excluded
+          if (
+            this.target === '_blank' ||
+            this.href.includes('javascript:') ||
+            this.href.includes('#') ||
+            this.download ||
+            this.classList.contains('no-loading') ||
+            this.closest('.delete-form') // Exclude delete buttons
+          ) {
+            return;
+          }
+          showLoading();
+        });
+      });
+
+      // Show loading indicator on form submissions (exclude delete forms)
+      document.querySelectorAll('form').forEach(form => {
+        form.addEventListener('submit', function (event) {
+          // Skip forms with no-loading class or delete forms
+          if (
+            form.classList.contains('no-loading') ||
+            form.classList.contains('delete-form')
+          ) {
+            return;
+          }
+          showLoading();
+        });
+      });
+
+      // Hide loading indicator when the page is fully loaded
+      window.addEventListener('load', hideLoading);
+
+      // Handle browser back/forward navigation (cached pages)
+      window.addEventListener('pageshow', function (event) {
+        if (event.persisted) {
+          hideLoading();
+        }
+      });
+
+      // Ensure overlay is hidden after AJAX or programmatic form submissions
+      document.addEventListener('submit', function (event) {
+        const form = event.target;
+        if (form.classList.contains('delete-form')) {
+          // For delete forms, hide overlay after SweetAlert confirmation
+          setTimeout(hideLoading, 0);
+        }
+      });
+    });
+  </script>
+
+  <script>
+    document.documentElement.setAttribute('data-bs-theme', 'dark');
+  </script>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (!window.Capacitor || !window.Capacitor.isNativePlatform()) return;
+
+      const PushNotifications = window.Capacitor.Plugins.PushNotifications;
+      if (!PushNotifications) return;
+
+      function saveDeviceToken(token) {
+        fetch('https://sorarescore.github.io/website-test/save-device-token', {
+          method: 'POST',
+          credentials: 'same-origin',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json',
+            'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').content,
+          },
+          body: JSON.stringify({ device_token: token }),
+        }).catch(() => {});
+      }
+
+      PushNotifications.addListener('registration', function (token) {
+        saveDeviceToken(token.value);
+      });
+
+      PushNotifications.addListener('registrationError', function (error) {
+        console.error('Push registration error', error);
+      });
+
+      PushNotifications.addListener('pushNotificationActionPerformed', function (action) {
+        const url = action.notification && action.notification.data && action.notification.data.url;
+        if (url) window.location.href = url;
+      });
+
+      PushNotifications.requestPermissions().then(function (result) {
+        if (result.receive === 'granted') {
+          PushNotifications.register();
+        }
+      });
+    });
+  </script>
+  
+  <script src="https://sorarescore.github.io/website-test/site_test.js?v=71a224fa"></script></body>
+</html>

@@ -1,0 +1,2218 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head><meta name="robots" content="noindex,nofollow">
+  <meta name="ga-site-verification" content="tRq6KarMtxjZ_Brir7W8FtxP" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO Meta Tags -->
+  <title>SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare</title>
+  <meta name="description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta name="keywords" content="Sorare, SorareScore, Sorare statistics, Sorare data, Sorare predictions, team optimization, fantasy football, player analysis, Sorare scouting, Sorare cards, Sorare strategy, Sorare tools, Sorare data, Sorare stats, Sorare predictions, Sorare analytics, Sorare optimization, fantasy football tools, football data, lineup builder, Sorare player stats, Sorare insights, football predictions">
+  <meta name="author" content="SorareScore">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:title" content="SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare">
+  <meta property="og:description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta property="og:image" content="https://sorarescore.github.io/website-test/images/og-image.jpg">
+  <meta property="og:url" content="https://sorarescore.github.io/website-test/sorarefriends/league/1">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare">
+  <meta name="twitter:description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta name="twitter:image" content="https://sorarescore.github.io/website-test/images/og-image.jpg">
+  <meta name="csrf-token" content="">
+      
+    <meta name="sorarescore-extension-token" content="21PUGSFspY6SmdivvND8AqFRJE57DUborbC9e1rSba8j8hMcGYjGMGow4gtH2C6W">
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1JT02JBBT5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-1JT02JBBT5');
+  </script>
+
+  <!-- Fonts, Bootstrap & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+  <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js'></script>
+
+              <link href="https://cdn.quilljs.com/1.3.6/quill.snow.css" rel="stylesheet">
+        <style>
+                    .ql-container {
+                font-family: 'Poppins', sans-serif;
+                font-size: 1rem;
+            }
+            .ql-editor {
+                min-height: 150px;
+            }
+            .ql-toolbar {
+                background: #eee;
+                border-top-left-radius: 4px;
+                border-top-right-radius: 4px;
+            }
+                .description-content img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 10px 0;
+        }
+        .description-content {
+            line-height: 1.6;
+        }
+        .blurred-lineup {
+            position: relative;
+            overflow: hidden;
+        }
+        .blurred-lineup > div:not(.blur-overlay) {
+            filter: blur(5px) grayscale(0.5);
+            opacity: 0.6;
+            pointer-events: none;
+            user-select: none;
+        }
+        .blur-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0, 0, 0, 0.2);
+            z-index: 10;
+            color: white;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+        }
+        .blur-overlay i {
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+            opacity: 0.8;
+        }
+    </style>
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--bs-body-color);
+      min-height: 100vh;
+      position: relative;
+              background: linear-gradient(to bottom, #4794ce, #225da0) !important;
+            background-attachment: fixed !important;
+    }
+
+        body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-image: url('https://sorarescore.github.io/website-test/images/field.jpg');
+      background-size: cover;
+      background-position: center bottom;
+      opacity: 0.3;
+      z-index: -1;
+      pointer-events: none;
+    }
+    
+
+    /* Soften blocks */
+    .card, 
+    .landing-card, 
+    .how-it-works,
+    .comp-card {
+        background: linear-gradient(135deg, #1b4060 0%, #2b5478 100%) !important;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1) !important;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3) !important;
+        border-radius: 16px !important;
+    }
+
+    .card-header {        
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05) !important;
+        border-top-left-radius: 16px !important;
+        border-top-right-radius: 16px !important;
+    }
+
+    .list-group-item {
+        background-color: transparent !important;
+        border-color: rgba(0, 0, 0, 0.05) !important;
+    }
+
+    .bg-light-grey {
+        background-color: rgba(255, 255, 255, 0.4) !important;
+    }
+
+    h1, 
+    h2, 
+    h3, 
+    h4, 
+    h5, 
+    h6,
+    .draft-title,
+    .section-title,
+    .how-title,
+    .draft-logo,
+    .logo-main,
+    .logo-sub {
+        color: #ffffff !important;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+        font-weight: 800 !important;
+        letter-spacing: -0.02em;
+    }
+
+    .logo-sub::before, 
+    .logo-sub::after {
+        background: #ffffff !important;
+    }
+
+    .logo-mascot { height: 80px; }
+    .navbar-brand { font-weight: 600; font-size: 1.2rem; }
+
+    /* Force light theme for alerts to keep them colored */
+    .alert {
+        --bs-bg-opacity: 1;
+        --bs-alert-bg: rgba(var(--bs-success-rgb), 0.1);
+        --bs-alert-color: var(--bs-success);
+        --bs-alert-border-color: rgba(var(--bs-success-rgb), 0.2);
+    }
+    .alert-success { 
+        background-color: #d1e7dd !important; 
+        color: #0f5132 !important; 
+        border-color: #badbcc !important; 
+    }
+    .alert-danger { 
+        background-color: #f8d7da !important; 
+        color: #842029 !important; 
+        border-color: #f5c2c7 !important; 
+    }
+    .alert-warning { 
+        background-color: #fff3cd !important; 
+        color: #664d03 !important; 
+        border-color: #ffecb5 !important; 
+    }
+    .alert-info { 
+        background-color: #cff4fc !important; 
+        color: #055160 !important; 
+        border-color: #b6effb !important; 
+    }
+    .alert-primary { 
+        background-color: #cfe2ff !important; 
+        color: #084298 !important; 
+        border-color: #bacbe6 !important; 
+    }
+
+    .hero { 
+      background-color: #e9f1fb; 
+      padding: 40px 0; 
+      border-radius: 16px; 
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+    }
+    .hero h1 { font-size: 2.5rem; font-weight: bold; color: #004080; }
+    .btn-primary { background-color: #007bff; border: none; transition: 0.3s ease; }
+    .btn-primary:hover { background-color: #0056b3; }
+    .footer { background-color: var(--footer-bg); padding: 30px 0; color: #555; }
+    .navbar-nav a { font-weight: 500; margin-left: 20px; transition: color 0.3s ease; }
+    .card-player:hover { transform: scale(1.05); box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); }
+    .dropdown-item:hover {
+      background-color: transparent !important;
+      color: inherit !important;
+    }
+
+    /* Loading overlay styles */
+    .loading-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .loading-overlay.active {
+      display: flex;
+      opacity: 1;
+    }
+    .spinner-border {
+      width: 3rem;
+      height: 3rem;
+      border-width: 0.4em;
+      color: #007bff; /* Matches your btn-primary color */
+    }
+    .loading-overlay .text-center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    #loading-message {
+      max-width: 80%;
+      font-weight: 500;
+      color: #fff;
+      opacity: 0;
+      transition: opacity 0.5s ease;
+    }
+    #loading-message.fade-out {
+      opacity: 0;
+    }
+    #loading-message.fade-in {
+      opacity: 1;
+    }
+    .swal2-container {
+      z-index: 10000; /* Higher than loading-overlay (9999) */
+    }
+
+    @media (min-width: 769px) {
+        .container, .container-lg, .container-md, .container-sm, .container-xl {
+            max-width: 1698px !important;
+        }
+    }
+
+    .hexagon-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .hexagon, .hexagon * {
+        position: relative;
+        width: 35px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: bold;
+        font-size: 16px;
+        text-align: center;
+        text-decoration: none !important;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    }
+
+    .hexagon span {
+        text-decoration: none !important;
+        display: inline-block;
+        width: auto;
+        height: auto;
+    }
+
+    a .hexagon, a:hover .hexagon, a .hexagon span, a:hover .hexagon span, a .hexagon *, a:hover .hexagon * {
+        text-decoration: none !important;
+    }
+
+    .no-underline, .no-underline:hover {
+        text-decoration: none !important;
+    }
+
+    .hexagon::before {
+        content: '';
+        position: absolute;
+        top: 2px;
+        left: 2px;
+        right: 2px;
+        bottom: 2px;
+        background: inherit;
+        border-radius: 5px;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+        z-index: -1;
+    }
+
+
+    .l5-cell {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+
+    .l5-value {
+      background-color: rgb(1, 166, 75);
+      color: white;
+      border-radius: 10%;
+      padding: 4px 6px;
+      display: inline-block;
+      min-width: 25px;
+      text-align: center;
+    }
+
+    .l5-progress {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 70%;
+      margin-top: 4px;
+    }
+
+    .l5-progress-bar {
+      width: 100%;
+      height: 4px;
+      background-color: rgb(51, 51, 51);
+      border-radius: 2px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .l5-progress-bar::before {
+      content: '';
+      display: block;
+      height: 100%;
+      width: inherit;
+      background-color: rgb(240, 154, 26);
+      border-radius: 2px;
+      width: var(--l5-percent, 0%);
+    }
+
+    .l5-percent-text {
+      font-size: 10px;
+      color: white;
+      margin-top: 2px;
+    }
+
+    thead.thead-sticky th {
+        position: sticky;
+        top: 0; /* sticky at the top */
+        background-color: #4576a5 !important; /* Dark blue background */
+        color: white !important;
+        z-index: 2; /* to stay above lines */
+    }
+
+
+
+
+    .form-control, .form-control-sm, .form-select, .form-select-sm, .form-check-input, input, select, textarea {
+        background-color: #397186 !important;
+        color: white !important;
+        border-color: #4a90e2 !important;
+    }
+
+    .form-check-input:checked {
+        background-color: #397186 !important;
+        border-color: #4a90e2 !important;
+    }
+
+    /* Accordion Custom Background */
+    .accordion-item, 
+    .accordion-button, 
+    .accordion-body {
+        background-color: #2b5478 !important;
+        color: white !important;
+    }
+
+    .accordion-button:not(.collapsed) {
+        background-color: #2b5478 !important;
+        color: white !important;
+        box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.1) !important;
+    }
+
+    .accordion-button::after {
+        filter: brightness(0) invert(1) !important;
+    }
+
+    .page-link {
+        background-color: #1a3a5a !important;
+        border-color: #2a557d !important;
+        color: #ffffff !important;
+    }
+    .page-item.active .page-link {
+        background-color: #2f5e8b !important;
+        border-color: #5d86ad !important;
+    }
+    .page-item.disabled .page-link {
+        background-color: #1a3a5a !important;
+        opacity: 0.6;
+        color: #ffffff !important;
+    }
+  </style>
+</head>
+<body>
+  <!-- Loading overlay -->
+  <div id="loading-overlay" class="loading-overlay">
+    <div class="text-center">
+      <div class="spinner-border" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+      <p id="loading-message" class="mt-3"></p>
+    </div>
+  </div>
+
+      <style>
+    :root {
+        --background: #1a1a1a;
+        --text-primary: #f8f9fa;
+        --toogle: #7e7e7eff;
+        --text-secondary: #e9ecef;
+        --text-muted: #dee2e6;
+        --hero-bg: #2a2a2a;
+        --footer-bg: #2b3b52;
+        --navbar-bg: #2b3b52;
+        --navbar-collapse-bg: #3a3a3a;
+        --block-bg: #2a2a2a;
+        --dropdown-bg: #2a2a2a;
+        --dropdown-border: #4b83c8;
+        --autocomplete-bg: #2a2a2a;
+        --autocomplete-border: #444444;
+        --autocomplete-hover: #3a3a3a;
+        --input-bg: #3a3a3a;
+        --input-bg2: #e1e0e0ff;
+        --input-border: #444444;
+        --slider-bg: #2a2a2a;
+        --slider-border: #444444;
+        --carousel-caption-bg: rgba(61, 112, 163, 0.95);
+        --carousel-control-bg: rgba(0, 0, 0, 0.7);
+        --carousel-control-border: #e0e0e0;
+        --shadow: rgba(0, 0, 0, 0.3);
+        --shadow-hover: rgba(0, 0, 0, 0.3);
+        --thead-bg: #2a2a2a;
+        --thead-bg3: #3a3a3a;
+        --hexagon-bg: #3a3a3a;
+        --progress-bar-bg: #444444;
+        --progress-bar-fill: #f09a1a;
+        --progress-text: #b0b0b0;
+        --image-filter: none; /* For sorare_white.png */
+        --bs-card-bg-test: #1b4060;
+        --bs-card-bg-test2: #1b4060;
+        --text-versus: #bdbc55;
+        --bg-light: #383e43;
+        --bs-navbar-toggler-focus-width: 0px;
+        --nav-text-color: #ffffff;
+        --nav-text-color-down: #ffffff;
+    }
+
+    .bg-dark-blue {
+        background-color: #27598d !important;
+    }
+
+    .table tbody tr {
+        background-color: #0a3a6b !important;
+    }
+
+    .table-striped > tbody > tr:nth-of-type(odd) > * {
+        background-color: #0b345e !important;
+        color: var(--td-color, var(--text-primary)) !important;
+    }
+
+    .table-striped > tbody > tr:nth-of-type(even) > * {
+        background-color: #153657 !important;
+        color: var(--td-color, var(--text-primary)) !important;
+    }
+
+    .table-hover tbody tr:hover > * {
+        background-color: #105a9e !important;
+        color: white !important;
+    }
+
+    .table th, .table td {
+        color: var(--td-color, var(--text-primary)) !important;
+    }
+
+    .sorarefriends-nav {
+        background-color: #2b3b52 !important;
+        padding: 10px 0;
+    }
+    .sorarefriends-nav .nav-link {
+        color: white !important;
+        font-weight: 900 !important;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-size: 14px;
+        padding: 10px 20px !important;
+    }
+    .sorarefriends-nav .nav-link:hover {
+        color: #fdbb2d !important;
+    }
+    .sorarefriends-nav .navbar-brand img {
+        height: 35px;
+    }
+    .sorarefriends-logo-text {
+        color: white;
+        font-weight: 900;
+        font-size: 20px;
+        margin-left: 10px;
+        vertical-align: middle;
+    }
+    .sorarefriends-badge {
+        background: #fdbb2d;
+        color: #1a2a6c;
+        font-size: 10px;
+        padding: 2px 6px;
+        border-radius: 4px;
+        vertical-align: top;
+        margin-left: 5px;
+    }
+</style>
+
+<nav class="navbar navbar-expand-lg sorarefriends-nav shadow">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="https://sorarescore.github.io/website-test/">
+            <img src="https://sorarescore.github.io/website-test/images/logo.png" alt="Logo">
+            <span class="sorarefriends-logo-text">SORARE<span class="text-warning">FRIENDS</span><span class="sorarefriends-badge d-none d-sm-inline-block">NEW</span></span>
+        </a>
+
+        <button class="navbar-toggler border-white" type="button" data-bs-toggle="collapse" data-bs-target="#sorarefriendsNav">
+            <i class="fas fa-bars text-white"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="sorarefriendsNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="https://sorarescore.github.io/website-test/sorarefriends.html">
+                        <i class="fas fa-home me-1"></i> HOME
+                    </a>
+                </li>
+                                    <li class="nav-item">
+                        <a class="nav-link" href="https://sorarescore.github.io/website-test/sorarefriends/league/1.html">
+                            <i class="fas fa-info-circle me-1"></i> LEAGUE
+                        </a>
+                    </li>
+                                                                    <li class="nav-item">
+                            <a class="nav-link" href="https://sorarescore.github.io/website-test/sorarefriends/league/1/rankings.html">
+                                <i class="fas fa-list-ol me-1"></i> RANKINGS
+                            </a>
+                        </li>
+                                                                        <li class="nav-item ms-lg-4">
+                        <span class="nav-link text-warning">
+                            <i class="fas fa-user-circle me-1"></i> Compte demo
+                        </span>
+                    </li>
+                            </ul>
+        </div>
+    </div>
+</nav>
+  
+  <main class="py-3" style="min-height: 70vh;">
+    <div class="container">
+    <div class="row">
+        <!-- Main Content -->
+        <div class="col-lg-8">
+            <div class="card shadow-sm mb-2 border-0 rounded-0 overflow-hidden">
+                <div class="card-header p-3 d-flex justify-content-between align-items-center">
+                    <h2 class="mb-0 font-weight-bold text-uppercase">Ligue démo 1</h2>
+                    <span class="badge bg-danger px-3 py-2 text-uppercase" style="font-size: 0.9rem;">
+                        Finished
+                    </span>
+                </div>
+                                    <div class="px-3 py-3 border-bottom border-white border-opacity-10 bg-info bg-opacity-25">
+                        <div class="mb-0 text-white description-content">
+                            Ligue de démonstration.
+                        </div>
+                    </div>
+                                <div class="card-body p-3 text-white">
+                    <div class="row text-center mb-2">
+                        <div class="col-md-3 border-end border-white border-opacity-10">
+                            <h5 class="text-white text-opacity-75 text-uppercase mb-2" style="font-size: 0.8rem;">Players</h5>
+                            <p class="h4 font-weight-bold mb-0 text-white">8 / 200</p>
+                        </div>
+                        <div class="col-md-3 border-end border-white border-opacity-10">
+                            <h5 class="text-white text-opacity-75 text-uppercase mb-2" style="font-size: 0.8rem;">NB GAMEWEEKS</h5>
+                            <p class="h4 font-weight-bold mb-0 text-white">10</p>
+                        </div>
+                        <div class="col-md-3 border-end border-white border-opacity-10">
+                            <h5 class="text-white text-opacity-75 text-uppercase mb-2" style="font-size: 0.8rem;">CAP L10</h5>
+                            <p class="h4 font-weight-bold mb-0 text-white">240</p>
+                        </div>
+                        <div class="col-md-3">
+                            <h5 class="text-white text-opacity-75 text-uppercase mb-2" style="font-size: 0.8rem;">CREATOR</h5>
+                            <p class="h4 font-weight-bold mb-0 text-white text-truncate">Compte demo</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex flex-wrap gap-2 justify-content-center mt-2 mb-2">
+                                                                                <a href="https://sorarescore.github.io/website-test/sorarefriends/league/1/rankings.html" class="btn btn-warning btn-lg px-3 font-weight-bold shadow-sm">
+                                RANKINGS
+                            </a>
+                                                            <button type="button" class="btn btn-info btn-lg px-md-5 px-3 font-weight-bold shadow-sm" data-bs-toggle="modal" data-bs-target="#manageLeagueModal">
+                                    <i class="fas fa-cog me-md-1"></i> <span class="d-none d-md-inline">MANAGE LEAGUE</span>
+                                </button>
+                                                                        </div>
+                </div>
+            </div>
+
+            
+                            <div class="card shadow-sm mb-2 border-0 rounded-0 overflow-hidden">
+                    <div class="card-header p-3 border-bottom border-white border-opacity-10">
+                        <h5 class="mb-0 font-weight-bold text-uppercase">LEAGUE PLAYERS</h5>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="table table-striped table-hover mb-0 align-middle">
+                                <thead class="bg-dark-blue text-white thead-sticky">
+                                    <tr>
+                                        <th class="px-3 text-white">MANAGER</th>
+                                        <th class="text-white d-none d-md-table-cell">JOINED ON</th>
+                                        <th class="text-center text-white">Status</th>
+                                                                                    <th class="text-end px-3 text-white">Action</th>
+                                                                            </tr>
+                                </thead>
+                                <tbody>
+                                                                            <tr>
+                                            <td class="px-3 py-3">
+                                                <div class="d-flex align-items-center">
+                                                    <span class="font-weight-bold d-md-none">Compte dem...</span>
+                                                    <span class="font-weight-bold d-none d-md-inline">Compte demo</span>
+                                                                                                            <span class="badge bg-danger ms-2 text-uppercase" style="font-size: 0.7rem;">CREATOR</span>
+                                                                                                    </div>
+                                            </td>
+                                            <td class="d-none d-md-table-cell">04/27/2026</td>
+                                            <td class="text-center">
+                                                <span class="text-success"><i class="fas fa-check-circle"></i> READY</span>
+                                            </td>
+                                                                                            <td class="text-end px-3">
+                                                                                                    </td>
+                                                                                    </tr>
+                                                                            <tr>
+                                            <td class="px-3 py-3">
+                                                <div class="d-flex align-items-center">
+                                                    <span class="font-weight-bold d-md-none">Manager de...</span>
+                                                    <span class="font-weight-bold d-none d-md-inline">Manager demo 02</span>
+                                                                                                    </div>
+                                            </td>
+                                            <td class="d-none d-md-table-cell">04/27/2026</td>
+                                            <td class="text-center">
+                                                <span class="text-success"><i class="fas fa-check-circle"></i> READY</span>
+                                            </td>
+                                                                                            <td class="text-end px-3">
+                                                                                                            <div class="d-flex justify-content-end gap-2">
+                                                                                                                            <form action="#" data-page-absente="/sorarefriends/league/1/player/2/toggle-admin" method="POST">
+                                                                    <input type="hidden" name="_token" value="" autocomplete="off">                                                                    <button type="submit" class="btn btn-sm btn-outline-info" title="Make assistant">
+                                                                        <i class="fas fa-user-shield"></i>
+                                                                    </button>
+                                                                </form>
+                                                                                                                        
+                                                            <form action="#" data-page-absente="/sorarefriends/league/1/player/2" method="POST" onsubmit="return confirm('Are you sure you want to remove this player from the league?')">
+                                                                <input type="hidden" name="_token" value="" autocomplete="off">                                                                <input type="hidden" name="_method" value="DELETE">                                                                <button type="submit" class="btn btn-sm btn-outline-danger" title="Remove from league">
+                                                                    <i class="fas fa-user-minus"></i>
+                                                                </button>
+                                                            </form>
+                                                        </div>
+                                                                                                    </td>
+                                                                                    </tr>
+                                                                            <tr>
+                                            <td class="px-3 py-3">
+                                                <div class="d-flex align-items-center">
+                                                    <span class="font-weight-bold d-md-none">Manager de...</span>
+                                                    <span class="font-weight-bold d-none d-md-inline">Manager demo 03</span>
+                                                                                                    </div>
+                                            </td>
+                                            <td class="d-none d-md-table-cell">04/27/2026</td>
+                                            <td class="text-center">
+                                                <span class="text-success"><i class="fas fa-check-circle"></i> READY</span>
+                                            </td>
+                                                                                            <td class="text-end px-3">
+                                                                                                            <div class="d-flex justify-content-end gap-2">
+                                                                                                                            <form action="#" data-page-absente="/sorarefriends/league/1/player/3/toggle-admin" method="POST">
+                                                                    <input type="hidden" name="_token" value="" autocomplete="off">                                                                    <button type="submit" class="btn btn-sm btn-outline-info" title="Make assistant">
+                                                                        <i class="fas fa-user-shield"></i>
+                                                                    </button>
+                                                                </form>
+                                                                                                                        
+                                                            <form action="#" data-page-absente="/sorarefriends/league/1/player/3" method="POST" onsubmit="return confirm('Are you sure you want to remove this player from the league?')">
+                                                                <input type="hidden" name="_token" value="" autocomplete="off">                                                                <input type="hidden" name="_method" value="DELETE">                                                                <button type="submit" class="btn btn-sm btn-outline-danger" title="Remove from league">
+                                                                    <i class="fas fa-user-minus"></i>
+                                                                </button>
+                                                            </form>
+                                                        </div>
+                                                                                                    </td>
+                                                                                    </tr>
+                                                                            <tr>
+                                            <td class="px-3 py-3">
+                                                <div class="d-flex align-items-center">
+                                                    <span class="font-weight-bold d-md-none">Manager de...</span>
+                                                    <span class="font-weight-bold d-none d-md-inline">Manager demo 04</span>
+                                                                                                    </div>
+                                            </td>
+                                            <td class="d-none d-md-table-cell">04/27/2026</td>
+                                            <td class="text-center">
+                                                <span class="text-success"><i class="fas fa-check-circle"></i> READY</span>
+                                            </td>
+                                                                                            <td class="text-end px-3">
+                                                                                                            <div class="d-flex justify-content-end gap-2">
+                                                                                                                            <form action="#" data-page-absente="/sorarefriends/league/1/player/4/toggle-admin" method="POST">
+                                                                    <input type="hidden" name="_token" value="" autocomplete="off">                                                                    <button type="submit" class="btn btn-sm btn-outline-info" title="Make assistant">
+                                                                        <i class="fas fa-user-shield"></i>
+                                                                    </button>
+                                                                </form>
+                                                                                                                        
+                                                            <form action="#" data-page-absente="/sorarefriends/league/1/player/4" method="POST" onsubmit="return confirm('Are you sure you want to remove this player from the league?')">
+                                                                <input type="hidden" name="_token" value="" autocomplete="off">                                                                <input type="hidden" name="_method" value="DELETE">                                                                <button type="submit" class="btn btn-sm btn-outline-danger" title="Remove from league">
+                                                                    <i class="fas fa-user-minus"></i>
+                                                                </button>
+                                                            </form>
+                                                        </div>
+                                                                                                    </td>
+                                                                                    </tr>
+                                                                            <tr>
+                                            <td class="px-3 py-3">
+                                                <div class="d-flex align-items-center">
+                                                    <span class="font-weight-bold d-md-none">Manager de...</span>
+                                                    <span class="font-weight-bold d-none d-md-inline">Manager demo 05</span>
+                                                                                                    </div>
+                                            </td>
+                                            <td class="d-none d-md-table-cell">04/27/2026</td>
+                                            <td class="text-center">
+                                                <span class="text-success"><i class="fas fa-check-circle"></i> READY</span>
+                                            </td>
+                                                                                            <td class="text-end px-3">
+                                                                                                            <div class="d-flex justify-content-end gap-2">
+                                                                                                                            <form action="#" data-page-absente="/sorarefriends/league/1/player/5/toggle-admin" method="POST">
+                                                                    <input type="hidden" name="_token" value="" autocomplete="off">                                                                    <button type="submit" class="btn btn-sm btn-outline-info" title="Make assistant">
+                                                                        <i class="fas fa-user-shield"></i>
+                                                                    </button>
+                                                                </form>
+                                                                                                                        
+                                                            <form action="#" data-page-absente="/sorarefriends/league/1/player/5" method="POST" onsubmit="return confirm('Are you sure you want to remove this player from the league?')">
+                                                                <input type="hidden" name="_token" value="" autocomplete="off">                                                                <input type="hidden" name="_method" value="DELETE">                                                                <button type="submit" class="btn btn-sm btn-outline-danger" title="Remove from league">
+                                                                    <i class="fas fa-user-minus"></i>
+                                                                </button>
+                                                            </form>
+                                                        </div>
+                                                                                                    </td>
+                                                                                    </tr>
+                                                                            <tr>
+                                            <td class="px-3 py-3">
+                                                <div class="d-flex align-items-center">
+                                                    <span class="font-weight-bold d-md-none">Manager de...</span>
+                                                    <span class="font-weight-bold d-none d-md-inline">Manager demo 06</span>
+                                                                                                    </div>
+                                            </td>
+                                            <td class="d-none d-md-table-cell">04/27/2026</td>
+                                            <td class="text-center">
+                                                <span class="text-success"><i class="fas fa-check-circle"></i> READY</span>
+                                            </td>
+                                                                                            <td class="text-end px-3">
+                                                                                                            <div class="d-flex justify-content-end gap-2">
+                                                                                                                            <form action="#" data-page-absente="/sorarefriends/league/1/player/6/toggle-admin" method="POST">
+                                                                    <input type="hidden" name="_token" value="" autocomplete="off">                                                                    <button type="submit" class="btn btn-sm btn-outline-info" title="Make assistant">
+                                                                        <i class="fas fa-user-shield"></i>
+                                                                    </button>
+                                                                </form>
+                                                                                                                        
+                                                            <form action="#" data-page-absente="/sorarefriends/league/1/player/6" method="POST" onsubmit="return confirm('Are you sure you want to remove this player from the league?')">
+                                                                <input type="hidden" name="_token" value="" autocomplete="off">                                                                <input type="hidden" name="_method" value="DELETE">                                                                <button type="submit" class="btn btn-sm btn-outline-danger" title="Remove from league">
+                                                                    <i class="fas fa-user-minus"></i>
+                                                                </button>
+                                                            </form>
+                                                        </div>
+                                                                                                    </td>
+                                                                                    </tr>
+                                                                            <tr>
+                                            <td class="px-3 py-3">
+                                                <div class="d-flex align-items-center">
+                                                    <span class="font-weight-bold d-md-none">Manager de...</span>
+                                                    <span class="font-weight-bold d-none d-md-inline">Manager demo 07</span>
+                                                                                                    </div>
+                                            </td>
+                                            <td class="d-none d-md-table-cell">04/27/2026</td>
+                                            <td class="text-center">
+                                                <span class="text-success"><i class="fas fa-check-circle"></i> READY</span>
+                                            </td>
+                                                                                            <td class="text-end px-3">
+                                                                                                            <div class="d-flex justify-content-end gap-2">
+                                                                                                                            <form action="#" data-page-absente="/sorarefriends/league/1/player/7/toggle-admin" method="POST">
+                                                                    <input type="hidden" name="_token" value="" autocomplete="off">                                                                    <button type="submit" class="btn btn-sm btn-outline-info" title="Make assistant">
+                                                                        <i class="fas fa-user-shield"></i>
+                                                                    </button>
+                                                                </form>
+                                                                                                                        
+                                                            <form action="#" data-page-absente="/sorarefriends/league/1/player/7" method="POST" onsubmit="return confirm('Are you sure you want to remove this player from the league?')">
+                                                                <input type="hidden" name="_token" value="" autocomplete="off">                                                                <input type="hidden" name="_method" value="DELETE">                                                                <button type="submit" class="btn btn-sm btn-outline-danger" title="Remove from league">
+                                                                    <i class="fas fa-user-minus"></i>
+                                                                </button>
+                                                            </form>
+                                                        </div>
+                                                                                                    </td>
+                                                                                    </tr>
+                                                                            <tr>
+                                            <td class="px-3 py-3">
+                                                <div class="d-flex align-items-center">
+                                                    <span class="font-weight-bold d-md-none">Manager de...</span>
+                                                    <span class="font-weight-bold d-none d-md-inline">Manager demo 08</span>
+                                                                                                    </div>
+                                            </td>
+                                            <td class="d-none d-md-table-cell">04/27/2026</td>
+                                            <td class="text-center">
+                                                <span class="text-success"><i class="fas fa-check-circle"></i> READY</span>
+                                            </td>
+                                                                                            <td class="text-end px-3">
+                                                                                                            <div class="d-flex justify-content-end gap-2">
+                                                                                                                            <form action="#" data-page-absente="/sorarefriends/league/1/player/8/toggle-admin" method="POST">
+                                                                    <input type="hidden" name="_token" value="" autocomplete="off">                                                                    <button type="submit" class="btn btn-sm btn-outline-info" title="Make assistant">
+                                                                        <i class="fas fa-user-shield"></i>
+                                                                    </button>
+                                                                </form>
+                                                                                                                        
+                                                            <form action="#" data-page-absente="/sorarefriends/league/1/player/8" method="POST" onsubmit="return confirm('Are you sure you want to remove this player from the league?')">
+                                                                <input type="hidden" name="_token" value="" autocomplete="off">                                                                <input type="hidden" name="_method" value="DELETE">                                                                <button type="submit" class="btn btn-sm btn-outline-danger" title="Remove from league">
+                                                                    <i class="fas fa-user-minus"></i>
+                                                                </button>
+                                                            </form>
+                                                        </div>
+                                                                                                    </td>
+                                                                                    </tr>
+                                                                    </tbody>
+                            </table>
+                        </div>
+
+                        <div class="mt-2 d-flex justify-content-center">
+                            
+                        </div>
+                    </div>
+                </div>
+            
+                            <!-- Search Manager -->
+                <div class="mb-2">
+                    <form action="https://sorarescore.github.io/website-test/sorarefriends/league/1.html" method="GET" class="d-flex gap-2">
+                                                    <input type="hidden" name="gameweek" value="80">
+                                                <div class="input-group">
+                            <span class="input-group-text bg-dark border-secondary text-white-50 shadow-sm"><i class="fas fa-search"></i></span>
+                            <input type="text" name="search" class="form-control bg-dark border-secondary text-white shadow-sm" placeholder="Search manager..." value="">
+                        </div>
+                        <button type="submit" class="btn btn-primary px-3 font-weight-bold shadow-sm">Search</button>
+                                            </form>
+                </div>
+
+                <!-- Overall Rankings -->
+                <div class="card shadow-sm mb-2 border-0 rounded-0 overflow-hidden">
+                    <div class="card-header p-3 border-bottom border-white border-opacity-10">
+                        <h5 class="mb-0 font-weight-bold text-uppercase">
+                            OVERALL RANKINGS
+                            <small class="text-white text-opacity-50 ms-1" style="font-size: 0.65rem;">
+                                Cumulated Scores
+                            </small>
+                        </h5>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="table table-striped table-hover mb-0 align-middle">
+                                <thead class="bg-dark-blue text-white thead-sticky">
+                                    <tr>
+                                        <th class="px-3 text-center text-white" style="width: 80px;">RANK</th>
+                                        <th class="text-white">MANAGER</th>
+                                                                                    <th class="text-center text-white">TOTAL SCORE</th>
+                                            <th class="text-end px-3 text-white">(F1 POINTS)</th>
+                                                                            </tr>
+                                </thead>
+                                <tbody>
+                                                                                                                    <tr>
+                                            <td class="px-3 text-center">
+                                                 <span class="h4 mb-0">🥇</span>
+                                                                                            </td>
+                                            <td>
+                                                <div class="d-flex align-items-center">
+                                                    <a href="javascript:void(0)" class="text-white font-weight-bold text-decoration-none manager-lineup-trigger" data-user-id="5" data-gameweek="80">
+                                                        <span class="d-md-none">Manager de...</span>
+                                                        <span class="d-none d-md-inline">Manager demo 05</span>
+                                                    </a>
+                                                </div>
+                                            </td>
+                                                                                            <td class="text-center">
+                                                    <span class="h5 font-weight-bold text-warning mb-0">608.0</span>
+                                                </td>
+                                                <td class="text-end px-3">
+                                                    <span class="text-white-50">36</span>
+                                                </td>
+                                                                                    </tr>
+                                                                                                                    <tr>
+                                            <td class="px-3 text-center">
+                                                 <span class="h4 mb-0">🥈</span>
+                                                                                            </td>
+                                            <td>
+                                                <div class="d-flex align-items-center">
+                                                    <a href="javascript:void(0)" class="text-white font-weight-bold text-decoration-none manager-lineup-trigger" data-user-id="3" data-gameweek="80">
+                                                        <span class="d-md-none">Manager de...</span>
+                                                        <span class="d-none d-md-inline">Manager demo 03</span>
+                                                    </a>
+                                                </div>
+                                            </td>
+                                                                                            <td class="text-center">
+                                                    <span class="h5 font-weight-bold text-warning mb-0">579.2</span>
+                                                </td>
+                                                <td class="text-end px-3">
+                                                    <span class="text-white-50">37</span>
+                                                </td>
+                                                                                    </tr>
+                                                                                                                    <tr>
+                                            <td class="px-3 text-center">
+                                                 <span class="h4 mb-0">🥉</span>
+                                                                                            </td>
+                                            <td>
+                                                <div class="d-flex align-items-center">
+                                                    <a href="javascript:void(0)" class="text-white font-weight-bold text-decoration-none manager-lineup-trigger" data-user-id="7" data-gameweek="80">
+                                                        <span class="d-md-none">Manager de...</span>
+                                                        <span class="d-none d-md-inline">Manager demo 07</span>
+                                                    </a>
+                                                </div>
+                                            </td>
+                                                                                            <td class="text-center">
+                                                    <span class="h5 font-weight-bold text-warning mb-0">574.9</span>
+                                                </td>
+                                                <td class="text-end px-3">
+                                                    <span class="text-white-50">37</span>
+                                                </td>
+                                                                                    </tr>
+                                                                                                                    <tr>
+                                            <td class="px-3 text-center">
+                                                 <span class="font-weight-bold h5 mb-0">#4</span>
+                                                                                            </td>
+                                            <td>
+                                                <div class="d-flex align-items-center">
+                                                    <a href="javascript:void(0)" class="text-white font-weight-bold text-decoration-none manager-lineup-trigger" data-user-id="6" data-gameweek="80">
+                                                        <span class="d-md-none">Manager de...</span>
+                                                        <span class="d-none d-md-inline">Manager demo 06</span>
+                                                    </a>
+                                                </div>
+                                            </td>
+                                                                                            <td class="text-center">
+                                                    <span class="h5 font-weight-bold text-warning mb-0">573.5</span>
+                                                </td>
+                                                <td class="text-end px-3">
+                                                    <span class="text-white-50">30</span>
+                                                </td>
+                                                                                    </tr>
+                                                                                                                    <tr>
+                                            <td class="px-3 text-center">
+                                                 <span class="font-weight-bold h5 mb-0">#5</span>
+                                                                                            </td>
+                                            <td>
+                                                <div class="d-flex align-items-center">
+                                                    <a href="javascript:void(0)" class="text-white font-weight-bold text-decoration-none manager-lineup-trigger" data-user-id="4" data-gameweek="80">
+                                                        <span class="d-md-none">Manager de...</span>
+                                                        <span class="d-none d-md-inline">Manager demo 04</span>
+                                                    </a>
+                                                </div>
+                                            </td>
+                                                                                            <td class="text-center">
+                                                    <span class="h5 font-weight-bold text-warning mb-0">486.4</span>
+                                                </td>
+                                                <td class="text-end px-3">
+                                                    <span class="text-white-50">18</span>
+                                                </td>
+                                                                                    </tr>
+                                                                                                                    <tr>
+                                            <td class="px-3 text-center">
+                                                 <span class="font-weight-bold h5 mb-0">#6</span>
+                                                                                            </td>
+                                            <td>
+                                                <div class="d-flex align-items-center">
+                                                    <a href="javascript:void(0)" class="text-white font-weight-bold text-decoration-none manager-lineup-trigger" data-user-id="8" data-gameweek="80">
+                                                        <span class="d-md-none">Manager de...</span>
+                                                        <span class="d-none d-md-inline">Manager demo 08</span>
+                                                    </a>
+                                                </div>
+                                            </td>
+                                                                                            <td class="text-center">
+                                                    <span class="h5 font-weight-bold text-warning mb-0">469.3</span>
+                                                </td>
+                                                <td class="text-end px-3">
+                                                    <span class="text-white-50">16</span>
+                                                </td>
+                                                                                    </tr>
+                                                                                                                    <tr>
+                                            <td class="px-3 text-center">
+                                                 <span class="font-weight-bold h5 mb-0">#7</span>
+                                                                                            </td>
+                                            <td>
+                                                <div class="d-flex align-items-center">
+                                                    <a href="javascript:void(0)" class="text-white font-weight-bold text-decoration-none manager-lineup-trigger" data-user-id="1" data-gameweek="80">
+                                                        <span class="d-md-none">Compte dem...</span>
+                                                        <span class="d-none d-md-inline">Compte demo</span>
+                                                    </a>
+                                                </div>
+                                            </td>
+                                                                                            <td class="text-center">
+                                                    <span class="h5 font-weight-bold text-warning mb-0">408.6</span>
+                                                </td>
+                                                <td class="text-end px-3">
+                                                    <span class="text-white-50">14</span>
+                                                </td>
+                                                                                    </tr>
+                                                                                                                    <tr>
+                                            <td class="px-3 text-center">
+                                                 <span class="font-weight-bold h5 mb-0">#8</span>
+                                                                                            </td>
+                                            <td>
+                                                <div class="d-flex align-items-center">
+                                                    <a href="javascript:void(0)" class="text-white font-weight-bold text-decoration-none manager-lineup-trigger" data-user-id="2" data-gameweek="80">
+                                                        <span class="d-md-none">Manager de...</span>
+                                                        <span class="d-none d-md-inline">Manager demo 02</span>
+                                                    </a>
+                                                </div>
+                                            </td>
+                                                                                            <td class="text-center">
+                                                    <span class="h5 font-weight-bold text-warning mb-0">364.6</span>
+                                                </td>
+                                                <td class="text-end px-3">
+                                                    <span class="text-white-50">8</span>
+                                                </td>
+                                                                                    </tr>
+                                                                    </tbody>
+                            </table>
+                        </div>
+
+                        <div class="mt-2 d-flex justify-content-center">
+                            
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Current GW Ranking -->
+                <div class="card shadow-sm mb-2 border-0 rounded-0 overflow-hidden">
+                    <div class="card-header p-3 border-bottom border-white border-opacity-10 d-flex justify-content-between align-items-center">
+                        <h5 class="mb-0 font-weight-bold text-uppercase">GW 80 RANKINGS</h5>
+                        
+                        <div class="dropdown">
+                            <button class="btn btn-sm btn-outline-light dropdown-toggle font-weight-bold" type="button" id="gwSelector" data-bs-toggle="dropdown" aria-expanded="false">
+                                GAMEWEEK 80
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end shadow-lg border-white border-opacity-10" aria-labelledby="gwSelector" style="max-height: 300px; overflow-y: auto;">
+                                                                    <li>
+                                        <a class="dropdown-item  py-2 px-3" href="https://sorarescore.github.io/website-test/sorarefriends/league/1--74490264.html">
+                                            GAMEWEEK 84
+                                        </a>
+                                    </li>
+                                                                    <li>
+                                        <a class="dropdown-item  py-2 px-3" href="https://sorarescore.github.io/website-test/sorarefriends/league/1--5a404b6b.html">
+                                            GAMEWEEK 83
+                                        </a>
+                                    </li>
+                                                                    <li>
+                                        <a class="dropdown-item  py-2 px-3" href="https://sorarescore.github.io/website-test/sorarefriends/league/1--4c333cd4.html">
+                                            GAMEWEEK 82
+                                        </a>
+                                    </li>
+                                                                    <li>
+                                        <a class="dropdown-item  py-2 px-3" href="https://sorarescore.github.io/website-test/sorarefriends/league/1--be1e665b.html">
+                                            GAMEWEEK 81
+                                        </a>
+                                    </li>
+                                                                    <li>
+                                        <a class="dropdown-item active bg-primary py-2 px-3" href="https://sorarescore.github.io/website-test/sorarefriends/league/1--1d3855f9.html">
+                                            GAMEWEEK 80
+                                        </a>
+                                    </li>
+                                                                    <li>
+                                        <a class="dropdown-item  py-2 px-3" href="https://sorarescore.github.io/website-test/sorarefriends/league/1--aff6b4d7.html">
+                                            GAMEWEEK 79
+                                        </a>
+                                    </li>
+                                                                    <li>
+                                        <a class="dropdown-item  py-2 px-3" href="https://sorarescore.github.io/website-test/sorarefriends/league/1--0c9bbcd9.html">
+                                            GAMEWEEK 78
+                                        </a>
+                                    </li>
+                                                                    <li>
+                                        <a class="dropdown-item  py-2 px-3" href="https://sorarescore.github.io/website-test/sorarefriends/league/1--5f9d7ebe.html">
+                                            GAMEWEEK 77
+                                        </a>
+                                    </li>
+                                                                    <li>
+                                        <a class="dropdown-item  py-2 px-3" href="https://sorarescore.github.io/website-test/sorarefriends/league/1.html">
+                                            GAMEWEEK 76
+                                        </a>
+                                    </li>
+                                                                    <li>
+                                        <a class="dropdown-item  py-2 px-3" href="https://sorarescore.github.io/website-test/sorarefriends/league/1.html">
+                                            GAMEWEEK 75
+                                        </a>
+                                    </li>
+                                                            </ul>
+                        </div>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="table table-striped table-hover mb-0 align-middle">
+                                <thead class="bg-dark-blue text-white thead-sticky">
+                                    <tr>
+                                        <th class="px-3 text-center text-white" style="width: 80px;">RANK</th>
+                                        <th class="text-white">MANAGER</th>
+                                        <th class="text-center text-white">
+                                            (F1 POINTS)
+                                            <i class="fas fa-question-circle ms-1" style="cursor: help;" title="F1 Points: 1st: 25, 2nd: 18, 3rd: 15, 4th: 12, 5th: 10, 6th: 8, 7th: 6, 8th: 4, 9th: 2, 10th: 1"></i>
+                                        </th>
+                                        <th class="text-end px-3 text-white">TOTAL SCORE</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                                                            <tr>
+                                            <td colspan="4" class="text-center py-2 text-white text-opacity-50 small">No scores recorded for this Gameweek.</td>
+                                        </tr>
+                                                                    </tbody>
+                            </table>
+                        </div>
+
+                        <div class="mt-2 d-flex justify-content-center">
+                            
+                        </div>
+                    </div>
+                </div>
+                    </div>
+
+        <!-- Sidebar -->
+        <div class="col-lg-4">
+            <!-- Chat -->
+            <div class="card shadow-sm mb-2 border-0 rounded-0 overflow-hidden">
+                <div class="card-header p-3 border-bottom border-white border-opacity-10">
+                    <h5 class="mb-0 font-weight-bold text-uppercase">CHAT</h5>
+                </div>
+                <div class="card-body p-3">
+                    <div id="chat-messages" style="max-height: 400px; overflow-y: auto;" class="mb-2 pr-2">
+                                                    <div class="mb-2">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="font-weight-bold small text-info">Manager demo 03</span>
+                                    <div class="d-flex align-items-center gap-2">
+                                        <span class="text-white-50 small" style="font-size: 0.65rem;">1 day ago</span>
+                                                                                    <form action="#" data-page-absente="/sorarefriends/league/1/message/3" method="POST" onsubmit="return confirm('Delete this message?')">
+                                                <input type="hidden" name="_token" value="" autocomplete="off">                                                <input type="hidden" name="_method" value="DELETE">                                                <button type="submit" class="btn btn-link p-0 text-danger" style="font-size: 0.7rem;" title="Delete">
+                                                    <i class="fas fa-trash-alt"></i>
+                                                </button>
+                                            </form>
+                                                                            </div>
+                                </div>
+                                <div class="p-2 bg-white bg-opacity-10 rounded small text-white border-start border-3 border-info">
+                                    Belle journée en perspective.
+                                </div>
+                            </div>
+                                                    <div class="mb-2">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="font-weight-bold small text-info">Manager demo 02</span>
+                                    <div class="d-flex align-items-center gap-2">
+                                        <span class="text-white-50 small" style="font-size: 0.65rem;">1 day ago</span>
+                                                                                    <form action="#" data-page-absente="/sorarefriends/league/1/message/2" method="POST" onsubmit="return confirm('Delete this message?')">
+                                                <input type="hidden" name="_token" value="" autocomplete="off">                                                <input type="hidden" name="_method" value="DELETE">                                                <button type="submit" class="btn btn-link p-0 text-danger" style="font-size: 0.7rem;" title="Delete">
+                                                    <i class="fas fa-trash-alt"></i>
+                                                </button>
+                                            </form>
+                                                                            </div>
+                                </div>
+                                <div class="p-2 bg-white bg-opacity-10 rounded small text-white border-start border-3 border-info">
+                                    Bonne chance à tous.
+                                </div>
+                            </div>
+                                                    <div class="mb-2">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="font-weight-bold small text-info">Compte demo</span>
+                                    <div class="d-flex align-items-center gap-2">
+                                        <span class="text-white-50 small" style="font-size: 0.65rem;">1 day ago</span>
+                                                                                    <form action="#" data-page-absente="/sorarefriends/league/1/message/1" method="POST" onsubmit="return confirm('Delete this message?')">
+                                                <input type="hidden" name="_token" value="" autocomplete="off">                                                <input type="hidden" name="_method" value="DELETE">                                                <button type="submit" class="btn btn-link p-0 text-danger" style="font-size: 0.7rem;" title="Delete">
+                                                    <i class="fas fa-trash-alt"></i>
+                                                </button>
+                                            </form>
+                                                                            </div>
+                                </div>
+                                <div class="p-2 bg-white bg-opacity-10 rounded small text-white border-start border-3 border-info">
+                                    Bienvenue dans la ligue !
+                                </div>
+                            </div>
+                                            </div>
+
+                    <div class="chat-pagination mb-2 d-flex justify-content-center">
+                        
+                    </div>
+                    
+                    <form action="#" data-page-absente="/sorarefriends/league/1/message" method="POST">
+                        <input type="hidden" name="_token" value="" autocomplete="off">                        <div class="mb-2">
+                            <textarea name="message" id="chat-textarea" class="form-control bg-dark border-secondary text-white small" rows="2" placeholder="Your message..." required></textarea>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="d-flex flex-wrap gap-1" id="emoji-picker">
+                                                                                                    <span class="emoji-item" style="cursor: pointer; font-size: 1.2rem;" onclick="addEmoji('⚽')">⚽</span>
+                                                                    <span class="emoji-item" style="cursor: pointer; font-size: 1.2rem;" onclick="addEmoji('🔥')">🔥</span>
+                                                                    <span class="emoji-item" style="cursor: pointer; font-size: 1.2rem;" onclick="addEmoji('🏆')">🏆</span>
+                                                                    <span class="emoji-item" style="cursor: pointer; font-size: 1.2rem;" onclick="addEmoji('🙌')">🙌</span>
+                                                                    <span class="emoji-item" style="cursor: pointer; font-size: 1.2rem;" onclick="addEmoji('👏')">👏</span>
+                                                                    <span class="emoji-item" style="cursor: pointer; font-size: 1.2rem;" onclick="addEmoji('💪')">💪</span>
+                                                                    <span class="emoji-item" style="cursor: pointer; font-size: 1.2rem;" onclick="addEmoji('🤩')">🤩</span>
+                                                                    <span class="emoji-item" style="cursor: pointer; font-size: 1.2rem;" onclick="addEmoji('😎')">😎</span>
+                                                                    <span class="emoji-item" style="cursor: pointer; font-size: 1.2rem;" onclick="addEmoji('😜')">😜</span>
+                                                                    <span class="emoji-item" style="cursor: pointer; font-size: 1.2rem;" onclick="addEmoji('🤔')">🤔</span>
+                                                                    <span class="emoji-item" style="cursor: pointer; font-size: 1.2rem;" onclick="addEmoji('😢')">😢</span>
+                                                                    <span class="emoji-item" style="cursor: pointer; font-size: 1.2rem;" onclick="addEmoji('😡')">😡</span>
+                                                                    <span class="emoji-item" style="cursor: pointer; font-size: 1.2rem;" onclick="addEmoji('👍')">👍</span>
+                                                                    <span class="emoji-item" style="cursor: pointer; font-size: 1.2rem;" onclick="addEmoji('👎')">👎</span>
+                                                                    <span class="emoji-item" style="cursor: pointer; font-size: 1.2rem;" onclick="addEmoji('🤞')">🤞</span>
+                                                                    <span class="emoji-item" style="cursor: pointer; font-size: 1.2rem;" onclick="addEmoji('🍀')">🍀</span>
+                                                            </div>
+                            <button type="submit" class="btn btn-primary btn-sm px-3">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <script>
+                function addEmoji(emoji) {
+                    const textarea = document.getElementById('chat-textarea');
+                    const start = textarea.selectionStart;
+                    const end = textarea.selectionEnd;
+                    const text = textarea.value;
+                    textarea.value = text.substring(0, start) + emoji + text.substring(end);
+                    textarea.selectionStart = textarea.selectionEnd = start + emoji.length;
+                    textarea.focus();
+                }
+
+                document.addEventListener('DOMContentLoaded', function() {
+                    const chatMessages = document.getElementById('chat-messages');
+                    if (chatMessages) {
+                        chatMessages.scrollTop = chatMessages.scrollHeight;
+                    }
+                });
+            </script>
+
+            
+                            <div class="card shadow-sm mb-2 border-0 rounded-0 overflow-hidden">
+                    <div class="card-header p-3 border-bottom border-white border-opacity-10 d-flex justify-content-between align-items-center">
+                        <h5 class="mb-0 font-weight-bold text-uppercase">LATEST LINEUPS (GW 80)</h5>
+                    </div>
+                    <div class="card-body p-3">
+                                                    <p class="text-white text-opacity-50 small text-center my-3">Lineups will be visible once the Gameweek starts.</p>
+                        
+                        <div class="mt-2 d-flex justify-content-center">
+                            
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm mb-2 border-0 rounded-0 overflow-hidden bg-primary text-white text-center">
+                    <div class="card-body p-3">
+                        <h5 class="font-weight-bold text-uppercase mb-2">INVITE FRIENDS</h5>
+                        <a href="https://sorarescore.github.io/website-test/sorarefriends/league/1/invite.html" class="btn btn-light btn-sm w-100 font-weight-bold text-primary">
+                            INVITATION PAGE
+                        </a>
+                    </div>
+                </div>
+                    </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Manage League Modal -->
+    <div class="modal fade" id="manageLeagueModal" tabindex="-1" aria-labelledby="manageLeagueModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content bg-dark-blue text-white rounded-0 border-white border-opacity-10">
+                <div class="modal-header border-white border-opacity-10 p-3">
+                    <h5 class="modal-title font-weight-bold text-uppercase" id="manageLeagueModalLabel">MANAGE LEAGUE</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-3">
+                    <form action="https://sorarescore.github.io/website-test/sorarefriends/league/1.html" method="POST" id="updateLeagueForm">
+                        <input type="hidden" name="_token" value="" autocomplete="off">                        <input type="hidden" name="_method" value="PATCH">                        
+                        <div class="mb-2">
+                            <label for="league_name" class="form-label font-weight-bold text-white text-opacity-75">League Name</label>
+                            <input type="text" class="form-control bg-dark border-secondary text-white" id="league_name" name="name" value="Ligue démo 1" required>
+                        </div>
+
+                        <div class="mb-2">
+                            <label for="league_description" class="form-label font-weight-bold text-white text-opacity-75">Description</label>
+                            <div id="quill-editor" style="height: 200px; background: white; color: black; border: 1px solid #4a90e2;">
+                                Ligue de démonstration.
+                            </div>
+                            <input type="hidden" name="description" id="league_description">
+                        </div>
+
+                        <div class="mb-2">
+                            <label for="league_duration" class="form-label font-weight-bold text-white text-opacity-75">NUMBER OF GAMEWEEKS</label>
+                            <input type="number" class="form-control bg-dark border-secondary text-white" id="league_duration" name="num_gameweeks" value="10" required min="1" max="50">
+                        </div>
+
+                        
+                        <div class="mb-2">
+                            <label class="form-label font-weight-bold text-white text-opacity-75">LIMIT TO LEAGUES</label>
+                                                        <div class="d-flex flex-wrap gap-3">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" name="allowed_leagues[]" value="France 1" id="league_fr" >
+                                    <label class="form-check-label" for="league_fr">Ligue 1</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" name="allowed_leagues[]" value="Spain 1" id="league_es" checked>
+                                    <label class="form-check-label" for="league_es">La Liga</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" name="allowed_leagues[]" value="England 1" id="league_en" >
+                                    <label class="form-check-label" for="league_en">Premier League</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" name="allowed_leagues[]" value="Germany 1" id="league_de" >
+                                    <label class="form-check-label" for="league_de">Bundesliga</label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-2">
+                            <label class="form-label font-weight-bold text-white text-opacity-75">ALLOWED DECKS</label>
+                            <div class="d-flex flex-wrap gap-3">
+                                                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" name="set1_allowed" value="1" id="edit_set1_allowed" checked>
+                                    <label class="form-check-label" for="edit_set1_allowed">Divination</label>
+                                </div>
+                                                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" name="set2_allowed" value="1" id="edit_set2_allowed" checked>
+                                    <label class="form-check-label" for="edit_set2_allowed">HyperGlitch</label>
+                                </div>
+                                                            </div>
+                        </div>
+
+                        <div class="mb-2">
+                            <label for="l10_cap" class="form-label font-weight-bold text-white text-opacity-75">MAX L10 CAP</label>
+                            <select class="form-select bg-dark border-secondary text-white" id="l10_cap" name="l10_cap">
+                                <option value="">NO CAP</option>
+                                                                    <option value="220" >220 pts</option>
+                                                                    <option value="230" >230 pts</option>
+                                                                    <option value="240" selected>240 pts</option>
+                                                                    <option value="250" >250 pts</option>
+                                                                    <option value="260" >260 pts</option>
+                                                                    <option value="270" >270 pts</option>
+                                                                    <option value="280" >280 pts</option>
+                                                                    <option value="290" >290 pts</option>
+                                                                    <option value="300" >300 pts</option>
+                                                                    <option value="310" >310 pts</option>
+                                                                    <option value="320" >320 pts</option>
+                                                            </select>
+                        </div>
+
+                        <div class="mb-2">
+                            <label class="form-label font-weight-bold text-white text-opacity-75">SCORING OPTIONS</label>
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" name="club_penalty_enabled" value="1" id="edit_club_penalty_enabled" checked>
+                                <label class="form-check-label" for="edit_club_penalty_enabled">
+                                    Club Penalty Rule
+                                    <small class="d-block text-white text-opacity-50 mt-1">
+                                        -5% if 3 cards from the same club, -10% if 4 cards, -15% if 5 cards.
+                                    </small>
+                                </label>
+                            </div>
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" name="blur_lineups" value="1" id="edit_blur_lineups" checked>
+                                <label class="form-check-label" for="edit_blur_lineups">
+                                    Blur lineups
+                                    <small class="d-block text-white text-opacity-50 mt-1">
+                                        Automatically blur other managers&#039; lineups for future Gameweeks.
+                                    </small>
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" name="use_custom_gameweeks" value="1" id="edit_use_custom_gameweeks" checked>
+                                <label class="form-check-label font-weight-bold text-info" for="edit_use_custom_gameweeks">
+                                    Enable Game Week customization
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="mb-2">
+                            <label class="form-label font-weight-bold text-white text-opacity-75">Overall Ranking Mode</label>
+                            <div class="form-check mb-1">
+                                <input class="form-check-input" type="radio" name="ranking_mode" id="ranking_mode_f1" value="f1" >
+                                <label class="form-check-label" for="ranking_mode_f1">
+                                    F1 Points
+                                    <small class="d-block text-white text-opacity-50 mt-1">Each GW, players earn F1 points (25/18/15…) based on their rank. The overall ranking sums these points.</small>
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="ranking_mode" id="ranking_mode_cumulated" value="cumulated" checked>
+                                <label class="form-check-label" for="ranking_mode_cumulated">
+                                    Cumulated Scores
+                                    <small class="d-block text-white text-opacity-50 mt-1">The overall ranking is based on the total sum of scores across all gameweeks.</small>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div id="edit-custom-gw-section" style="">
+                            <hr class="border-white border-opacity-10 my-4">
+                            <h5 class="font-weight-bold text-uppercase mb-3">Schedule &amp; GW Customization</h5>
+                            <div class="table-responsive">
+                                <table class="table table-sm table-dark table-borderless align-middle">
+                                    <thead>
+                                        <tr class="small text-white-50 text-uppercase">
+                                            <th>Play?</th>
+                                            <th>GW</th>
+                                            <th>CAP</th>
+                                            <th title="Malus Club">Penalty</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                                                                                                                <tr>
+                                                <td>
+                                                    <input type="checkbox" class="form-check-input" name="gw_settings[41][is_played]" value="1" >
+                                                </td>
+                                                <td>
+                                                    <span class="font-weight-bold">#41</span>
+                                                </td>
+                                                <td>
+                                                    <select class="form-select form-select-sm bg-dark border-secondary text-white" name="gw_settings[41][l10_cap]" style="width: 80px;">
+                                                        <option value="">No</option>
+                                                                                                                    <option value="220" >220</option>
+                                                                                                                    <option value="230" >230</option>
+                                                                                                                    <option value="240" selected>240</option>
+                                                                                                                    <option value="250" >250</option>
+                                                                                                                    <option value="260" >260</option>
+                                                                                                                    <option value="270" >270</option>
+                                                                                                                    <option value="280" >280</option>
+                                                                                                                    <option value="290" >290</option>
+                                                                                                                    <option value="300" >300</option>
+                                                                                                                    <option value="310" >310</option>
+                                                                                                                    <option value="320" >320</option>
+                                                                                                            </select>
+                                                </td>
+                                                <td>
+                                                    <input type="checkbox" class="form-check-input" name="gw_settings[41][club_penalty_enabled]" value="1" checked>
+                                                </td>
+                                            </tr>
+                                                                                                                                <tr>
+                                                <td>
+                                                    <input type="checkbox" class="form-check-input" name="gw_settings[42][is_played]" value="1" >
+                                                </td>
+                                                <td>
+                                                    <span class="font-weight-bold">#42</span>
+                                                </td>
+                                                <td>
+                                                    <select class="form-select form-select-sm bg-dark border-secondary text-white" name="gw_settings[42][l10_cap]" style="width: 80px;">
+                                                        <option value="">No</option>
+                                                                                                                    <option value="220" >220</option>
+                                                                                                                    <option value="230" >230</option>
+                                                                                                                    <option value="240" selected>240</option>
+                                                                                                                    <option value="250" >250</option>
+                                                                                                                    <option value="260" >260</option>
+                                                                                                                    <option value="270" >270</option>
+                                                                                                                    <option value="280" >280</option>
+                                                                                                                    <option value="290" >290</option>
+                                                                                                                    <option value="300" >300</option>
+                                                                                                                    <option value="310" >310</option>
+                                                                                                                    <option value="320" >320</option>
+                                                                                                            </select>
+                                                </td>
+                                                <td>
+                                                    <input type="checkbox" class="form-check-input" name="gw_settings[42][club_penalty_enabled]" value="1" checked>
+                                                </td>
+                                            </tr>
+                                                                                                                                <tr>
+                                                <td>
+                                                    <input type="checkbox" class="form-check-input" name="gw_settings[43][is_played]" value="1" >
+                                                </td>
+                                                <td>
+                                                    <span class="font-weight-bold">#43</span>
+                                                </td>
+                                                <td>
+                                                    <select class="form-select form-select-sm bg-dark border-secondary text-white" name="gw_settings[43][l10_cap]" style="width: 80px;">
+                                                        <option value="">No</option>
+                                                                                                                    <option value="220" >220</option>
+                                                                                                                    <option value="230" >230</option>
+                                                                                                                    <option value="240" selected>240</option>
+                                                                                                                    <option value="250" >250</option>
+                                                                                                                    <option value="260" >260</option>
+                                                                                                                    <option value="270" >270</option>
+                                                                                                                    <option value="280" >280</option>
+                                                                                                                    <option value="290" >290</option>
+                                                                                                                    <option value="300" >300</option>
+                                                                                                                    <option value="310" >310</option>
+                                                                                                                    <option value="320" >320</option>
+                                                                                                            </select>
+                                                </td>
+                                                <td>
+                                                    <input type="checkbox" class="form-check-input" name="gw_settings[43][club_penalty_enabled]" value="1" checked>
+                                                </td>
+                                            </tr>
+                                                                                                                                <tr>
+                                                <td>
+                                                    <input type="checkbox" class="form-check-input" name="gw_settings[44][is_played]" value="1" >
+                                                </td>
+                                                <td>
+                                                    <span class="font-weight-bold">#44</span>
+                                                </td>
+                                                <td>
+                                                    <select class="form-select form-select-sm bg-dark border-secondary text-white" name="gw_settings[44][l10_cap]" style="width: 80px;">
+                                                        <option value="">No</option>
+                                                                                                                    <option value="220" >220</option>
+                                                                                                                    <option value="230" >230</option>
+                                                                                                                    <option value="240" selected>240</option>
+                                                                                                                    <option value="250" >250</option>
+                                                                                                                    <option value="260" >260</option>
+                                                                                                                    <option value="270" >270</option>
+                                                                                                                    <option value="280" >280</option>
+                                                                                                                    <option value="290" >290</option>
+                                                                                                                    <option value="300" >300</option>
+                                                                                                                    <option value="310" >310</option>
+                                                                                                                    <option value="320" >320</option>
+                                                                                                            </select>
+                                                </td>
+                                                <td>
+                                                    <input type="checkbox" class="form-check-input" name="gw_settings[44][club_penalty_enabled]" value="1" checked>
+                                                </td>
+                                            </tr>
+                                                                                                                                <tr>
+                                                <td>
+                                                    <input type="checkbox" class="form-check-input" name="gw_settings[45][is_played]" value="1" >
+                                                </td>
+                                                <td>
+                                                    <span class="font-weight-bold">#45</span>
+                                                </td>
+                                                <td>
+                                                    <select class="form-select form-select-sm bg-dark border-secondary text-white" name="gw_settings[45][l10_cap]" style="width: 80px;">
+                                                        <option value="">No</option>
+                                                                                                                    <option value="220" >220</option>
+                                                                                                                    <option value="230" >230</option>
+                                                                                                                    <option value="240" selected>240</option>
+                                                                                                                    <option value="250" >250</option>
+                                                                                                                    <option value="260" >260</option>
+                                                                                                                    <option value="270" >270</option>
+                                                                                                                    <option value="280" >280</option>
+                                                                                                                    <option value="290" >290</option>
+                                                                                                                    <option value="300" >300</option>
+                                                                                                                    <option value="310" >310</option>
+                                                                                                                    <option value="320" >320</option>
+                                                                                                            </select>
+                                                </td>
+                                                <td>
+                                                    <input type="checkbox" class="form-check-input" name="gw_settings[45][club_penalty_enabled]" value="1" checked>
+                                                </td>
+                                            </tr>
+                                                                                                                                <tr>
+                                                <td>
+                                                    <input type="checkbox" class="form-check-input" name="gw_settings[46][is_played]" value="1" >
+                                                </td>
+                                                <td>
+                                                    <span class="font-weight-bold">#46</span>
+                                                </td>
+                                                <td>
+                                                    <select class="form-select form-select-sm bg-dark border-secondary text-white" name="gw_settings[46][l10_cap]" style="width: 80px;">
+                                                        <option value="">No</option>
+                                                                                                                    <option value="220" >220</option>
+                                                                                                                    <option value="230" >230</option>
+                                                                                                                    <option value="240" selected>240</option>
+                                                                                                                    <option value="250" >250</option>
+                                                                                                                    <option value="260" >260</option>
+                                                                                                                    <option value="270" >270</option>
+                                                                                                                    <option value="280" >280</option>
+                                                                                                                    <option value="290" >290</option>
+                                                                                                                    <option value="300" >300</option>
+                                                                                                                    <option value="310" >310</option>
+                                                                                                                    <option value="320" >320</option>
+                                                                                                            </select>
+                                                </td>
+                                                <td>
+                                                    <input type="checkbox" class="form-check-input" name="gw_settings[46][club_penalty_enabled]" value="1" checked>
+                                                </td>
+                                            </tr>
+                                                                                                                                <tr>
+                                                <td>
+                                                    <input type="checkbox" class="form-check-input" name="gw_settings[47][is_played]" value="1" >
+                                                </td>
+                                                <td>
+                                                    <span class="font-weight-bold">#47</span>
+                                                </td>
+                                                <td>
+                                                    <select class="form-select form-select-sm bg-dark border-secondary text-white" name="gw_settings[47][l10_cap]" style="width: 80px;">
+                                                        <option value="">No</option>
+                                                                                                                    <option value="220" >220</option>
+                                                                                                                    <option value="230" >230</option>
+                                                                                                                    <option value="240" selected>240</option>
+                                                                                                                    <option value="250" >250</option>
+                                                                                                                    <option value="260" >260</option>
+                                                                                                                    <option value="270" >270</option>
+                                                                                                                    <option value="280" >280</option>
+                                                                                                                    <option value="290" >290</option>
+                                                                                                                    <option value="300" >300</option>
+                                                                                                                    <option value="310" >310</option>
+                                                                                                                    <option value="320" >320</option>
+                                                                                                            </select>
+                                                </td>
+                                                <td>
+                                                    <input type="checkbox" class="form-check-input" name="gw_settings[47][club_penalty_enabled]" value="1" checked>
+                                                </td>
+                                            </tr>
+                                                                                                                                <tr>
+                                                <td>
+                                                    <input type="checkbox" class="form-check-input" name="gw_settings[48][is_played]" value="1" >
+                                                </td>
+                                                <td>
+                                                    <span class="font-weight-bold">#48</span>
+                                                </td>
+                                                <td>
+                                                    <select class="form-select form-select-sm bg-dark border-secondary text-white" name="gw_settings[48][l10_cap]" style="width: 80px;">
+                                                        <option value="">No</option>
+                                                                                                                    <option value="220" >220</option>
+                                                                                                                    <option value="230" >230</option>
+                                                                                                                    <option value="240" selected>240</option>
+                                                                                                                    <option value="250" >250</option>
+                                                                                                                    <option value="260" >260</option>
+                                                                                                                    <option value="270" >270</option>
+                                                                                                                    <option value="280" >280</option>
+                                                                                                                    <option value="290" >290</option>
+                                                                                                                    <option value="300" >300</option>
+                                                                                                                    <option value="310" >310</option>
+                                                                                                                    <option value="320" >320</option>
+                                                                                                            </select>
+                                                </td>
+                                                <td>
+                                                    <input type="checkbox" class="form-check-input" name="gw_settings[48][club_penalty_enabled]" value="1" checked>
+                                                </td>
+                                            </tr>
+                                                                                                                                <tr>
+                                                <td>
+                                                    <input type="checkbox" class="form-check-input" name="gw_settings[49][is_played]" value="1" >
+                                                </td>
+                                                <td>
+                                                    <span class="font-weight-bold">#49</span>
+                                                </td>
+                                                <td>
+                                                    <select class="form-select form-select-sm bg-dark border-secondary text-white" name="gw_settings[49][l10_cap]" style="width: 80px;">
+                                                        <option value="">No</option>
+                                                                                                                    <option value="220" >220</option>
+                                                                                                                    <option value="230" >230</option>
+                                                                                                                    <option value="240" selected>240</option>
+                                                                                                                    <option value="250" >250</option>
+                                                                                                                    <option value="260" >260</option>
+                                                                                                                    <option value="270" >270</option>
+                                                                                                                    <option value="280" >280</option>
+                                                                                                                    <option value="290" >290</option>
+                                                                                                                    <option value="300" >300</option>
+                                                                                                                    <option value="310" >310</option>
+                                                                                                                    <option value="320" >320</option>
+                                                                                                            </select>
+                                                </td>
+                                                <td>
+                                                    <input type="checkbox" class="form-check-input" name="gw_settings[49][club_penalty_enabled]" value="1" checked>
+                                                </td>
+                                            </tr>
+                                                                                                                                <tr>
+                                                <td>
+                                                    <input type="checkbox" class="form-check-input" name="gw_settings[50][is_played]" value="1" >
+                                                </td>
+                                                <td>
+                                                    <span class="font-weight-bold">#50</span>
+                                                </td>
+                                                <td>
+                                                    <select class="form-select form-select-sm bg-dark border-secondary text-white" name="gw_settings[50][l10_cap]" style="width: 80px;">
+                                                        <option value="">No</option>
+                                                                                                                    <option value="220" >220</option>
+                                                                                                                    <option value="230" >230</option>
+                                                                                                                    <option value="240" selected>240</option>
+                                                                                                                    <option value="250" >250</option>
+                                                                                                                    <option value="260" >260</option>
+                                                                                                                    <option value="270" >270</option>
+                                                                                                                    <option value="280" >280</option>
+                                                                                                                    <option value="290" >290</option>
+                                                                                                                    <option value="300" >300</option>
+                                                                                                                    <option value="310" >310</option>
+                                                                                                                    <option value="320" >320</option>
+                                                                                                            </select>
+                                                </td>
+                                                <td>
+                                                    <input type="checkbox" class="form-check-input" name="gw_settings[50][club_penalty_enabled]" value="1" checked>
+                                                </td>
+                                            </tr>
+                                                                            </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="d-grid gap-2 mt-2">
+                            <button type="submit" class="btn btn-primary font-weight-bold text-uppercase py-3">
+                                SAVE CHANGES
+                            </button>
+                        </div>
+                    </form>
+
+                                            <hr class="my-5 border-white border-opacity-10">
+                        
+                        <div class="text-center">
+                            <form action="https://sorarescore.github.io/website-test/sorarefriends/league/1.html" method="POST" onsubmit="return confirm('Are you sure you want to delete this league? This action cannot be undone.')">
+                                <input type="hidden" name="_token" value="" autocomplete="off">                                <input type="hidden" name="_method" value="DELETE">                                <button type="submit" class="btn btn-outline-danger font-weight-bold text-uppercase py-3 w-100">
+                                    <i class="fas fa-trash-alt me-2"></i> DELETE LEAGUE
+                                </button>
+                            </form>
+                        </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+
+<!-- Manager Lineup Modal -->
+<div class="modal fade" id="managerLineupModal" tabindex="-1" aria-labelledby="managerLineupModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content bg-dark-blue text-white rounded-0 border-white border-opacity-10 shadow-lg">
+            <div class="modal-header border-white border-opacity-10 p-3">
+                <div>
+                    <h5 class="modal-title font-weight-bold text-uppercase mb-2" id="managerLineupModalLabel">
+                        <span id="modal-manager-name"></span>
+                    </h5>
+                    <div class="small text-white-50">
+                        GW 80 | RANK <span id="modal-gw-rank"></span> | GENERAL RANKING <span id="modal-overall-rank"></span>
+                    </div>
+                </div>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-3">
+                <div id="modal-loader" class="text-center py-3">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                </div>
+                <div id="modal-content" class="d-none">
+                    <div class="text-center mb-2">
+                        <span class="h3 font-weight-bold"><span id="modal-total-score"></span> pts</span>
+                    </div>
+                    <div class="row g-3 justify-content-center" id="modal-players-list">
+                        <!-- Players will be injected here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<style>
+    body {
+        background-color: transparent !important;
+    }
+    .card {
+        border: none;
+        transition: transform 0.2s ease;
+    }
+    .card-header {
+        background: rgba(255, 255, 255, 0.05) !important;
+    }
+    .table thead th {
+        background: rgba(255, 255, 255, 0.1) !important;
+        font-size: 0.8rem;
+        letter-spacing: 1px;
+        border-top: none;
+    }
+    .table tbody tr:hover {
+        background: rgba(255, 255, 255, 0.05) !important;
+    }
+    .btn-lg {
+        border-radius: 12px;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+    }
+    .avatar-sm {
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    #chat-messages::-webkit-scrollbar {
+        width: 5px;
+    }
+    #chat-messages::-webkit-scrollbar-track {
+        background: rgba(255, 255, 255, 0.05);
+    }
+    #chat-messages::-webkit-scrollbar-thumb {
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 5px;
+    }
+    .emoji-item:hover {
+        transform: scale(1.3);
+        transition: transform 0.1s ease;
+    }
+</style>
+  </main>
+
+      <style>
+    .sidegame-footer {
+        background-color: #2b3b52 !important;
+        color: #fff !important;
+        padding: 40px 0;
+        border-top: 2px solid rgba(255,255,255,0.1);
+        font-family: 'Montserrat', sans-serif;
+    }
+    .sidegame-footer a {
+        color: #fdbb2d !important;
+        text-decoration: none;
+        font-weight: 900;
+        transition: 0.2s;
+    }
+    .sidegame-footer a:hover {
+        color: #fff !important;
+    }
+    .sidegame-footer .social-link {
+        background: rgba(255,255,255,0.1);
+        padding: 10px 15px;
+        border-radius: 8px;
+        color: #fff !important;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    .sidegame-footer .social-link:hover {
+        background: #fdbb2d;
+        color: #1a2a6c !important;
+        transform: translateY(-3px);
+    }
+</style>
+
+<footer class="sidegame-footer">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-10 text-center text-md-start mb-4 mb-md-0">
+                <div class="h4 fw-bold mb-1" style="font-weight: 900; letter-spacing: 2px;">SORARE</div>
+                <div class="small text-white fw-bold text-uppercase">PLAY WITH YOUR FRIENDS</div>
+            </div>
+            
+            <div class="col-md-2 text-center mb-4 mb-md-0">
+                <div class="d-flex justify-content-center gap-3">
+                    <a href="https://x.com/SorareScore" target="_blank" class="social-link">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://discord.com/channels/1407330134276444261" target="_blank" class="social-link">
+                        <i class="fab fa-discord"></i>
+                    </a>
+                    <a href="https://www.youtube.com/@SorareScore" target="_blank" class="social-link">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-4 pt-4 border-top border-dark small text-white">
+            &copy; 2026 SORARESCORE - SIDEGAME PROJECT.
+        </div>
+    </div>
+</footer>
+  
+  <!-- CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/css/tom-select.css" rel="stylesheet">
+
+  <!-- JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" 
+          integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" 
+          crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/js/tom-select.complete.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <script>
+      document.addEventListener('DOMContentLoaded', function() {
+
+          
+          
+                });
+  </script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const loadingOverlay = document.getElementById('loading-overlay');
+      const loadingMessage = document.getElementById('loading-message');
+      let loadingTimeout;
+      let messageInterval;
+
+      // Array of friendly messages
+      const messages = [
+        "Lacing up the cleats, just a sec!",
+        "The ref’s checking VAR, almost there!",
+        "Dribbling past bugs to get you sorted!",
+        "Penalty kick in progress, hold still!",
+        "The coach is tweaking the tactics, hang tight!",
+        "Pumping up the ball, nearly ready!"
+      ];
+
+      // Function to rotate messages
+      function rotateMessage() {
+        if (!loadingOverlay.classList.contains('active')) return;
+        loadingMessage.classList.add('fade-out');
+        setTimeout(() => {
+          const randomMessage = messages[Math.floor(Math.random() * messages.length)];
+          loadingMessage.textContent = randomMessage;
+          loadingMessage.classList.remove('fade-out');
+          loadingMessage.classList.add('fade-in');
+        }, 500); // Match fade-out duration
+      }
+
+      // Function to show loading overlay with message rotation
+      function showLoading() {
+        clearTimeout(loadingTimeout);
+        clearInterval(messageInterval);
+        loadingOverlay.classList.add('active');
+        rotateMessage(); // Show initial message
+        messageInterval = setInterval(rotateMessage, 10000); // Rotate every 10 seconds
+        // Auto-hide after 120 seconds if something goes wrong
+        loadingTimeout = setTimeout(() => {
+          hideLoading();
+        }, 1200000);
+      }
+
+      // Function to hide loading overlay
+      function hideLoading() {
+        clearTimeout(loadingTimeout);
+        clearInterval(messageInterval);
+        loadingOverlay.classList.remove('active');
+        loadingMessage.textContent = ''; // Clear message
+      }
+
+      // Show loading indicator on link clicks (only for navigation links)
+      document.querySelectorAll('a[href]').forEach(link => {
+        link.addEventListener('click', function (event) {
+          // Skip links that don't trigger page navigation or are excluded
+          if (
+            this.target === '_blank' ||
+            this.href.includes('javascript:') ||
+            this.href.includes('#') ||
+            this.download ||
+            this.classList.contains('no-loading') ||
+            this.closest('.delete-form') // Exclude delete buttons
+          ) {
+            return;
+          }
+          showLoading();
+        });
+      });
+
+      // Show loading indicator on form submissions (exclude delete forms)
+      document.querySelectorAll('form').forEach(form => {
+        form.addEventListener('submit', function (event) {
+          // Skip forms with no-loading class or delete forms
+          if (
+            form.classList.contains('no-loading') ||
+            form.classList.contains('delete-form')
+          ) {
+            return;
+          }
+          showLoading();
+        });
+      });
+
+      // Hide loading indicator when the page is fully loaded
+      window.addEventListener('load', hideLoading);
+
+      // Handle browser back/forward navigation (cached pages)
+      window.addEventListener('pageshow', function (event) {
+        if (event.persisted) {
+          hideLoading();
+        }
+      });
+
+      // Ensure overlay is hidden after AJAX or programmatic form submissions
+      document.addEventListener('submit', function (event) {
+        const form = event.target;
+        if (form.classList.contains('delete-form')) {
+          // For delete forms, hide overlay after SweetAlert confirmation
+          setTimeout(hideLoading, 0);
+        }
+      });
+    });
+  </script>
+
+  <script>
+    document.documentElement.setAttribute('data-bs-theme', 'dark');
+  </script>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (!window.Capacitor || !window.Capacitor.isNativePlatform()) return;
+
+      const PushNotifications = window.Capacitor.Plugins.PushNotifications;
+      if (!PushNotifications) return;
+
+      function saveDeviceToken(token) {
+        fetch('https://sorarescore.github.io/website-test/save-device-token', {
+          method: 'POST',
+          credentials: 'same-origin',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json',
+            'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').content,
+          },
+          body: JSON.stringify({ device_token: token }),
+        }).catch(() => {});
+      }
+
+      PushNotifications.addListener('registration', function (token) {
+        saveDeviceToken(token.value);
+      });
+
+      PushNotifications.addListener('registrationError', function (error) {
+        console.error('Push registration error', error);
+      });
+
+      PushNotifications.addListener('pushNotificationActionPerformed', function (action) {
+        const url = action.notification && action.notification.data && action.notification.data.url;
+        if (url) window.location.href = url;
+      });
+
+      PushNotifications.requestPermissions().then(function (result) {
+        if (result.receive === 'granted') {
+          PushNotifications.register();
+        }
+      });
+    });
+  </script>
+  
+      <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+            var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+                return new bootstrap.Tooltip(tooltipTriggerEl)
+            })
+
+            const toggle = document.getElementById('edit_use_custom_gameweeks');
+            const section = document.getElementById('edit-custom-gw-section');
+            if (toggle && section) {
+                toggle.addEventListener('change', function() {
+                    section.style.display = this.checked ? 'block' : 'none';
+                });
+            }
+
+            // Manager Lineup Modal Logic
+            const managerLineupModal = new bootstrap.Modal(document.getElementById('managerLineupModal'));
+            const modalLoader = document.getElementById('modal-loader');
+            const modalContent = document.getElementById('modal-content');
+            const playersList = document.getElementById('modal-players-list');
+            
+            document.querySelectorAll('.manager-lineup-trigger').forEach(trigger => {
+                trigger.addEventListener('click', function() {
+                    const userId = this.getAttribute('data-user-id');
+                    const gameweek = this.getAttribute('data-gameweek');
+                    const leagueId = "1";
+                    
+                    // Show modal and loader
+                    managerLineupModal.show();
+                    modalLoader.classList.remove('d-none');
+                    modalContent.classList.add('d-none');
+                    playersList.innerHTML = '';
+                    
+                    // Fetch data
+                    fetch(`/sorarefriends/league/${leagueId}/lineup/${userId}/${gameweek}`)
+                        .then(response => response.json())
+                        .then(data => {
+                            if (data.error) {
+                                alert(data.error);
+                                managerLineupModal.hide();
+                                return;
+                            }
+
+                            const currentUserId = "1";
+                            const todayGw = 40;
+                            const isBlurred = (gameweek > todayGw && userId != currentUserId && true);
+                            
+                            if (isBlurred) {
+                                playersList.classList.add('blurred-lineup');
+                                if (!playersList.querySelector('.blur-overlay')) {
+                                    const overlay = document.createElement('div');
+                                    overlay.className = 'blur-overlay';
+                                    overlay.innerHTML = '<i class="fas fa-lock fa-3x"></i><h4 class="mt-3 text-uppercase font-weight-bold">Lineup Locked</h4>';
+                                    playersList.prepend(overlay);
+                                }
+                            } else {
+                                playersList.classList.remove('blurred-lineup');
+                                const overlay = playersList.querySelector('.blur-overlay');
+                                if (overlay) overlay.remove();
+                            }
+                            
+                            document.getElementById('modal-manager-name').textContent = data.user.name;
+                            document.getElementById('modal-gw-rank').textContent = '#' + data.gw_rank;
+                            document.getElementById('modal-overall-rank').textContent = '#' + data.overall_rank;
+                            document.getElementById('modal-total-score').textContent = data.lineup.total_score;
+                            
+                            data.lineup.players.forEach(p => {
+                                let scoreHtml = '';
+                                if (p.is_past && (parseFloat(p.score) > 0 || p.home_score !== null)) {
+                                    let tooltipText = `Score: ${p.base_score}`;
+                                    if (parseInt(p.bonus) > 0) tooltipText += ` | Bonus: ${p.bonus}%`;
+                                    if (p.is_captain) tooltipText += ` | Captain: 20%`;
+
+                                    scoreHtml = `
+                                        <div class="small font-weight-bold p-1 rounded mb-2 text-white"
+                                             style="font-size: 0.75rem; background-color: ${getScoreColor(parseFloat(p.score), 'score')}; cursor: help;"
+                                             data-bs-toggle="tooltip" title="${tooltipText}">
+                                            ${p.score}
+                                        </div>
+                                        ${p.home_score !== null ? `
+                                            <div class="text-white-50 d-flex align-items-center justify-content-center gap-1" style="font-size: 0.7rem;">
+                                                ${p.home_team_picture ? `<img src="${p.home_team_picture}" style="width: 14px; height: 14px; object-fit: contain;" title="${p.home_team_name ?? ''}">` : ''}
+                                                <span>${p.home_score} - ${p.away_score}</span>
+                                                ${p.away_team_picture ? `<img src="${p.away_team_picture}" style="width: 14px; height: 14px; object-fit: contain;" title="${p.away_team_name ?? ''}">` : ''}
+                                            </div>
+                                        ` : ''}
+                                    `;
+                                } else {
+                                    const homeLogo = p.home_team_picture
+                                        ? `<img src="${p.home_team_picture}" style="width: 14px; height: 14px; object-fit: contain;" title="${p.home_team_name ?? ''}">`
+                                        : (p.home_team_name ? `<span class="text-white-50" style="font-size:0.6rem;">${p.home_team_name.substring(0,3)}</span>` : '');
+                                    const awayLogo = p.away_team_picture
+                                        ? `<img src="${p.away_team_picture}" style="width: 14px; height: 14px; object-fit: contain;" title="${p.away_team_name ?? ''}">`
+                                        : (p.away_team_name ? `<span class="text-white-50" style="font-size:0.6rem;">${p.away_team_name.substring(0,3)}</span>` : '');
+                                    scoreHtml = `
+                                        <div class="mt-2 d-flex align-items-center justify-content-center gap-1 mb-1" style="min-height: 1.2rem;">
+                                            ${homeLogo}
+                                            <span class="text-white-50 small">-</span>
+                                            ${awayLogo}
+                                        </div>
+                                        ${p.display_date ? `<div class="text-white-50" style="font-size:0.65rem; white-space:nowrap;">${p.display_date}</div>` : ''}
+                                    `;
+                                }
+
+                                playersList.innerHTML += `
+                                    <div class="col text-center" style="max-width: 120px;">
+                                        <div class="position-relative mx-auto mb-2" style="max-width: 100px;">
+                                            <img src="${p.picture}" 
+                                                 onerror="this.onerror=null;this.src='https://sorarescore.github.io/website-test/images/default_player.png'"
+                                                 class="img-fluid bg-dark rounded shadow-sm">
+                                            ${p.is_captain ? '<span class="position-absolute top-0 end-0 badge bg-warning text-dark p-0 d-flex align-items-center justify-content-center rounded-circle border border-dark" style="width: 22px; height: 22px; font-size: 12px; font-weight: bold;">C</span>' : ''}
+                                            ${parseInt(p.bonus) > 0 ? `<span class="position-absolute top-0 start-0 badge bg-info p-0 d-flex align-items-center justify-content-center rounded-circle border border-dark" style="width: 22px; height: 22px; font-size: 9px; font-weight: bold;">+${p.bonus}%</span>` : ''}
+                                        </div>
+                                        ${scoreHtml}
+                                    </div>
+                                `;
+                            });
+                            
+                            // Initialize tooltips in modal
+                            var modalTooltipTriggerList = [].slice.call(playersList.querySelectorAll('[data-bs-toggle="tooltip"]'))
+                            modalTooltipTriggerList.map(function (tooltipTriggerEl) {
+                                return new bootstrap.Tooltip(tooltipTriggerEl)
+                            });
+                            
+                            modalLoader.classList.add('d-none');
+                            modalContent.classList.remove('d-none');
+                        })
+                        .catch(error => {
+                            console.error('Error:', error);
+                            alert("An error occurred.");
+                            managerLineupModal.hide();
+                        });
+                });
+            });
+
+            function getScoreColor(value, metric) {
+                if (value >= 75) return '#01a64b';
+                if (value >= 60) return '#24C791';
+                if (value >= 45) return '#B0C724';
+                if (value >= 30) return '#EFD01D';
+                if (value >= 15) return '#F09A1A';
+                return '#D61A0E';
+            }
+        });
+    </script>
+            <script src="https://cdn.quilljs.com/1.3.6/quill.js"></script>
+        <script>
+            document.addEventListener('DOMContentLoaded', function() {
+                if (document.getElementById('quill-editor')) {
+                    var toolbarOptions = [
+                        [{ 'header': [1, 2, 3, false] }],
+                        ['bold', 'italic', 'underline', 'strike'],
+                                                [{ 'list': 'ordered'}, { 'list': 'bullet' }],
+                        ['clean']
+                    ];
+
+                    var quill = new Quill('#quill-editor', {
+                        theme: 'snow',
+                        modules: {
+                            toolbar: toolbarOptions
+                        }
+                    });
+
+                    var form = document.getElementById('updateLeagueForm');
+                    form.onsubmit = function() {
+                        var description = document.querySelector('input[name=description]');
+                        description.value = quill.root.innerHTML;
+                    };
+                }
+            });
+        </script>
+    <script src="https://sorarescore.github.io/website-test/site_test.js?v=71a224fa"></script></body>
+</html>

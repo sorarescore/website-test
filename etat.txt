@@ -1,0 +1,150 @@
+Construction partielle : 0 page(s) refaite(s) sur 620, en 2 s
+
+Adresses sans page (code et adresse)
+302 vers /player-stats  /game/11-arsenal-london-chelsea-london
+302 vers /player-stats  /game/11-internazionale-milano-napoli-castel-volturno
+302 vers /player-stats  /game/11-liverpool-liverpool-ipswich-town-ipswich-suffolk
+302 vers /player-stats  /game/9-arsenal-london-aston-villa-birmingham
+302 vers /player-stats  /game/9-barcelona-barcelona-rayo-vallecano-madrid
+302 vers /player-stats  /game/9-bayer-leverkusen-leverkusen-elversberg-saarbrucken
+302 vers /player-stats  /game/9-bayern-munchen-munchen-stuttgart-stuttgart
+302 vers /player-stats  /game/9-club-brugge-brugge-gent-gent
+302 vers /player-stats  /game/9-dinamo-zagreb-zagreb-istra-1961-pula
+302 vers /player-stats  /game/9-groningen-groningen-fortuna-sittard-sittard
+302 vers /player-stats  /game/9-hajduk-split-split-lokomotiva-zagreb-zagreb
+302 vers /player-stats  /game/9-hearts-edinburgh-st-johnstone-perth
+302 vers /player-stats  /game/9-internazionale-milano-cagliari-cagliari
+302 vers /player-stats  /game/9-istanbul-basaksehir-istanbul-kasimpasa-istanbul
+302 vers /player-stats  /game/9-liverpool-liverpool-nottingham-forest-nottingham
+302 vers /player-stats  /game/9-mallorca-palma-de-mallorca-ceuta-ceuta
+302 vers /player-stats  /game/9-manchester-united-manchester-ipswich-town-ipswich-suffolk
+302 vers /player-stats  /game/9-midtjylland-herning-silkeborg-silkeborg
+302 vers /player-stats  /game/9-psv-eindhoven-utrecht-utrecht
+302 vers /player-stats  /game/9-rangers-glasgow-aberdeen-aberdeen
+302 vers /player-stats  /game/9-real-madrid-madrid-malaga-malaga
+302 vers /player-stats  /game/9-rijeka-rijeka-gorica-velika-gorica
+302 vers /player-stats  /game/9-sporting-cp-lisboa-rio-ave-vila-do-conde
+302 vers /player-stats  /game/9-union-saint-gilloise-bruxelles-brussels-anderlecht-bruxelles-brussel
+302 vers /player-stats  /game/9-vancouver-whitecaps-vancouver-british-columbia-sporting-kc-kansas-city-kansas
+erreur 500  /game/Game%3A07601d51-89ab-4ebf-a35b-45654f5c5e68
+erreur 500  /game/Game%3A0cbc3dde-759a-44e9-a137-08630844173e
+erreur 500  /game/Game%3A0e073ce0-b01b-4f6d-ad74-e631bfb9ce6b
+erreur 500  /game/Game%3A1053da02-53a5-472b-80be-cee575c7fa3f
+erreur 500  /game/Game%3A14704d1e-ef23-4053-b022-0b3ffe5c27eb
+erreur 500  /game/Game%3A1dc0bf7f-2e2d-4ae0-8f71-b58e3551b0e0
+erreur 500  /game/Game%3A21b5360b-f3eb-49ea-b213-408fab86e993
+erreur 500  /game/Game%3A3c57b36d-552f-45cf-b57a-9608029ccbb1
+erreur 500  /game/Game%3A4a6672bd-89f3-42a8-9e5e-89d335809d66
+erreur 500  /game/Game%3A4c62b5d4-1c08-4574-b962-b7732a30d1c9
+erreur 500  /game/Game%3A51d50949-4ac7-442b-9a80-ac7e331031b9
+erreur 500  /game/Game%3A55af5ed0-1e4d-45bd-ae4d-0d1a68eb1e13
+erreur 500  /game/Game%3A6c2570b3-acf7-4380-b215-f6abef5aa47a
+erreur 500  /game/Game%3A6d127ef7-3502-482a-91b5-513bb92417f2
+erreur 500  /game/Game%3A7bbf4477-6b1f-411b-8e50-a359713ba5e2
+erreur 500  /game/Game%3A7e9de72e-b78b-45c5-ac5e-0b6e0bad3479
+erreur 500  /game/Game%3A88455114-9fff-4fd6-a46e-79897359a14f
+erreur 500  /game/Game%3A8c41b322-aa76-4d55-84c5-a226d0caf482
+erreur 500  /game/Game%3A8f22cbfa-0665-442c-9620-563c94f875f4
+erreur 500  /game/Game%3A8fb0f12b-db54-4af6-8eb4-d0122b22b875
+erreur 500  /game/Game%3A99b6fc29-8c3c-4491-be20-be12bc20ceef
+erreur 500  /game/Game%3Aa3611786-909b-424f-b752-64ab0d8caf1f
+erreur 500  /game/Game%3Aa422737c-8ab0-48ba-8f3c-bcefb2eb129e
+erreur 500  /game/Game%3Ab00ae8de-bc8e-49a8-a169-e3ad0e88d517
+erreur 500  /game/Game%3Ab0b3781f-6e4c-4dc6-b3b5-9cc0d25125c0
+erreur 500  /game/Game%3Ab1bec6ad-5bfc-41bf-9004-d53b6e688e72
+erreur 500  /game/Game%3Ab87a250e-1f78-4f71-98ab-8f52348043e7
+erreur 500  /game/Game%3Abf09d893-f217-4126-9179-0f128a3533d1
+erreur 500  /game/Game%3Abf7c1e52-fe5f-40a9-8118-04620dfcd641
+erreur 500  /game/Game%3Ac0f42c43-fa47-4881-b9bf-9be3b521523e
+erreur 500  /game/Game%3Ac28dc99f-943f-47d9-a7b6-865fcc314dcf
+erreur 500  /game/Game%3Adce69ce6-836b-4029-90a7-afc9800a2ac1
+erreur 500  /game/Game%3Aeac2976e-b090-4609-8ca2-b6f2561c35c0
+erreur 500  /game/Game%3Aeb3b5a06-7ef9-442f-9a66-11d6fe3f30c1
+erreur 500  /player-stats/lineup-daily
+302 vers /player-stats/lineup?gameweek=41  /player-stats/lineup/1/edit?gameweek=41
+302 vers /player-stats/lineup?gameweek=41  /player-stats/lineup/2/edit?gameweek=41
+302 vers /player-stats/lineup?gameweek=41  /player-stats/lineup/3/edit?gameweek=41
+302 vers /player-stats/lineup?gameweek=41  /player-stats/lineup/4/edit?gameweek=41
+302 vers /player-stats/lineup?gameweek=41  /player-stats/lineup/5/edit?gameweek=41
+302 vers /player-stats/lineup?gameweek=41  /player-stats/lineup/6/edit?gameweek=41
+erreur 500  /player-stats/saved-lineups-daily
+erreur 500  /player/aihen-munoz-capellan
+erreur 500  /player/aitor-fraga-torres
+erreur 500  /player/alejandro-balde-martinez
+erreur 500  /player/alejandro-remiro-gargallo
+erreur 500  /player/alessandro-circati
+erreur 500  /player/alexander-hartmann-bah
+erreur 500  /player/anatolii-trubin
+erreur 500  /player/andreas-christensen
+erreur 500  /player/andreas-raedergard-schjelderup
+erreur 500  /player/andreas-richardos-ntoi
+erreur 500  /player/anisio-claudio-fernandes-reis-cabral
+erreur 500  /player/anthony-gordon
+erreur 500  /player/brandon-aguilera
+erreur 500  /player/claudio-jeremias-echeverri
+erreur 500  /player/daniel-armando-fonseca-da-silva-banjaqui
+erreur 500  /player/daniel-olmo-carvajal
+erreur 500  /player/dario-spikic
+erreur 500  /player/diogo-andre-santos-nascimento
+erreur 500  /player/diogo-bezerra-de-oliveira
+erreur 500  /player/dodi-lukebakio
+erreur 500  /player/dominik-livakovic
+erreur 500  /player/ennio-van-der-gouw
+erreur 500  /player/enzo-barrenechea
+erreur 500  /player/eric-garcia-martret
+erreur 500  /player/evangelos-pavlidis
+erreur 500  /player/francisco-petrasso
+erreur 500  /player/fredrik-aursnes
+erreur 500  /player/frenkie-de-jong
+erreur 500  /player/gabriel-dos-santos-queiroz
+erreur 500  /player/gabriel-fernando-de-jesus
+erreur 500  /player/georgios-liavas
+erreur 500  /player/gerard-martin-langreo
+erreur 500  /player/gustavo-teixeira-lopes-da-conceicao
+erreur 500  /player/hamza-mohamed-abdel-karim
+erreur 500  /player/hector-fort-garcia
+erreur 500  /player/heorhii-sudakov
+erreur 500  /player/igor-zubeldia-elorza
+erreur 500  /player/jakub-brabec
+erreur 500  /player/jakub-kaminski
+erreur 500  /player/jalen-aleix-miller-blesa
+erreur 500  /player/jesse-bisiwu
+erreur 500  /player/jhon-jader-duran-palacio
+erreur 500  /player/joan-garcia-pons
+erreur 500  /player/joao-maria-lobo-alves-palhinha-goncalves
+erreur 500  /player/joao-pedro-cavaco-cancelo
+erreur 500  /player/joao-tome-esteves-baptista
+erreur 500  /player/jon-martin-vicente
+erreur 500  /player/jon-mikel-aramburu-mejias
+erreur 500  /player/jon-pacheco-dozagarat
+erreur 500  /player/jose-carlos-teixeira-lopes-reis-goncalves
+erreur 500  /player/jose-pedro-formoso-neto
+erreur 500  /player/jules-kounde
+erreur 500  /player/julien-lomboto-lompombi
+erreur 500  /player/karim-adeyemi
+erreur 500  /player/kazunari-kita
+erreur 500  /player/kevin-jose-chamorro-rodriguez
+erreur 500  /player/leandro-barreiro-martins
+erreur 500  /player/mamadou-sarr
+erreur 500  /player/manuel-jorge-silva
+erreur 500  /player/marc-bernal-casas
+erreur 500  /player/marios-vrousai
+erreur 500  /player/nelson-abby
+erreur 500  /player/pablo-martin-paez-gavira
+erreur 500  /player/pau-cubarsi-paredes
+erreur 500  /player/pedro-gonzalez-lopez
+erreur 500  /player/rafael-alexandre-fernandes-ferreira-da-silva
+erreur 500  /player/rodrigo-hernandez-cascante
+erreur 500  /player/roland-galcik
+erreur 500  /player/roony-bardghji
+erreur 500  /player/ryan-guilherme-da-silva-pae
+erreur 500  /player/samuel-da-silva-alves
+erreur 500  /player/samuel-elias-dahl
+erreur 500  /player/samuel-jumpe-soares
+erreur 500  /player/souffian-elkarouani
+erreur 500  /player/tamas-nikitscher
+erreur 500  /player/tamble-ulisses-folgado-monteiro
+erreur 500  /player/tobias-medina
+erreur 500  /player/unai-marrero-larranaga
+erreur 500  /player/wojciech-szczesny
+erreur 500  /player/xavi-espart-font

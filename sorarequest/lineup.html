@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head><meta name="robots" content="noindex,nofollow">
+  <meta name="ga-site-verification" content="tRq6KarMtxjZ_Brir7W8FtxP" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO Meta Tags -->
+  <title>SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare</title>
+  <meta name="description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta name="keywords" content="Sorare, SorareScore, Sorare statistics, Sorare data, Sorare predictions, team optimization, fantasy football, player analysis, Sorare scouting, Sorare cards, Sorare strategy, Sorare tools, Sorare data, Sorare stats, Sorare predictions, Sorare analytics, Sorare optimization, fantasy football tools, football data, lineup builder, Sorare player stats, Sorare insights, football predictions">
+  <meta name="author" content="SorareScore">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:title" content="SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare">
+  <meta property="og:description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta property="og:image" content="https://sorarescore.github.io/website-test/images/og-image.jpg">
+  <meta property="og:url" content="https://sorarescore.github.io/website-test/sorarequest/lineup">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare">
+  <meta name="twitter:description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta name="twitter:image" content="https://sorarescore.github.io/website-test/images/og-image.jpg">
+  <meta name="csrf-token" content="">
+      
+    <meta name="sorarescore-extension-token" content="21PUGSFspY6SmdivvND8AqFRJE57DUborbC9e1rSba8j8hMcGYjGMGow4gtH2C6W">
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1JT02JBBT5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-1JT02JBBT5');
+  </script>
+
+  <!-- Fonts, Bootstrap & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+  <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js'></script>
+
+  
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--bs-body-color);
+      min-height: 100vh;
+      position: relative;
+              background: linear-gradient(to bottom, #4794ce, #225da0) !important;
+            background-attachment: fixed !important;
+    }
+
+        body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-image: url('https://sorarescore.github.io/website-test/images/field.jpg');
+      background-size: cover;
+      background-position: center bottom;
+      opacity: 0.3;
+      z-index: -1;
+      pointer-events: none;
+    }
+    
+
+    /* Soften blocks */
+    .card, 
+    .landing-card, 
+    .how-it-works,
+    .comp-card {
+        background: linear-gradient(135deg, #1b4060 0%, #2b5478 100%) !important;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1) !important;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3) !important;
+        border-radius: 16px !important;
+    }
+
+    .card-header {        
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05) !important;
+        border-top-left-radius: 16px !important;
+        border-top-right-radius: 16px !important;
+    }
+
+    .list-group-item {
+        background-color: transparent !important;
+        border-color: rgba(0, 0, 0, 0.05) !important;
+    }
+
+    .bg-light-grey {
+        background-color: rgba(255, 255, 255, 0.4) !important;
+    }
+
+    h1, 
+    h2, 
+    h3, 
+    h4, 
+    h5, 
+    h6,
+    .draft-title,
+    .section-title,
+    .how-title,
+    .draft-logo,
+    .logo-main,
+    .logo-sub {
+        color: #ffffff !important;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+        font-weight: 800 !important;
+        letter-spacing: -0.02em;
+    }
+
+    .logo-sub::before, 
+    .logo-sub::after {
+        background: #ffffff !important;
+    }
+
+    .logo-mascot { height: 80px; }
+    .navbar-brand { font-weight: 600; font-size: 1.2rem; }
+
+    /* Force light theme for alerts to keep them colored */
+    .alert {
+        --bs-bg-opacity: 1;
+        --bs-alert-bg: rgba(var(--bs-success-rgb), 0.1);
+        --bs-alert-color: var(--bs-success);
+        --bs-alert-border-color: rgba(var(--bs-success-rgb), 0.2);
+    }
+    .alert-success { 
+        background-color: #d1e7dd !important; 
+        color: #0f5132 !important; 
+        border-color: #badbcc !important; 
+    }
+    .alert-danger { 
+        background-color: #f8d7da !important; 
+        color: #842029 !important; 
+        border-color: #f5c2c7 !important; 
+    }
+    .alert-warning { 
+        background-color: #fff3cd !important; 
+        color: #664d03 !important; 
+        border-color: #ffecb5 !important; 
+    }
+    .alert-info { 
+        background-color: #cff4fc !important; 
+        color: #055160 !important; 
+        border-color: #b6effb !important; 
+    }
+    .alert-primary { 
+        background-color: #cfe2ff !important; 
+        color: #084298 !important; 
+        border-color: #bacbe6 !important; 
+    }
+
+    .hero { 
+      background-color: #e9f1fb; 
+      padding: 40px 0; 
+      border-radius: 16px; 
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+    }
+    .hero h1 { font-size: 2.5rem; font-weight: bold; color: #004080; }
+    .btn-primary { background-color: #007bff; border: none; transition: 0.3s ease; }
+    .btn-primary:hover { background-color: #0056b3; }
+    .footer { background-color: var(--footer-bg); padding: 30px 0; color: #555; }
+    .navbar-nav a { font-weight: 500; margin-left: 20px; transition: color 0.3s ease; }
+    .card-player:hover { transform: scale(1.05); box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); }
+    .dropdown-item:hover {
+      background-color: transparent !important;
+      color: inherit !important;
+    }
+
+    /* Loading overlay styles */
+    .loading-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .loading-overlay.active {
+      display: flex;
+      opacity: 1;
+    }
+    .spinner-border {
+      width: 3rem;
+      height: 3rem;
+      border-width: 0.4em;
+      color: #007bff; /* Matches your btn-primary color */
+    }
+    .loading-overlay .text-center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    #loading-message {
+      max-width: 80%;
+      font-weight: 500;
+      color: #fff;
+      opacity: 0;
+      transition: opacity 0.5s ease;
+    }
+    #loading-message.fade-out {
+      opacity: 0;
+    }
+    #loading-message.fade-in {
+      opacity: 1;
+    }
+    .swal2-container {
+      z-index: 10000; /* Higher than loading-overlay (9999) */
+    }
+
+    @media (min-width: 769px) {
+        .container, .container-lg, .container-md, .container-sm, .container-xl {
+            max-width: 1698px !important;
+        }
+    }
+
+    .hexagon-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .hexagon, .hexagon * {
+        position: relative;
+        width: 35px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: bold;
+        font-size: 16px;
+        text-align: center;
+        text-decoration: none !important;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    }
+
+    .hexagon span {
+        text-decoration: none !important;
+        display: inline-block;
+        width: auto;
+        height: auto;
+    }
+
+    a .hexagon, a:hover .hexagon, a .hexagon span, a:hover .hexagon span, a .hexagon *, a:hover .hexagon * {
+        text-decoration: none !important;
+    }
+
+    .no-underline, .no-underline:hover {
+        text-decoration: none !important;
+    }
+
+    .hexagon::before {
+        content: '';
+        position: absolute;
+        top: 2px;
+        left: 2px;
+        right: 2px;
+        bottom: 2px;
+        background: inherit;
+        border-radius: 5px;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+        z-index: -1;
+    }
+
+
+    .l5-cell {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+
+    .l5-value {
+      background-color: rgb(1, 166, 75);
+      color: white;
+      border-radius: 10%;
+      padding: 4px 6px;
+      display: inline-block;
+      min-width: 25px;
+      text-align: center;
+    }
+
+    .l5-progress {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 70%;
+      margin-top: 4px;
+    }
+
+    .l5-progress-bar {
+      width: 100%;
+      height: 4px;
+      background-color: rgb(51, 51, 51);
+      border-radius: 2px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .l5-progress-bar::before {
+      content: '';
+      display: block;
+      height: 100%;
+      width: inherit;
+      background-color: rgb(240, 154, 26);
+      border-radius: 2px;
+      width: var(--l5-percent, 0%);
+    }
+
+    .l5-percent-text {
+      font-size: 10px;
+      color: white;
+      margin-top: 2px;
+    }
+
+    thead.thead-sticky th {
+        position: sticky;
+        top: 0; /* sticky at the top */
+        background-color: #4576a5 !important; /* Dark blue background */
+        color: white !important;
+        z-index: 2; /* to stay above lines */
+    }
+
+
+
+
+    .form-control, .form-control-sm, .form-select, .form-select-sm, .form-check-input, input, select, textarea {
+        background-color: #397186 !important;
+        color: white !important;
+        border-color: #4a90e2 !important;
+    }
+
+    .form-check-input:checked {
+        background-color: #397186 !important;
+        border-color: #4a90e2 !important;
+    }
+
+    /* Accordion Custom Background */
+    .accordion-item, 
+    .accordion-button, 
+    .accordion-body {
+        background-color: #2b5478 !important;
+        color: white !important;
+    }
+
+    .accordion-button:not(.collapsed) {
+        background-color: #2b5478 !important;
+        color: white !important;
+        box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.1) !important;
+    }
+
+    .accordion-button::after {
+        filter: brightness(0) invert(1) !important;
+    }
+
+    .page-link {
+        background-color: #1a3a5a !important;
+        border-color: #2a557d !important;
+        color: #ffffff !important;
+    }
+    .page-item.active .page-link {
+        background-color: #2f5e8b !important;
+        border-color: #5d86ad !important;
+    }
+    .page-item.disabled .page-link {
+        background-color: #1a3a5a !important;
+        opacity: 0.6;
+        color: #ffffff !important;
+    }
+  </style>
+</head>
+<body>
+  <!-- Loading overlay -->
+  <div id="loading-overlay" class="loading-overlay">
+    <div class="text-center">
+      <div class="spinner-border" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+      <p id="loading-message" class="mt-3"></p>
+    </div>
+  </div>
+
+      <style>
+    .quest-nav {
+        background-color: #2B3B52 !important;
+        padding: 10px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .quest-nav .nav-link {
+        color: white !important;
+        font-weight: 900 !important;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-size: 14px;
+        padding: 10px 20px !important;
+    }
+    .quest-nav .nav-link:hover {
+        color: #2196F3 !important;
+    }
+    .quest-nav .navbar-brand img {
+        height: 35px;
+    }
+    .quest-logo-text {
+        color: white;
+        font-weight: 900;
+        font-size: 20px;
+        margin-left: 10px;
+        vertical-align: middle;
+    }
+    .quest-badge {
+        background: #2196F3;
+        color: white;
+        font-size: 10px;
+        padding: 2px 6px;
+        border-radius: 4px;
+        vertical-align: top;
+        margin-left: 5px;
+    }
+</style>
+
+<nav class="navbar navbar-expand-lg quest-nav shadow">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="https://sorarescore.github.io/website-test/">
+            <img src="https://sorarescore.github.io/website-test/images/logo.png" alt="Logo">
+            <span class="quest-logo-text">SORARE<span class="text-warning">QUEST</span><span class="quest-badge">BETA</span></span>
+        </a>
+
+        <button class="navbar-toggler border-white" type="button" data-bs-toggle="collapse" data-bs-target="#questNav">
+            <i class="fas fa-bars text-white"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="questNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="https://sorarescore.github.io/website-test/sorarequest.html">
+                        <i class="fas fa-map-marked-alt me-1"></i> QUEST MAP
+                    </a>
+                </li>
+                                    <li class="nav-item ms-lg-4">
+                        <span class="nav-link text-info">
+                            <i class="fas fa-user-circle me-1"></i> Compte demo
+                        </span>
+                    </li>
+                            </ul>
+        </div>
+    </div>
+</nav>
+  
+  <main class="py-3" style="min-height: 70vh;">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&display=swap" rel="stylesheet">
+<style>
+    .quest-lineup {
+        min-height: calc(100vh - 60px);
+        color: white;
+        font-family: 'Montserrat', sans-serif;
+        padding: 40px 20px;
+    }
+
+    .card-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 20px;
+        margin-top: 30px;
+    }
+
+    .sorare-card {
+        background: #2B3B52;
+        border-radius: 15px;
+        padding: 10px;
+        text-align: center;
+        transition: transform 0.3s, border 0.3s;
+        cursor: pointer;
+        border: 2px solid transparent;
+    }
+
+    .sorare-card:hover {
+        transform: translateY(-5px);
+        border-color: #2196F3;
+    }
+
+    .sorare-card.selected {
+        border-color: #4CAF50;
+        box-shadow: 0 0 15px #4CAF50;
+    }
+
+    .mission-banner {
+        background: #1e4565;
+        border: 2px solid #2196F3;
+        border-radius: 20px;
+        padding: 25px;
+        margin-bottom: 30px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .mission-banner::before {
+        content: 'MISSION';
+        position: absolute;
+        top: -10px;
+        right: -10px;
+        font-size: 80px;
+        font-weight: 900;
+        color: rgba(33, 150, 243, 0.1);
+        z-index: 0;
+    }
+
+    .mission-title {
+        color: #2196F3;
+        font-size: 24px;
+        font-weight: 900;
+        margin-bottom: 10px;
+        position: relative;
+        z-index: 1;
+    }
+
+    .mission-desc {
+        font-size: 16px;
+        line-height: 1.6;
+        color: #ddd;
+        position: relative;
+        z-index: 1;
+    }
+
+    .filters-bar {
+        background: rgba(42, 27, 61, 0.5);
+        padding: 20px;
+        border-radius: 15px;
+        margin-bottom: 30px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .filter-item {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .filter-item label {
+        font-size: 10px;
+        text-transform: uppercase;
+        color: #aaa;
+        font-weight: 900;
+    }
+
+    .filter-input {
+        background: #1a0b2e;
+        border: 1px solid #3a2b4d;
+        color: white;
+        padding: 8px 12px;
+        border-radius: 8px;
+        font-size: 12px;
+        font-family: 'Montserrat', sans-serif;
+    }
+
+    .filter-input::placeholder {
+        color: white;
+        opacity: 0.8;
+    }
+
+    .l10-badge-custom {
+        border-radius: 4px;
+        font-weight: 900;
+        color: white;
+        min-width: 25px;
+        text-align: center;
+        display: inline-block;
+    }
+
+    .next-match-info {
+        font-size: 10px;
+        color: #aaa;
+        margin-top: 5px;
+    }
+
+    .starter-badge {
+        font-size: 10px;
+        background: #444;
+        padding: 2px 5px;
+        border-radius: 4px;
+        margin-top: 5px;
+        display: inline-block;
+    }
+
+    .starter-high { background: #28a745; }
+    .starter-med { background: #ffc107; color: #000; }
+    .starter-low { background: #dc3545; }
+
+    .card-image {
+        width: 100%;
+        border-radius: 10px;
+        margin-bottom: 10px;
+    }
+
+    .player-name {
+        font-weight: 900;
+        font-size: 16px;
+        margin-bottom: 5px;
+    }
+
+    .player-stats {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        font-size: 12px;
+        color: #aaa;
+    }
+
+    .selection-bar {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: #2a1b3d;
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        z-index: 1000;
+        box-shadow: 0 -5px 15px rgba(0,0,0,0.3);
+    }
+
+    .selection-slots {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .slot-item {
+        background: rgba(255,255,255,0.05);
+        border: 1px dashed rgba(255,255,255,0.3);
+        border-radius: 10px;
+        padding: 10px 15px;
+        min-width: 150px;
+        text-align: center;
+        cursor: pointer;
+        transition: all 0.3s;
+        position: relative;
+    }
+
+    .slot-item .btn-remove {
+        position: absolute;
+        top: -10px;
+        right: -10px;
+        background: #dc3545;
+        color: white;
+        border: none;
+        border-radius: 50%;
+        width: 20px;
+        height: 20px;
+        font-size: 10px;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 10;
+    }
+
+    .slot-item.filled .btn-remove {
+        display: flex;
+    }
+
+    .slot-item.active {
+        border-color: #2196F3;
+        background: rgba(33, 150, 243, 0.1);
+    }
+
+    .slot-item.filled {
+        border-style: solid;
+        border-color: #4CAF50;
+    }
+
+    .slot-name {
+        font-size: 10px;
+        text-transform: uppercase;
+        color: #aaa;
+        font-weight: 900;
+        margin-bottom: 5px;
+    }
+
+    .slot-player {
+        font-weight: 900;
+        font-size: 13px;
+    }
+
+    .btn-confirm {
+        background: #4CAF50;
+        color: white;
+        border: none;
+        padding: 10px 40px;
+        border-radius: 10px;
+        font-weight: 900;
+        text-transform: uppercase;
+    }
+
+    .btn-confirm:disabled {
+        background: #444;
+        cursor: not-allowed;
+    }
+</style>
+
+<div class="quest-lineup">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h1>SELECT YOUR CHAMPION</h1>
+            <a href="https://sorarescore.github.io/website-test/sorarequest.html" class="btn btn-outline-light">BACK TO MAP</a>
+        </div>
+
+        <div class="mission-banner">
+            <div class="mission-title">Level 4: 2 players</div>
+            <div class="mission-desc">
+                <strong>Goal:</strong> Select a defender with low l10 (less than 50) how score more than 60 and a forward how score 50
+            </div>
+                        <div class="mt-3 small text-muted">
+                Manager: compte-demo | Total Cards: 0
+            </div>
+                    </div>
+
+        <div class="filters-bar">
+            <div class="filter-item">
+                <label>Position</label>
+                <select id="filter-position" class="filter-input" onchange="applyFilters()">
+                    <option value="">All</option>
+                    <option value="Goalkeeper">Goalkeeper</option>
+                    <option value="Defender">Defender</option>
+                    <option value="Midfielder">Midfielder</option>
+                    <option value="Forward">Forward</option>
+                </select>
+            </div>
+            <div class="filter-item">
+                <label>Min L10</label>
+                <input type="number" id="filter-l10-min" class="filter-input" placeholder="0" oninput="applyFilters()">
+            </div>
+            <div class="filter-item">
+                <label>Max L10</label>
+                <input type="number" id="filter-l10-max" class="filter-input" placeholder="100" oninput="applyFilters()">
+            </div>
+            <div class="filter-item">
+                <label>Min % Starter</label>
+                <input type="number" id="filter-starter" class="filter-input" value="0" oninput="applyFilters()">
+            </div>
+            <div class="filter-item">
+                <label>Sort By</label>
+                <select id="sort-by" class="filter-input" onchange="applyFilters()">
+                    <option value="l10">L10</option>
+                    <option value="date">Match Date</option>
+                </select>
+            </div>
+            <div class="filter-item">
+                <label>Today</label>
+                <select id="filter-24h" class="filter-input" onchange="applyFilters()">
+                    <option value="">All</option>
+                    <option value="1">Yes</option>
+                </select>
+            </div>
+            <div class="filter-item ms-auto">
+                <label>Search</label>
+                <input type="text" id="filter-search" class="filter-input" placeholder="Name..." oninput="applyFilters()">
+            </div>
+        </div>
+
+        <div class="card-grid" id="players-container">
+                            <div class="col-12 text-center py-5">
+                    <h3>No cards found in your collection.</h3>
+                    <p>Make sure your Sorare cards are loaded in your gallery first.</p>
+                    <a href="https://sorarescore.github.io/website-test/mygallery.html" class="btn btn-primary mt-3">Go to My Gallery</a>
+                </div>
+                    </div>
+    </div>
+</div>
+
+<div class="selection-bar">
+    <div class="selection-slots">
+        
+                                <div class="slot-item active " 
+                 id="slot-slot_0" 
+                 data-slot-id="slot_0"
+                 data-position="Defender"
+                 data-criteria="{&quot;position&quot;:&quot;Defender&quot;,&quot;min_players&quot;:1,&quot;criteria&quot;:{&quot;l10_max&quot;:50,&quot;score&quot;:60}}"
+                 onclick="activateSlot(this)">
+                <button type="button" class="btn-remove" onclick="removePlayer(event, 'slot_0')">
+                    <i class="fas fa-times"></i>
+                </button>
+                <div class="slot-name">Defender</div>
+                <div class="slot-player" data-player-slug="">EMPTY</div>
+            </div>
+                                <div class="slot-item  " 
+                 id="slot-slot_1" 
+                 data-slot-id="slot_1"
+                 data-position="Forward"
+                 data-criteria="{&quot;position&quot;:&quot;Forward&quot;,&quot;min_players&quot;:1,&quot;criteria&quot;:{&quot;score&quot;:50}}"
+                 onclick="activateSlot(this)">
+                <button type="button" class="btn-remove" onclick="removePlayer(event, 'slot_1')">
+                    <i class="fas fa-times"></i>
+                </button>
+                <div class="slot-name">Forward</div>
+                <div class="slot-player" data-player-slug="">EMPTY</div>
+            </div>
+            </div>
+
+    <form action="#" data-page-absente="/sorarequest/lineup/lock" method="POST">
+        <input type="hidden" name="_token" value="" autocomplete="off">        <button type="submit" class="btn-confirm" id="btn-lock" disabled>
+            LOCK SELECTION
+        </button>
+    </form>
+</div>
+
+<script>
+    const playerMatchMap = {"peter-nnaemeka-ugwuodo":"Game:526c1fb2-a7ea-4bc2-a774-8c2b3f92c3da","andelo-sutalo":"Game:526c1fb2-a7ea-4bc2-a774-8c2b3f92c3da","lewis-dunk":"Game:ee405049-d6b7-46a0-97cb-4fad51bfe520","michael-olise":"Game:17a92871-6ae7-4f85-a7ec-8198a402910e","joshua-kimmich":"Game:17a92871-6ae7-4f85-a7ec-8198a402910e","aleix-garcia-serrano":"Game:0d6bbd79-a095-48bf-aaed-423c881622a3","raphael-dias-belloli":"Game:23eb27a6-b8fd-4747-ac28-12db50c26b40","lamine-yamal-nasraoui-ebana":"Game:23eb27a6-b8fd-4747-ac28-12db50c26b40","fermin-lopez-martin":"Game:23eb27a6-b8fd-4747-ac28-12db50c26b40","dennis-seimen":"Game:e1190676-44dc-430b-8ef9-cc6ae6921f04"};
+    let currentSlot = 'slot_0';
+    const totalSlots = 2;
+
+    function activateSlot(el) {
+        document.querySelectorAll('.slot-item').forEach(s => s.classList.remove('active'));
+        el.classList.add('active');
+        currentSlot = el.dataset.slotId;
+        
+        // Optionally filter by position automatically
+        if (el.dataset.position) {
+            document.getElementById('filter-position').value = el.dataset.position;
+        } else {
+            document.getElementById('filter-position').value = "";
+        }
+
+        // Pre-fill L10 filters from criteria
+        const req = JSON.parse(el.dataset.criteria || "{}");
+        const criteria = req.criteria || {};
+        document.getElementById('filter-l10-min').value = criteria.l10 || "";
+        document.getElementById('filter-l10-max').value = criteria.l10_max || "";
+        
+        applyFilters();
+    }
+
+    function applyFilters() {
+        const position = document.getElementById('filter-position').value;
+        const minL10 = parseFloat(document.getElementById('filter-l10-min').value) || 0;
+        const maxL10 = parseFloat(document.getElementById('filter-l10-max').value) || 1000;
+        const minStarter = parseFloat(document.getElementById('filter-starter').value) || 0;
+        const within24h = document.getElementById('filter-24h').value;
+        const search = document.getElementById('filter-search').value.toLowerCase();
+        const sortBy = document.getElementById('sort-by').value;
+
+        const container = document.getElementById('players-container');
+        const cards = Array.from(document.querySelectorAll('.sorare-card'));
+
+        cards.forEach(card => {
+            const cardPos = card.dataset.position;
+            const cardL10 = parseFloat(card.dataset.l10);
+            const cardStarter = parseFloat(card.dataset.starter);
+            const card24h = card.dataset['24h'];
+            const cardName = card.dataset.name;
+
+            let visible = true;
+
+            if (position && cardPos !== position) visible = false;
+            if (cardL10 < minL10 || cardL10 > maxL10) visible = false;
+            if (cardStarter < minStarter) visible = false;
+            if (within24h === '1' && card24h !== '1') visible = false;
+            if (search && !cardName.includes(search)) visible = false;
+
+            card.style.display = visible ? 'block' : 'none';
+        });
+
+        // Sorting
+        cards.sort((a, b) => {
+            if (sortBy === 'l10') {
+                return parseFloat(b.dataset.l10) - parseFloat(a.dataset.l10);
+            } else {
+                const dateA = a.dataset.date ? new Date(a.dataset.date) : new Date(8640000000000000);
+                const dateB = b.dataset.date ? new Date(b.dataset.date) : new Date(8640000000000000);
+                return dateA - dateB;
+            }
+        });
+
+        cards.forEach(card => container.appendChild(card));
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        applyFilters();
+    });
+
+    function selectPlayer(el, playerSlug, cardSlug) {
+        const slotEl = document.getElementById('slot-' + currentSlot);
+        if (!slotEl) return;
+
+        const requiredPosition = slotEl.dataset.position;
+        const playerPosition = el.dataset.position;
+
+        if (requiredPosition && playerPosition !== requiredPosition) {
+            alert(`This slot requires a ${requiredPosition}. You cannot select a ${playerPosition}.`);
+            return;
+        }
+
+        // Enforce mission criteria (L10)
+        const req = JSON.parse(slotEl.dataset.criteria || "{}");
+        const criteria = req.criteria || {};
+        const playerL10 = parseFloat(el.dataset.l10);
+
+        if (criteria.l10 && playerL10 < criteria.l10) {
+            alert(`This slot requires a player with a minimum L10 of ${criteria.l10}. Current: ${playerL10}`);
+            return;
+        }
+
+        if (criteria.l10_max && playerL10 > criteria.l10_max) {
+            alert(`This slot requires a player with a maximum L10 of ${criteria.l10_max}. Current: ${playerL10}`);
+            return;
+        }
+
+        // Check if player already selected in another slot
+        const alreadySelected = Array.from(document.querySelectorAll('.slot-player'))
+            .some(s => s.dataset.playerSlug === playerSlug && s.closest('.slot-item').dataset.slotId !== currentSlot);
+        
+        if (alreadySelected) {
+            alert('This player is already selected in another slot.');
+            return;
+        }
+
+        const sorareMatchId = playerMatchMap[playerSlug] || null;
+        const l10 = el.dataset.l10;
+        
+        const slotName = slotEl.querySelector('.slot-name').innerText;
+
+        // Show loading state or temporary update
+        const originalPlayerName = slotEl.querySelector('.slot-player').innerText;
+        const previousPlayerSlug = slotEl.querySelector('.slot-player').dataset.playerSlug;
+        slotEl.querySelector('.slot-player').innerText = 'SAVING...';
+
+        // Save to backend
+        fetch('https://sorarescore.github.io/website-test/sorarequest/lineup/save', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'X-CSRF-TOKEN': '5V9uOvnSu2PFElTI3xjvWrO4X83M13pNeqaOxnnr'
+            },
+            body: JSON.stringify({
+                player_slug: playerSlug,
+                card_slug: cardSlug,
+                sorare_match_id: sorareMatchId,
+                slot: currentSlot,
+                l10: l10
+            })
+        }).then(res => res.json())
+          .then(data => {
+              if (data.success) {
+                  // Update UI
+                  slotEl.classList.add('filled');
+                  slotEl.querySelector('.slot-player').innerText = playerSlug.toUpperCase().replace(/-/g, ' ');
+                  slotEl.querySelector('.slot-player').dataset.playerSlug = playerSlug;
+                  
+                  // Update card highlight
+                  // First remove highlight from previous player in this slot if they are not in any other slot
+                  if (previousPlayerSlug) {
+                      const stillInOtherSlot = Array.from(document.querySelectorAll('.slot-player'))
+                          .some(s => s.dataset.playerSlug === previousPlayerSlug && s.closest('.slot-item').dataset.slotId !== currentSlot);
+                      
+                      if (!stillInOtherSlot) {
+                          const prevCard = document.querySelector(`.sorare-card[onclick*="'${previousPlayerSlug}'"]`);
+                          if (prevCard) prevCard.classList.remove('selected');
+                      }
+                  }
+                  
+                  el.classList.add('selected');
+                  
+                  // Enable lock button if all slots filled
+                  const filledSlots = document.querySelectorAll('.slot-item.filled').length;
+                  document.getElementById('btn-lock').disabled = (filledSlots < totalSlots);
+              } else {
+                  slotEl.querySelector('.slot-player').innerText = originalPlayerName;
+                  alert(data.error || 'Error saving selection');
+              }
+          });
+    }
+
+    function removePlayer(event, slotId) {
+        event.stopPropagation();
+        
+        const slotEl = document.getElementById('slot-' + slotId);
+        const playerSlug = slotEl.querySelector('.slot-player').dataset.playerSlug;
+        
+        if (!confirm('Are you sure you want to remove this player?')) return;
+
+        fetch('https://sorarescore.github.io/website-test/sorarequest/lineup/remove', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'X-CSRF-TOKEN': '5V9uOvnSu2PFElTI3xjvWrO4X83M13pNeqaOxnnr'
+            },
+            body: JSON.stringify({
+                slot: slotId
+            })
+        }).then(res => res.json())
+          .then(data => {
+              if (data.success) {
+                  slotEl.classList.remove('filled');
+                  slotEl.querySelector('.slot-player').innerText = 'EMPTY';
+                  slotEl.querySelector('.slot-player').dataset.playerSlug = '';
+                  
+                  // Remove card highlight if not in other slots
+                  if (playerSlug) {
+                      const stillInOtherSlot = Array.from(document.querySelectorAll('.slot-player'))
+                          .some(s => s.dataset.playerSlug === playerSlug && s.closest('.slot-item').dataset.slotId !== slotId);
+                      
+                      if (!stillInOtherSlot) {
+                          const card = document.querySelector(`.sorare-card[onclick*="'${playerSlug}'"]`);
+                          if (card) card.classList.remove('selected');
+                      }
+                  }
+                  
+                  // Update lock button state
+                  const filledSlots = document.querySelectorAll('.slot-item.filled').length;
+                  document.getElementById('btn-lock').disabled = (filledSlots < totalSlots);
+              } else {
+                  alert(data.error || 'Error removing player');
+              }
+          });
+    }
+</script>
+  </main>
+
+      <style>
+    .quest-footer {
+        background-color: #2B3B52 !important;
+        color: #fff !important;
+        padding: 40px 0;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        font-family: 'Montserrat', sans-serif;
+    }
+    .quest-footer a {
+        color: #2196F3 !important;
+        text-decoration: none;
+        font-weight: 900;
+        transition: 0.2s;
+    }
+    .quest-footer a:hover {
+        color: #fff !important;
+    }
+    .quest-footer .social-link {
+        background: rgba(255,255,255,0.1);
+        padding: 10px 15px;
+        border-radius: 8px;
+        color: #fff !important;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    .quest-footer .social-link:hover {
+        background: #2196F3;
+        color: #fff !important;
+        transform: translateY(-3px);
+    }
+</style>
+
+<footer class="quest-footer">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-10 text-center text-md-start mb-4 mb-md-0">
+                <div class="h4 fw-bold mb-1" style="font-weight: 900; letter-spacing: 2px;">SORAREQUEST</div>
+                <div class="small text-white fw-bold text-uppercase">Level up your manager skills</div>
+            </div>
+            
+            <div class="col-md-2 text-center mb-4 mb-md-0">
+                <div class="d-flex justify-content-center gap-3">
+                    <a href="https://x.com/SorareScore" target="_blank" class="social-link">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://discord.com/channels/1407330134276444261" target="_blank" class="social-link">
+                        <i class="fab fa-discord"></i>
+                    </a>
+                    <a href="https://www.youtube.com/@SorareScore" target="_blank" class="social-link">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-4 pt-4 border-top border-white small text-white opacity-50">
+            &copy; 2026 SORARESCORE - SORAREQUEST PROJECT.
+        </div>
+    </div>
+</footer>
+  
+  <!-- CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/css/tom-select.css" rel="stylesheet">
+
+  <!-- JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" 
+          integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" 
+          crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/js/tom-select.complete.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <script>
+      document.addEventListener('DOMContentLoaded', function() {
+
+          
+          
+                });
+  </script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const loadingOverlay = document.getElementById('loading-overlay');
+      const loadingMessage = document.getElementById('loading-message');
+      let loadingTimeout;
+      let messageInterval;
+
+      // Array of friendly messages
+      const messages = [
+        "Lacing up the cleats, just a sec!",
+        "The ref’s checking VAR, almost there!",
+        "Dribbling past bugs to get you sorted!",
+        "Penalty kick in progress, hold still!",
+        "The coach is tweaking the tactics, hang tight!",
+        "Pumping up the ball, nearly ready!"
+      ];
+
+      // Function to rotate messages
+      function rotateMessage() {
+        if (!loadingOverlay.classList.contains('active')) return;
+        loadingMessage.classList.add('fade-out');
+        setTimeout(() => {
+          const randomMessage = messages[Math.floor(Math.random() * messages.length)];
+          loadingMessage.textContent = randomMessage;
+          loadingMessage.classList.remove('fade-out');
+          loadingMessage.classList.add('fade-in');
+        }, 500); // Match fade-out duration
+      }
+
+      // Function to show loading overlay with message rotation
+      function showLoading() {
+        clearTimeout(loadingTimeout);
+        clearInterval(messageInterval);
+        loadingOverlay.classList.add('active');
+        rotateMessage(); // Show initial message
+        messageInterval = setInterval(rotateMessage, 10000); // Rotate every 10 seconds
+        // Auto-hide after 120 seconds if something goes wrong
+        loadingTimeout = setTimeout(() => {
+          hideLoading();
+        }, 1200000);
+      }
+
+      // Function to hide loading overlay
+      function hideLoading() {
+        clearTimeout(loadingTimeout);
+        clearInterval(messageInterval);
+        loadingOverlay.classList.remove('active');
+        loadingMessage.textContent = ''; // Clear message
+      }
+
+      // Show loading indicator on link clicks (only for navigation links)
+      document.querySelectorAll('a[href]').forEach(link => {
+        link.addEventListener('click', function (event) {
+          // Skip links that don't trigger page navigation or are excluded
+          if (
+            this.target === '_blank' ||
+            this.href.includes('javascript:') ||
+            this.href.includes('#') ||
+            this.download ||
+            this.classList.contains('no-loading') ||
+            this.closest('.delete-form') // Exclude delete buttons
+          ) {
+            return;
+          }
+          showLoading();
+        });
+      });
+
+      // Show loading indicator on form submissions (exclude delete forms)
+      document.querySelectorAll('form').forEach(form => {
+        form.addEventListener('submit', function (event) {
+          // Skip forms with no-loading class or delete forms
+          if (
+            form.classList.contains('no-loading') ||
+            form.classList.contains('delete-form')
+          ) {
+            return;
+          }
+          showLoading();
+        });
+      });
+
+      // Hide loading indicator when the page is fully loaded
+      window.addEventListener('load', hideLoading);
+
+      // Handle browser back/forward navigation (cached pages)
+      window.addEventListener('pageshow', function (event) {
+        if (event.persisted) {
+          hideLoading();
+        }
+      });
+
+      // Ensure overlay is hidden after AJAX or programmatic form submissions
+      document.addEventListener('submit', function (event) {
+        const form = event.target;
+        if (form.classList.contains('delete-form')) {
+          // For delete forms, hide overlay after SweetAlert confirmation
+          setTimeout(hideLoading, 0);
+        }
+      });
+    });
+  </script>
+
+  <script>
+    document.documentElement.setAttribute('data-bs-theme', 'dark');
+  </script>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (!window.Capacitor || !window.Capacitor.isNativePlatform()) return;
+
+      const PushNotifications = window.Capacitor.Plugins.PushNotifications;
+      if (!PushNotifications) return;
+
+      function saveDeviceToken(token) {
+        fetch('https://sorarescore.github.io/website-test/save-device-token', {
+          method: 'POST',
+          credentials: 'same-origin',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json',
+            'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').content,
+          },
+          body: JSON.stringify({ device_token: token }),
+        }).catch(() => {});
+      }
+
+      PushNotifications.addListener('registration', function (token) {
+        saveDeviceToken(token.value);
+      });
+
+      PushNotifications.addListener('registrationError', function (error) {
+        console.error('Push registration error', error);
+      });
+
+      PushNotifications.addListener('pushNotificationActionPerformed', function (action) {
+        const url = action.notification && action.notification.data && action.notification.data.url;
+        if (url) window.location.href = url;
+      });
+
+      PushNotifications.requestPermissions().then(function (result) {
+        if (result.receive === 'granted') {
+          PushNotifications.register();
+        }
+      });
+    });
+  </script>
+  
+  <script src="https://sorarescore.github.io/website-test/site_test.js?v=71a224fa"></script></body>
+</html>

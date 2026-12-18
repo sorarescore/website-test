@@ -1,0 +1,1666 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head><meta name="robots" content="noindex,nofollow">
+  <meta name="ga-site-verification" content="tRq6KarMtxjZ_Brir7W8FtxP" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO Meta Tags -->
+  <title>SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare</title>
+  <meta name="description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta name="keywords" content="Sorare, SorareScore, Sorare statistics, Sorare data, Sorare predictions, team optimization, fantasy football, player analysis, Sorare scouting, Sorare cards, Sorare strategy, Sorare tools, Sorare data, Sorare stats, Sorare predictions, Sorare analytics, Sorare optimization, fantasy football tools, football data, lineup builder, Sorare player stats, Sorare insights, football predictions">
+  <meta name="author" content="SorareScore">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:title" content="SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare">
+  <meta property="og:description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta property="og:image" content="https://sorarescore.github.io/website-test/images/og-image.jpg">
+  <meta property="og:url" content="https://sorarescore.github.io/website-test/sorarequest">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare">
+  <meta name="twitter:description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta name="twitter:image" content="https://sorarescore.github.io/website-test/images/og-image.jpg">
+  <meta name="csrf-token" content="">
+      
+    <meta name="sorarescore-extension-token" content="21PUGSFspY6SmdivvND8AqFRJE57DUborbC9e1rSba8j8hMcGYjGMGow4gtH2C6W">
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1JT02JBBT5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-1JT02JBBT5');
+  </script>
+
+  <!-- Fonts, Bootstrap & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+  <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js'></script>
+
+  
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--bs-body-color);
+      min-height: 100vh;
+      position: relative;
+              background: linear-gradient(to bottom, #4794ce, #225da0) !important;
+            background-attachment: fixed !important;
+    }
+
+        body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-image: url('https://sorarescore.github.io/website-test/images/field.jpg');
+      background-size: cover;
+      background-position: center bottom;
+      opacity: 0.3;
+      z-index: -1;
+      pointer-events: none;
+    }
+    
+
+    /* Soften blocks */
+    .card, 
+    .landing-card, 
+    .how-it-works,
+    .comp-card {
+        background: linear-gradient(135deg, #1b4060 0%, #2b5478 100%) !important;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1) !important;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3) !important;
+        border-radius: 16px !important;
+    }
+
+    .card-header {        
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05) !important;
+        border-top-left-radius: 16px !important;
+        border-top-right-radius: 16px !important;
+    }
+
+    .list-group-item {
+        background-color: transparent !important;
+        border-color: rgba(0, 0, 0, 0.05) !important;
+    }
+
+    .bg-light-grey {
+        background-color: rgba(255, 255, 255, 0.4) !important;
+    }
+
+    h1, 
+    h2, 
+    h3, 
+    h4, 
+    h5, 
+    h6,
+    .draft-title,
+    .section-title,
+    .how-title,
+    .draft-logo,
+    .logo-main,
+    .logo-sub {
+        color: #ffffff !important;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+        font-weight: 800 !important;
+        letter-spacing: -0.02em;
+    }
+
+    .logo-sub::before, 
+    .logo-sub::after {
+        background: #ffffff !important;
+    }
+
+    .logo-mascot { height: 80px; }
+    .navbar-brand { font-weight: 600; font-size: 1.2rem; }
+
+    /* Force light theme for alerts to keep them colored */
+    .alert {
+        --bs-bg-opacity: 1;
+        --bs-alert-bg: rgba(var(--bs-success-rgb), 0.1);
+        --bs-alert-color: var(--bs-success);
+        --bs-alert-border-color: rgba(var(--bs-success-rgb), 0.2);
+    }
+    .alert-success { 
+        background-color: #d1e7dd !important; 
+        color: #0f5132 !important; 
+        border-color: #badbcc !important; 
+    }
+    .alert-danger { 
+        background-color: #f8d7da !important; 
+        color: #842029 !important; 
+        border-color: #f5c2c7 !important; 
+    }
+    .alert-warning { 
+        background-color: #fff3cd !important; 
+        color: #664d03 !important; 
+        border-color: #ffecb5 !important; 
+    }
+    .alert-info { 
+        background-color: #cff4fc !important; 
+        color: #055160 !important; 
+        border-color: #b6effb !important; 
+    }
+    .alert-primary { 
+        background-color: #cfe2ff !important; 
+        color: #084298 !important; 
+        border-color: #bacbe6 !important; 
+    }
+
+    .hero { 
+      background-color: #e9f1fb; 
+      padding: 40px 0; 
+      border-radius: 16px; 
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+    }
+    .hero h1 { font-size: 2.5rem; font-weight: bold; color: #004080; }
+    .btn-primary { background-color: #007bff; border: none; transition: 0.3s ease; }
+    .btn-primary:hover { background-color: #0056b3; }
+    .footer { background-color: var(--footer-bg); padding: 30px 0; color: #555; }
+    .navbar-nav a { font-weight: 500; margin-left: 20px; transition: color 0.3s ease; }
+    .card-player:hover { transform: scale(1.05); box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); }
+    .dropdown-item:hover {
+      background-color: transparent !important;
+      color: inherit !important;
+    }
+
+    /* Loading overlay styles */
+    .loading-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .loading-overlay.active {
+      display: flex;
+      opacity: 1;
+    }
+    .spinner-border {
+      width: 3rem;
+      height: 3rem;
+      border-width: 0.4em;
+      color: #007bff; /* Matches your btn-primary color */
+    }
+    .loading-overlay .text-center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    #loading-message {
+      max-width: 80%;
+      font-weight: 500;
+      color: #fff;
+      opacity: 0;
+      transition: opacity 0.5s ease;
+    }
+    #loading-message.fade-out {
+      opacity: 0;
+    }
+    #loading-message.fade-in {
+      opacity: 1;
+    }
+    .swal2-container {
+      z-index: 10000; /* Higher than loading-overlay (9999) */
+    }
+
+    @media (min-width: 769px) {
+        .container, .container-lg, .container-md, .container-sm, .container-xl {
+            max-width: 1698px !important;
+        }
+    }
+
+    .hexagon-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .hexagon, .hexagon * {
+        position: relative;
+        width: 35px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: bold;
+        font-size: 16px;
+        text-align: center;
+        text-decoration: none !important;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    }
+
+    .hexagon span {
+        text-decoration: none !important;
+        display: inline-block;
+        width: auto;
+        height: auto;
+    }
+
+    a .hexagon, a:hover .hexagon, a .hexagon span, a:hover .hexagon span, a .hexagon *, a:hover .hexagon * {
+        text-decoration: none !important;
+    }
+
+    .no-underline, .no-underline:hover {
+        text-decoration: none !important;
+    }
+
+    .hexagon::before {
+        content: '';
+        position: absolute;
+        top: 2px;
+        left: 2px;
+        right: 2px;
+        bottom: 2px;
+        background: inherit;
+        border-radius: 5px;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+        z-index: -1;
+    }
+
+
+    .l5-cell {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+
+    .l5-value {
+      background-color: rgb(1, 166, 75);
+      color: white;
+      border-radius: 10%;
+      padding: 4px 6px;
+      display: inline-block;
+      min-width: 25px;
+      text-align: center;
+    }
+
+    .l5-progress {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 70%;
+      margin-top: 4px;
+    }
+
+    .l5-progress-bar {
+      width: 100%;
+      height: 4px;
+      background-color: rgb(51, 51, 51);
+      border-radius: 2px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .l5-progress-bar::before {
+      content: '';
+      display: block;
+      height: 100%;
+      width: inherit;
+      background-color: rgb(240, 154, 26);
+      border-radius: 2px;
+      width: var(--l5-percent, 0%);
+    }
+
+    .l5-percent-text {
+      font-size: 10px;
+      color: white;
+      margin-top: 2px;
+    }
+
+    thead.thead-sticky th {
+        position: sticky;
+        top: 0; /* sticky at the top */
+        background-color: #4576a5 !important; /* Dark blue background */
+        color: white !important;
+        z-index: 2; /* to stay above lines */
+    }
+
+
+
+
+    .form-control, .form-control-sm, .form-select, .form-select-sm, .form-check-input, input, select, textarea {
+        background-color: #397186 !important;
+        color: white !important;
+        border-color: #4a90e2 !important;
+    }
+
+    .form-check-input:checked {
+        background-color: #397186 !important;
+        border-color: #4a90e2 !important;
+    }
+
+    /* Accordion Custom Background */
+    .accordion-item, 
+    .accordion-button, 
+    .accordion-body {
+        background-color: #2b5478 !important;
+        color: white !important;
+    }
+
+    .accordion-button:not(.collapsed) {
+        background-color: #2b5478 !important;
+        color: white !important;
+        box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.1) !important;
+    }
+
+    .accordion-button::after {
+        filter: brightness(0) invert(1) !important;
+    }
+
+    .page-link {
+        background-color: #1a3a5a !important;
+        border-color: #2a557d !important;
+        color: #ffffff !important;
+    }
+    .page-item.active .page-link {
+        background-color: #2f5e8b !important;
+        border-color: #5d86ad !important;
+    }
+    .page-item.disabled .page-link {
+        background-color: #1a3a5a !important;
+        opacity: 0.6;
+        color: #ffffff !important;
+    }
+  </style>
+</head>
+<body>
+  <!-- Loading overlay -->
+  <div id="loading-overlay" class="loading-overlay">
+    <div class="text-center">
+      <div class="spinner-border" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+      <p id="loading-message" class="mt-3"></p>
+    </div>
+  </div>
+
+      <style>
+    .quest-nav {
+        background-color: #2B3B52 !important;
+        padding: 10px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .quest-nav .nav-link {
+        color: white !important;
+        font-weight: 900 !important;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-size: 14px;
+        padding: 10px 20px !important;
+    }
+    .quest-nav .nav-link:hover {
+        color: #2196F3 !important;
+    }
+    .quest-nav .navbar-brand img {
+        height: 35px;
+    }
+    .quest-logo-text {
+        color: white;
+        font-weight: 900;
+        font-size: 20px;
+        margin-left: 10px;
+        vertical-align: middle;
+    }
+    .quest-badge {
+        background: #2196F3;
+        color: white;
+        font-size: 10px;
+        padding: 2px 6px;
+        border-radius: 4px;
+        vertical-align: top;
+        margin-left: 5px;
+    }
+</style>
+
+<nav class="navbar navbar-expand-lg quest-nav shadow">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="https://sorarescore.github.io/website-test/">
+            <img src="https://sorarescore.github.io/website-test/images/logo.png" alt="Logo">
+            <span class="quest-logo-text">SORARE<span class="text-warning">QUEST</span><span class="quest-badge">BETA</span></span>
+        </a>
+
+        <button class="navbar-toggler border-white" type="button" data-bs-toggle="collapse" data-bs-target="#questNav">
+            <i class="fas fa-bars text-white"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="questNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="https://sorarescore.github.io/website-test/sorarequest.html">
+                        <i class="fas fa-map-marked-alt me-1"></i> QUEST MAP
+                    </a>
+                </li>
+                                    <li class="nav-item ms-lg-4">
+                        <span class="nav-link text-info">
+                            <i class="fas fa-user-circle me-1"></i> Compte demo
+                        </span>
+                    </li>
+                            </ul>
+        </div>
+    </div>
+</nav>
+  
+  <main class="py-3" style="min-height: 70vh;">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&display=swap" rel="stylesheet">
+<style>
+    .quest-dashboard {
+        min-height: calc(100vh - 60px);
+        color: white;
+        font-family: 'Montserrat', sans-serif;
+        padding: 40px 20px;
+    }
+
+    .quest-container {
+        max-width: 1400px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr 350px;
+        gap: 30px;
+    }
+
+    .map-section {
+        background-color :#2e4e7d;
+        background-size: cover;
+        border-radius: 20px;
+        padding: 20px 40px 40px 40px;
+        position: relative;
+        overflow-y: auto;
+        height: 1000px;
+        scrollbar-width: none; /* Firefox */
+    }
+
+    .map-section::-webkit-scrollbar {
+        display: none; /* Chrome/Safari */
+    }
+
+    .quest-map {
+        position: relative;
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 70px;
+        padding: 100px 0;
+        z-index: 1;
+        min-height: 1500px;
+    }
+
+    .level-node.grail {
+        background: linear-gradient(135deg, #FFD700, #FFA500);
+        box-shadow: 0 0 40px #FFD700;
+        transform: scale(1.5) !important;
+        border-color: #fff;
+    }
+
+    .level-node.grail i {
+        color: #fff;
+        font-size: 32px;
+    }
+
+    .prize-card-badge {
+        position: absolute;
+        top: -40px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: rgba(0, 0, 0, 0.8);
+        border: 1px solid #FFD700;
+        border-radius: 10px;
+        padding: 5px 10px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        z-index: 10;
+        white-space: nowrap;
+        animation: float 2s ease-in-out infinite;
+    }
+
+    @keyframes float {
+        0%, 100% { transform: translate(-50%, 0); }
+        50% { transform: translate(-50%, -10px); }
+    }
+
+    .prize-card-badge img {
+        width: 30px;
+        height: auto;
+    }
+
+    .prize-card-badge span {
+        font-size: 10px;
+        color: #FFD700;
+        font-weight: 900;
+    }
+
+    .map-path {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 0;
+    }
+
+    .quest-title {
+        font-size: 2rem !important;
+        text-align: center;
+        width: 100%;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+        letter-spacing: 4px;
+        font-weight: 900;
+        color: #fff;
+        text-shadow: 0 0 20px rgba(33, 150, 243, 0.5);
+    }
+
+    .level-node {
+        width: 80px;
+        height: 80px;
+        background: #333;
+        border-radius: 50%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        z-index: 2;
+        border: 4px solid #1a0b2e;
+        transition: all 0.3s;
+        font-weight: 900;
+    }
+
+    .level-node i {
+        font-size: 24px;
+        margin-bottom: 2px;
+    }
+
+    .level-node span {
+        font-size: 14px;
+    }
+
+    .level-node:nth-child(even) {
+        transform: translateX(-160px);
+    }
+
+    .level-node:nth-child(odd) {
+        transform: translateX(160px);
+    }
+
+    .level-node.completed {
+        background: linear-gradient(135deg, #4CAF50, #2E7D32);
+        box-shadow: 0 0 20px #4CAF50;
+        border-color: #fff;
+    }
+
+    .level-node.active {
+        background: linear-gradient(135deg, #2196F3, #1565C0);
+        box-shadow: 0 0 30px #2196F3;
+        transform: scale(1.3) !important;
+        z-index: 3;
+        border-color: #fff;
+    }
+    
+    .level-node.active:nth-child(even) { transform: translateX(-160px) scale(1.3) !important; }
+    .level-node.active:nth-child(odd) { transform: translateX(160px) scale(1.3) !important; }
+
+    .level-info {
+        position: absolute;
+        width: 200px;
+        text-align: center;
+    }
+
+    .level-node:nth-child(even) .level-info {
+        right: 90px;
+        text-align: right;
+    }
+
+    .level-node:nth-child(odd) .level-info {
+        left: 90px;
+        text-align: left;
+    }
+
+    .level-info h4 {
+        margin: 0;
+        font-size: 12px;
+        color: #aaa;
+        text-transform: uppercase;
+    }
+
+    .level-info p {
+        margin: 0;
+        font-size: 16px;
+        font-weight: 900;
+        color: #fff;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    }
+
+    .user-avatar {
+        position: absolute;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        border: 2px solid white;
+        overflow: hidden;
+        background: #444;
+        transition: all 0.5s ease;
+    }
+
+    .friend-avatar {
+        position: absolute;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        border: 2px solid #FF9800;
+        overflow: hidden;
+        background: #444;
+    }
+
+    .level-node:nth-child(even) .friend-avatar {
+        left: 80px;
+    }
+
+    .level-node:nth-child(odd) .friend-avatar {
+        right: 80px;
+    }
+
+    .sidebar {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .side-card {
+        background: #1f4566;
+        border-radius: 15px;
+        padding: 20px;
+    }
+
+    .mission-status {
+        text-align: center;
+        padding: 20px;
+        border-radius: 15px;
+        background: #72356c;
+        margin-bottom: 20px;
+    }
+
+    .btn-quest {
+        background: #4CAF50;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        padding: 12px 20px;
+        font-weight: 900;
+        width: 100%;
+        text-transform: uppercase;
+        margin-top: 15px;
+        text-decoration: none;
+        display: block;
+        text-align: center;
+    }
+
+    .btn-quest:hover {
+        background: #45a049;
+        color: white;
+    }
+
+    .leaderboard-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .rank {
+        width: 25px;
+        font-weight: 900;
+        color: #2196F3;
+    }
+
+    .player-search {
+        position: relative;
+    }
+
+    #search-results {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #2a1b3d;
+        border-radius: 0 0 10px 10px;
+        z-index: 100;
+        max-height: 200px;
+        overflow-y: auto;
+    }
+
+    .search-item {
+        padding: 10px;
+        cursor: pointer;
+    }
+
+    .search-item:hover {
+        background: rgba(255, 255, 255, 0.1);
+    }
+
+    .history-item {
+        cursor: pointer;
+        transition: background 0.2s;
+        border-bottom: 1px solid rgba(255,255,255,0.05);
+        padding: 12px 10px;
+        border-radius: 8px;
+    }
+
+    .history-item:hover {
+        background: rgba(255, 255, 255, 0.05);
+    }
+
+    .friend-item:hover {
+        background: rgba(255, 255, 255, 0.1);
+    }
+
+    /* Modal Styles */
+    .modal-content {
+        background-color: #1a0b2e;
+        color: white;
+        border: 1px solid #2196F3;
+        border-radius: 15px;
+    }
+
+    .modal-header {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .modal-footer {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .friend-history-entry {
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 10px;
+        padding: 15px;
+        margin-bottom: 15px;
+    }
+
+    .friend-history-entry .level-badge {
+        background: #2196F3;
+        color: white;
+        padding: 2px 8px;
+        border-radius: 5px;
+        font-size: 0.8rem;
+        font-weight: bold;
+    }
+
+    .friend-history-entry .status-badge {
+        font-size: 0.7rem;
+        padding: 2px 6px;
+    }
+
+    .mission-details {
+        display: none;
+        background: rgba(0, 0, 0, 0.2);
+        margin-top: 10px;
+        padding: 10px;
+        border-radius: 8px;
+        font-size: 0.8rem;
+    }
+
+    .history-item.active .mission-details {
+        display: block;
+    }
+
+    .btn-view-all {
+        background: transparent;
+        color: #2196F3;
+        border: 1px solid #2196F3;
+        border-radius: 8px;
+        padding: 8px;
+        width: 100%;
+        font-weight: bold;
+        text-transform: uppercase;
+        font-size: 0.75rem;
+        margin-top: 15px;
+        transition: all 0.3s;
+        text-decoration: none;
+        display: block;
+        text-align: center;
+    }
+
+    .btn-view-all:hover {
+        background: #2196F3;
+        color: white;
+        text-decoration: none;
+    }
+
+    /* Mobile responsiveness */
+    @media (max-width: 992px) {
+        .quest-container {
+            grid-template-columns: 1fr;
+            width: 100%;
+            max-width: 100%;
+            padding: 0;
+            gap: 20px;
+        }
+
+        .quest-dashboard {
+            padding: 20px 10px;
+        }
+        
+        .sidebar {
+            order: 2;
+        }
+        
+        .card.w-100 {
+            order: 1;
+            width: 100% !important;
+            margin: 0;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .quest-dashboard {
+            padding: 20px 10px;
+        }
+
+        .map-section {
+            padding: 20px 10px;
+            height: 450px;
+            border-radius: 15px;
+        }
+
+        .quest-map {
+            gap: 50px;
+            padding: 50px 0;
+            min-height: 1200px;
+        }
+
+        .level-node {
+            width: 60px;
+            height: 60px;
+        }
+
+        .level-node i {
+            font-size: 18px;
+        }
+
+        .level-node span {
+            font-size: 12px;
+        }
+
+        .level-node:nth-child(even) {
+            transform: translateX(-50px);
+        }
+
+        .level-node:nth-child(odd) {
+            transform: translateX(50px);
+        }
+
+        .level-node.active:nth-child(even) {
+            transform: translateX(-50px) scale(1.3) !important;
+        }
+
+        .level-node.active:nth-child(odd) {
+            transform: translateX(50px) scale(1.3) !important;
+        }
+
+        .level-info {
+            width: 100px;
+        }
+
+        .level-node:nth-child(even) .level-info {
+            right: 65px;
+        }
+
+        .level-node:nth-child(odd) .level-info {
+            left: 65px;
+        }
+
+        .level-info p {
+            font-size: 12px;
+        }
+
+        .level-info h4 {
+            font-size: 10px;
+        }
+
+        .user-avatar {
+            width: 40px;
+            height: 40px;
+        }
+
+        .friend-avatar {
+            width: 30px;
+            height: 30px;
+        }
+
+        .level-node:nth-child(even) .friend-avatar {
+            left: 60px;
+        }
+
+        .level-node:nth-child(odd) .friend-avatar {
+            right: 60px;
+        }
+        
+        .quest-title {
+            font-size: 1.2rem !important;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .prize-card-badge {
+            top: -35px;
+            padding: 3px 6px;
+        }
+
+        .prize-card-badge img {
+            width: 20px;
+        }
+
+        .prize-card-badge span {
+            font-size: 8px;
+        }
+    }
+</style>
+
+<div class="quest-dashboard">
+    <div class="quest-container">
+        <div class="card w-100">
+            <div class="card-header quest-title">MY PROGRESSION</div>
+            <div class="map-section">
+                <div class="quest-map" id="quest-map">
+                    <div class="map-path">
+                        <svg width="100%" height="100%" id="path-svg" style="overflow: visible;">
+                            <path id="zigzag-path" d="" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="6" stroke-dasharray="10,10" />
+                        </svg>
+                    </div>
+                    
+                    
+                                                                    <div class="level-node  completed" id="level-node-1">
+                            <i class="fas fa-star "></i>
+                            <span>1</span>
+                            
+                            
+                            <div class="level-info">
+                                <h4>LEVEL 1</h4>
+                                <p>First Step</p>
+                            </div>
+
+                            
+                                                                                                                                                                                                                                        </div>
+                                                                    <div class="level-node  completed" id="level-node-2">
+                            <i class="fas fa-fire "></i>
+                            <span>2</span>
+                            
+                            
+                            <div class="level-info">
+                                <h4>LEVEL 2</h4>
+                                <p>Solid Performance</p>
+                            </div>
+
+                            
+                                                                                                                                                            <div class="friend-avatar" title="manager-demo-03" onclick="showFriendHistory(3)" style="cursor: pointer;">
+                                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=manager-demo-03" width="100%">
+                                    </div>
+                                                                                                                                                </div>
+                                                                    <div class="level-node  completed" id="level-node-3">
+                            <i class="fas fa-bolt "></i>
+                            <span>3</span>
+                            
+                            
+                            <div class="level-info">
+                                <h4>LEVEL 3</h4>
+                                <p>The Scorer</p>
+                            </div>
+
+                            
+                                                                                                <div class="friend-avatar" title="manager-demo-02" onclick="showFriendHistory(2)" style="cursor: pointer;">
+                                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=manager-demo-02" width="100%">
+                                    </div>
+                                                                                                                                                                                                            </div>
+                                                                    <div class="level-node  active" id="level-node-4">
+                            <i class="fas fa-rocket fa-beat"></i>
+                            <span>4</span>
+                            
+                            
+                            <div class="level-info">
+                                <h4>LEVEL 4</h4>
+                                <p>2 players</p>
+                            </div>
+
+                                                            <div class="user-avatar" title="You">
+                                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=compte-demo" width="100%">
+                                </div>
+                            
+                                                                                                                                                                                                                                        </div>
+                                                                    <div class="level-node  " id="level-node-5">
+                            <i class="fas fa-trophy "></i>
+                            <span>5</span>
+                            
+                            
+                            <div class="level-info">
+                                <h4>LEVEL 5</h4>
+                                <p>Great perf</p>
+                            </div>
+
+                            
+                                                                                                                                                                                                                                        </div>
+                                                                    <div class="level-node  " id="level-node-6">
+                            <i class="fas fa-medal "></i>
+                            <span>6</span>
+                            
+                            
+                            <div class="level-info">
+                                <h4>LEVEL 6</h4>
+                                <p>Clean Sheet Wall</p>
+                            </div>
+
+                            
+                                                                                                                                                                                                                                        </div>
+                                                                    <div class="level-node  " id="level-node-7">
+                            <i class="fas fa-medal "></i>
+                            <span>7</span>
+                            
+                            
+                            <div class="level-info">
+                                <h4>LEVEL 7</h4>
+                                <p>Offensive Threat</p>
+                            </div>
+
+                            
+                                                                                                                                                                                                                                        </div>
+                                                                    <div class="level-node  " id="level-node-8">
+                            <i class="fas fa-medal "></i>
+                            <span>8</span>
+                            
+                            
+                            <div class="level-info">
+                                <h4>LEVEL 8</h4>
+                                <p>Consistent Star</p>
+                            </div>
+
+                            
+                                                                                                                                                                                                                                        </div>
+                                                                    <div class="level-node  " id="level-node-9">
+                            <i class="fas fa-medal "></i>
+                            <span>9</span>
+                            
+                            
+                            <div class="level-info">
+                                <h4>LEVEL 9</h4>
+                                <p>Double Trouble</p>
+                            </div>
+
+                            
+                                                                                                                                                                                                                                        </div>
+                                                                    <div class="level-node  " id="level-node-10">
+                            <i class="fas fa-medal "></i>
+                            <span>10</span>
+                            
+                            
+                            <div class="level-info">
+                                <h4>LEVEL 10</h4>
+                                <p>Elite Performance</p>
+                            </div>
+
+                            
+                                                                                                                                                                                                                                        </div>
+                                                                    <div class="level-node  " id="level-node-11">
+                            <i class="fas fa-medal "></i>
+                            <span>11</span>
+                            
+                            
+                            <div class="level-info">
+                                <h4>LEVEL 11</h4>
+                                <p>Midfield Maestro</p>
+                            </div>
+
+                            
+                                                                                                                                                                                                                                        </div>
+                                                                    <div class="level-node  " id="level-node-12">
+                            <i class="fas fa-medal "></i>
+                            <span>12</span>
+                            
+                            
+                            <div class="level-info">
+                                <h4>LEVEL 12</h4>
+                                <p>Defensive Masterclass</p>
+                            </div>
+
+                            
+                                                                                                                                                                                                                                        </div>
+                                                                    <div class="level-node  " id="level-node-13">
+                            <i class="fas fa-medal "></i>
+                            <span>13</span>
+                            
+                            
+                            <div class="level-info">
+                                <h4>LEVEL 13</h4>
+                                <p>Two good perfs</p>
+                            </div>
+
+                            
+                                                                                                                                                                                                                                        </div>
+                                                                    <div class="level-node  " id="level-node-14">
+                            <i class="fas fa-medal "></i>
+                            <span>14</span>
+                            
+                            
+                            <div class="level-info">
+                                <h4>LEVEL 14</h4>
+                                <p>The Perfectionist</p>
+                            </div>
+
+                            
+                                                                                                                                                                                                                                        </div>
+                                                                    <div class="level-node grail " id="level-node-15">
+                            <i class="fas fa-crown "></i>
+                            <span>15</span>
+                            
+                                                            <div class="prize-card-badge">
+                                    <img src="images/bundle2.png" alt="Prize">
+                                    <span>The Grail</span>
+                                </div>
+                            
+                            <div class="level-info">
+                                <h4>LEVEL 15</h4>
+                                <p>THE GRAIL</p>
+                            </div>
+
+                            
+                                                                                                                                                                                                                                        </div>
+                                    </div>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <div class="mission-status">
+                <h4 class="mb-0">ACTIVE MISSION</h4>
+                <p class="mb-0">Level 4: 2 players</p>
+                <small>Select a defender with low l10 (less than 50) how score more than 60 and a forward how score 50</small>
+                
+                                    <a href="https://sorarescore.github.io/website-test/sorarequest/lineup.html" class="btn-quest mt-3">
+                        SELECT PLAYER
+                    </a>
+                            </div>
+
+            <div class="side-card">
+                <h5 class="mb-3">MISSION HISTORY</h5>
+                <div style="max-height: 400px; overflow-y: auto;">
+                                            <p class="text-muted text-center small">No history yet</p>
+                                    </div>
+                            </div>
+
+            <div class="side-card">
+                <h5 class="mb-3">LEADERBOARD</h5>
+                                    <div class="leaderboard-item " 
+                         >
+                        <span class="rank">1</span>
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=compte-demo" width="30" height="30" class="rounded-circle mr-2">
+                        <div style="flex: 1">
+                            <div class="font-weight-bold">Compte demo</div>
+                            <small class="text-muted">Level 4</small>
+                        </div>
+                    </div>
+                                    <div class="leaderboard-item friend-item" 
+                          onclick="showFriendHistory(2)" style="cursor: pointer;" >
+                        <span class="rank">2</span>
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=manager-demo-02" width="30" height="30" class="rounded-circle mr-2">
+                        <div style="flex: 1">
+                            <div class="font-weight-bold">Manager demo 02</div>
+                            <small class="text-muted">Level 3</small>
+                        </div>
+                    </div>
+                                    <div class="leaderboard-item friend-item" 
+                          onclick="showFriendHistory(3)" style="cursor: pointer;" >
+                        <span class="rank">3</span>
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=manager-demo-03" width="30" height="30" class="rounded-circle mr-2">
+                        <div style="flex: 1">
+                            <div class="font-weight-bold">Manager demo 03</div>
+                            <small class="text-muted">Level 2</small>
+                        </div>
+                    </div>
+                            </div>
+
+            <div class="side-card">
+                <h5 class="mb-3">ADD FRIENDS</h5>
+                <div class="player-search">
+                    <input type="text" id="manager-search" class="form-control bg-dark text-white border-0" placeholder="Search manager...">
+                    <div id="search-results"></div>
+                </div>
+                
+                <div class="mt-3">
+                    <h6>My Friends</h6>
+                                            <div class="d-flex align-items-center gap-2 mb-2 p-2 rounded hover-bg-dark cursor-pointer friend-item" onclick="showFriendHistory(2)" style="transition: all 0.3s; cursor: pointer;">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=manager-demo-02" width="30" height="30" class="rounded-circle">
+                            <div style="flex: 1">
+                                <div class="font-weight-bold" style="font-size: 0.9rem;">Manager demo 02</div>
+                                <div class="text-muted" style="font-size: 0.75rem;">Level 3</div>
+                            </div>
+                        </div>
+                                            <div class="d-flex align-items-center gap-2 mb-2 p-2 rounded hover-bg-dark cursor-pointer friend-item" onclick="showFriendHistory(3)" style="transition: all 0.3s; cursor: pointer;">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=manager-demo-03" width="30" height="30" class="rounded-circle">
+                            <div style="flex: 1">
+                                <div class="font-weight-bold" style="font-size: 0.9rem;">Manager demo 03</div>
+                                <div class="text-muted" style="font-size: 0.75rem;">Level 2</div>
+                            </div>
+                        </div>
+                                            <div class="d-flex align-items-center gap-2 mb-2 p-2 rounded hover-bg-dark cursor-pointer friend-item" onclick="showFriendHistory(4)" style="transition: all 0.3s; cursor: pointer;">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=manager-demo-04" width="30" height="30" class="rounded-circle">
+                            <div style="flex: 1">
+                                <div class="font-weight-bold" style="font-size: 0.9rem;">Manager demo 04</div>
+                                <div class="text-muted" style="font-size: 0.75rem;">Level 1</div>
+                            </div>
+                        </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Friend History Modal -->
+<div class="modal fade" id="friendHistoryModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title d-flex align-items-center gap-3">
+                    <img id="friend-modal-avatar" src="" width="40" height="40" class="rounded-circle border border-primary">
+                    <span id="friend-modal-username"></span>
+                    <span id="friend-modal-level" class="badge bg-primary"></span>
+                </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" style="max-height: 70vh; overflow-y: auto;">
+                <div id="friend-history-content">
+                    <!-- Loaded via JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const searchInput = document.getElementById('manager-search');
+    const resultsContainer = document.getElementById('search-results');
+
+    searchInput.addEventListener('input', function() {
+        const query = this.value;
+        if (query.length < 3) {
+            resultsContainer.innerHTML = '';
+            return;
+        }
+
+        fetch(`https://sorarescore.github.io/website-test/sorarequest/search-manager?q=${query}`)
+            .then(res => res.json())
+            .then(data => {
+                resultsContainer.innerHTML = '';
+                data.forEach(user => {
+                    const div = document.createElement('div');
+                    div.className = 'search-item d-flex align-items-center gap-2';
+                    const imgUrl = user.profile_image || `https://api.dicebear.com/7.x/avataaars/svg?seed=${user.sorare_username}`;
+                    div.innerHTML = `<img src="${imgUrl}" width="25" height="25" class="rounded-circle"> ${user.sorare_username}`;
+                    div.onclick = () => addFriend(user.id);
+                    resultsContainer.appendChild(div);
+                });
+            });
+    });
+
+    function addFriend(userId) {
+        const form = document.createElement('form');
+        form.method = 'POST';
+        form.action = '#' data-page-absente='/sorarequest/add-friend';
+        form.innerHTML = `
+            <input type="hidden" name="_token" value="" autocomplete="off">            <input type="hidden" name="user_id" value="${userId}">
+        `;
+        document.body.appendChild(form);
+        form.submit();
+    }
+
+    function showFriendHistory(friendId) {
+        const content = document.getElementById('friend-history-content');
+        content.innerHTML = '<div class="text-center p-5"><i class="fas fa-spinner fa-spin fa-2x"></i><p class="mt-2">Loading journey...</p></div>';
+        
+        const modal = new bootstrap.Modal(document.getElementById('friendHistoryModal'));
+        modal.show();
+
+        fetch(`https://sorarescore.github.io/website-test/sorarequest/friend/${friendId}/history`)
+            .then(res => res.json())
+            .then(data => {
+                if (data.error) {
+                    content.innerHTML = `<div class="alert alert-danger">${data.error}</div>`;
+                    return;
+                }
+
+                document.getElementById('friend-modal-avatar').src = data.user.profile_image;
+                document.getElementById('friend-modal-username').textContent = data.user.sorare_username;
+                document.getElementById('friend-modal-level').textContent = `LEVEL ${data.user.level}`;
+
+                if (data.history.length === 0) {
+                    content.innerHTML = '<div class="text-center p-5 text-muted">No mission history yet.</div>';
+                    return;
+                }
+
+                let html = '';
+                data.history.forEach(entry => {
+                    const statusBadge = entry.status === 'won' ? 
+                        '<span class="badge bg-success status-badge">WON</span>' : 
+                        '<span class="badge bg-danger status-badge">FAILED</span>';
+
+                    html += `
+                        <div class="friend-history-entry">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="level-badge">LEVEL ${entry.level_number}</span>
+                                ${statusBadge}
+                            </div>
+                            <h6 class="mb-3">${entry.mission_title}</h6>
+                            <div class="d-flex gap-3 flex-wrap">
+                                ${entry.players.map(p => `
+                                    <div class="d-flex align-items-center gap-2">
+                                        <img src="${p.picture}" width="30" height="30" class="rounded-circle border border-secondary">
+                                        <div style="font-size: 0.8rem">
+                                            <div class="font-weight-bold">${p.name}</div>
+                                            <div class="text-info">${p.score || 'N/A'} pts</div>
+                                        </div>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </div>
+                    `;
+                });
+                content.innerHTML = html;
+            })
+            .catch(err => {
+                content.innerHTML = '<div class="alert alert-danger">An error occurred while loading.</div>';
+            });
+    }
+
+    function drawPath() {
+        const nodes = document.querySelectorAll('.level-node');
+        const path = document.getElementById('zigzag-path');
+        const map = document.getElementById('quest-map');
+        const mapSection = document.querySelector('.map-section');
+        const activeNode = document.querySelector('.level-node.active');
+        
+        if (nodes.length < 2) return;
+
+        const mapRect = map.getBoundingClientRect();
+        let d = "";
+
+        nodes.forEach((node, index) => {
+            const rect = node.getBoundingClientRect();
+            const x = rect.left - mapRect.left + (rect.width / 2);
+            const y = rect.top - mapRect.top + (rect.height / 2);
+
+            if (index === 0) {
+                d += `M ${x} ${y}`;
+            } else {
+                d += ` L ${x} ${y}`;
+            }
+        });
+
+        path.setAttribute('d', d);
+    }
+
+    // Zigzag Path Generator
+    window.addEventListener('load', function() {
+        const mapSection = document.querySelector('.map-section');
+        const activeNode = document.querySelector('.level-node.active');
+
+        // Auto-scroll to active level
+        if (activeNode) {
+            const scrollTop = (activeNode.offsetTop - mapSection.offsetTop) - (mapSection.clientHeight / 2) + (activeNode.clientHeight / 2);
+            mapSection.scrollTo({
+                top: scrollTop,
+                behavior: 'smooth'
+            });
+        }
+
+        drawPath();
+    });
+
+    window.addEventListener('resize', drawPath);
+</script>
+  </main>
+
+      <style>
+    .quest-footer {
+        background-color: #2B3B52 !important;
+        color: #fff !important;
+        padding: 40px 0;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        font-family: 'Montserrat', sans-serif;
+    }
+    .quest-footer a {
+        color: #2196F3 !important;
+        text-decoration: none;
+        font-weight: 900;
+        transition: 0.2s;
+    }
+    .quest-footer a:hover {
+        color: #fff !important;
+    }
+    .quest-footer .social-link {
+        background: rgba(255,255,255,0.1);
+        padding: 10px 15px;
+        border-radius: 8px;
+        color: #fff !important;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    .quest-footer .social-link:hover {
+        background: #2196F3;
+        color: #fff !important;
+        transform: translateY(-3px);
+    }
+</style>
+
+<footer class="quest-footer">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-10 text-center text-md-start mb-4 mb-md-0">
+                <div class="h4 fw-bold mb-1" style="font-weight: 900; letter-spacing: 2px;">SORAREQUEST</div>
+                <div class="small text-white fw-bold text-uppercase">Level up your manager skills</div>
+            </div>
+            
+            <div class="col-md-2 text-center mb-4 mb-md-0">
+                <div class="d-flex justify-content-center gap-3">
+                    <a href="https://x.com/SorareScore" target="_blank" class="social-link">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://discord.com/channels/1407330134276444261" target="_blank" class="social-link">
+                        <i class="fab fa-discord"></i>
+                    </a>
+                    <a href="https://www.youtube.com/@SorareScore" target="_blank" class="social-link">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-4 pt-4 border-top border-white small text-white opacity-50">
+            &copy; 2026 SORARESCORE - SORAREQUEST PROJECT.
+        </div>
+    </div>
+</footer>
+  
+  <!-- CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/css/tom-select.css" rel="stylesheet">
+
+  <!-- JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" 
+          integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" 
+          crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/js/tom-select.complete.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <script>
+      document.addEventListener('DOMContentLoaded', function() {
+
+          
+          
+                });
+  </script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const loadingOverlay = document.getElementById('loading-overlay');
+      const loadingMessage = document.getElementById('loading-message');
+      let loadingTimeout;
+      let messageInterval;
+
+      // Array of friendly messages
+      const messages = [
+        "Lacing up the cleats, just a sec!",
+        "The ref’s checking VAR, almost there!",
+        "Dribbling past bugs to get you sorted!",
+        "Penalty kick in progress, hold still!",
+        "The coach is tweaking the tactics, hang tight!",
+        "Pumping up the ball, nearly ready!"
+      ];
+
+      // Function to rotate messages
+      function rotateMessage() {
+        if (!loadingOverlay.classList.contains('active')) return;
+        loadingMessage.classList.add('fade-out');
+        setTimeout(() => {
+          const randomMessage = messages[Math.floor(Math.random() * messages.length)];
+          loadingMessage.textContent = randomMessage;
+          loadingMessage.classList.remove('fade-out');
+          loadingMessage.classList.add('fade-in');
+        }, 500); // Match fade-out duration
+      }
+
+      // Function to show loading overlay with message rotation
+      function showLoading() {
+        clearTimeout(loadingTimeout);
+        clearInterval(messageInterval);
+        loadingOverlay.classList.add('active');
+        rotateMessage(); // Show initial message
+        messageInterval = setInterval(rotateMessage, 10000); // Rotate every 10 seconds
+        // Auto-hide after 120 seconds if something goes wrong
+        loadingTimeout = setTimeout(() => {
+          hideLoading();
+        }, 1200000);
+      }
+
+      // Function to hide loading overlay
+      function hideLoading() {
+        clearTimeout(loadingTimeout);
+        clearInterval(messageInterval);
+        loadingOverlay.classList.remove('active');
+        loadingMessage.textContent = ''; // Clear message
+      }
+
+      // Show loading indicator on link clicks (only for navigation links)
+      document.querySelectorAll('a[href]').forEach(link => {
+        link.addEventListener('click', function (event) {
+          // Skip links that don't trigger page navigation or are excluded
+          if (
+            this.target === '_blank' ||
+            this.href.includes('javascript:') ||
+            this.href.includes('#') ||
+            this.download ||
+            this.classList.contains('no-loading') ||
+            this.closest('.delete-form') // Exclude delete buttons
+          ) {
+            return;
+          }
+          showLoading();
+        });
+      });
+
+      // Show loading indicator on form submissions (exclude delete forms)
+      document.querySelectorAll('form').forEach(form => {
+        form.addEventListener('submit', function (event) {
+          // Skip forms with no-loading class or delete forms
+          if (
+            form.classList.contains('no-loading') ||
+            form.classList.contains('delete-form')
+          ) {
+            return;
+          }
+          showLoading();
+        });
+      });
+
+      // Hide loading indicator when the page is fully loaded
+      window.addEventListener('load', hideLoading);
+
+      // Handle browser back/forward navigation (cached pages)
+      window.addEventListener('pageshow', function (event) {
+        if (event.persisted) {
+          hideLoading();
+        }
+      });
+
+      // Ensure overlay is hidden after AJAX or programmatic form submissions
+      document.addEventListener('submit', function (event) {
+        const form = event.target;
+        if (form.classList.contains('delete-form')) {
+          // For delete forms, hide overlay after SweetAlert confirmation
+          setTimeout(hideLoading, 0);
+        }
+      });
+    });
+  </script>
+
+  <script>
+    document.documentElement.setAttribute('data-bs-theme', 'dark');
+  </script>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (!window.Capacitor || !window.Capacitor.isNativePlatform()) return;
+
+      const PushNotifications = window.Capacitor.Plugins.PushNotifications;
+      if (!PushNotifications) return;
+
+      function saveDeviceToken(token) {
+        fetch('https://sorarescore.github.io/website-test/save-device-token', {
+          method: 'POST',
+          credentials: 'same-origin',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json',
+            'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').content,
+          },
+          body: JSON.stringify({ device_token: token }),
+        }).catch(() => {});
+      }
+
+      PushNotifications.addListener('registration', function (token) {
+        saveDeviceToken(token.value);
+      });
+
+      PushNotifications.addListener('registrationError', function (error) {
+        console.error('Push registration error', error);
+      });
+
+      PushNotifications.addListener('pushNotificationActionPerformed', function (action) {
+        const url = action.notification && action.notification.data && action.notification.data.url;
+        if (url) window.location.href = url;
+      });
+
+      PushNotifications.requestPermissions().then(function (result) {
+        if (result.receive === 'granted') {
+          PushNotifications.register();
+        }
+      });
+    });
+  </script>
+  
+  <script src="https://sorarescore.github.io/website-test/site_test.js?v=71a224fa"></script></body>
+</html>

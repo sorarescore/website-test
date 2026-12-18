@@ -1,0 +1,2414 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head><meta name="robots" content="noindex,nofollow">
+  <meta name="ga-site-verification" content="tRq6KarMtxjZ_Brir7W8FtxP" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO Meta Tags -->
+  <title>SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare</title>
+  <meta name="description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta name="keywords" content="Sorare, SorareScore, Sorare statistics, Sorare data, Sorare predictions, team optimization, fantasy football, player analysis, Sorare scouting, Sorare cards, Sorare strategy, Sorare tools, Sorare data, Sorare stats, Sorare predictions, Sorare analytics, Sorare optimization, fantasy football tools, football data, lineup builder, Sorare player stats, Sorare insights, football predictions">
+  <meta name="author" content="SorareScore">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:title" content="SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare">
+  <meta property="og:description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta property="og:image" content="https://sorarescore.github.io/website-test/images/og-image.jpg">
+  <meta property="og:url" content="https://sorarescore.github.io/website-test/leagues/mlspa/2026">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare">
+  <meta name="twitter:description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta name="twitter:image" content="https://sorarescore.github.io/website-test/images/og-image.jpg">
+  <meta name="csrf-token" content="">
+      
+    <meta name="sorarescore-extension-token" content="21PUGSFspY6SmdivvND8AqFRJE57DUborbC9e1rSba8j8hMcGYjGMGow4gtH2C6W">
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1JT02JBBT5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-1JT02JBBT5');
+  </script>
+
+  <!-- Fonts, Bootstrap & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+  <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js'></script>
+
+  
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--bs-body-color);
+      min-height: 100vh;
+      position: relative;
+              background: linear-gradient(to bottom, #4794ce, #225da0) !important;
+            background-attachment: fixed !important;
+    }
+
+        body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-image: url('https://sorarescore.github.io/website-test/images/field.jpg');
+      background-size: cover;
+      background-position: center bottom;
+      opacity: 0.3;
+      z-index: -1;
+      pointer-events: none;
+    }
+    
+
+    /* Soften blocks */
+    .card, 
+    .landing-card, 
+    .how-it-works,
+    .comp-card {
+        background: linear-gradient(135deg, #1b4060 0%, #2b5478 100%) !important;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1) !important;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3) !important;
+        border-radius: 16px !important;
+    }
+
+    .card-header {        
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05) !important;
+        border-top-left-radius: 16px !important;
+        border-top-right-radius: 16px !important;
+    }
+
+    .list-group-item {
+        background-color: transparent !important;
+        border-color: rgba(0, 0, 0, 0.05) !important;
+    }
+
+    .bg-light-grey {
+        background-color: rgba(255, 255, 255, 0.4) !important;
+    }
+
+    h1, 
+    h2, 
+    h3, 
+    h4, 
+    h5, 
+    h6,
+    .draft-title,
+    .section-title,
+    .how-title,
+    .draft-logo,
+    .logo-main,
+    .logo-sub {
+        color: #ffffff !important;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+        font-weight: 800 !important;
+        letter-spacing: -0.02em;
+    }
+
+    .logo-sub::before, 
+    .logo-sub::after {
+        background: #ffffff !important;
+    }
+
+    .logo-mascot { height: 80px; }
+    .navbar-brand { font-weight: 600; font-size: 1.2rem; }
+
+    /* Force light theme for alerts to keep them colored */
+    .alert {
+        --bs-bg-opacity: 1;
+        --bs-alert-bg: rgba(var(--bs-success-rgb), 0.1);
+        --bs-alert-color: var(--bs-success);
+        --bs-alert-border-color: rgba(var(--bs-success-rgb), 0.2);
+    }
+    .alert-success { 
+        background-color: #d1e7dd !important; 
+        color: #0f5132 !important; 
+        border-color: #badbcc !important; 
+    }
+    .alert-danger { 
+        background-color: #f8d7da !important; 
+        color: #842029 !important; 
+        border-color: #f5c2c7 !important; 
+    }
+    .alert-warning { 
+        background-color: #fff3cd !important; 
+        color: #664d03 !important; 
+        border-color: #ffecb5 !important; 
+    }
+    .alert-info { 
+        background-color: #cff4fc !important; 
+        color: #055160 !important; 
+        border-color: #b6effb !important; 
+    }
+    .alert-primary { 
+        background-color: #cfe2ff !important; 
+        color: #084298 !important; 
+        border-color: #bacbe6 !important; 
+    }
+
+    .hero { 
+      background-color: #e9f1fb; 
+      padding: 40px 0; 
+      border-radius: 16px; 
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+    }
+    .hero h1 { font-size: 2.5rem; font-weight: bold; color: #004080; }
+    .btn-primary { background-color: #007bff; border: none; transition: 0.3s ease; }
+    .btn-primary:hover { background-color: #0056b3; }
+    .footer { background-color: var(--footer-bg); padding: 30px 0; color: #555; }
+    .navbar-nav a { font-weight: 500; margin-left: 20px; transition: color 0.3s ease; }
+    .card-player:hover { transform: scale(1.05); box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); }
+    .dropdown-item:hover {
+      background-color: transparent !important;
+      color: inherit !important;
+    }
+
+    /* Loading overlay styles */
+    .loading-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .loading-overlay.active {
+      display: flex;
+      opacity: 1;
+    }
+    .spinner-border {
+      width: 3rem;
+      height: 3rem;
+      border-width: 0.4em;
+      color: #007bff; /* Matches your btn-primary color */
+    }
+    .loading-overlay .text-center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    #loading-message {
+      max-width: 80%;
+      font-weight: 500;
+      color: #fff;
+      opacity: 0;
+      transition: opacity 0.5s ease;
+    }
+    #loading-message.fade-out {
+      opacity: 0;
+    }
+    #loading-message.fade-in {
+      opacity: 1;
+    }
+    .swal2-container {
+      z-index: 10000; /* Higher than loading-overlay (9999) */
+    }
+
+    @media (min-width: 769px) {
+        .container, .container-lg, .container-md, .container-sm, .container-xl {
+            max-width: 1698px !important;
+        }
+    }
+
+    .hexagon-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .hexagon, .hexagon * {
+        position: relative;
+        width: 35px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: bold;
+        font-size: 16px;
+        text-align: center;
+        text-decoration: none !important;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    }
+
+    .hexagon span {
+        text-decoration: none !important;
+        display: inline-block;
+        width: auto;
+        height: auto;
+    }
+
+    a .hexagon, a:hover .hexagon, a .hexagon span, a:hover .hexagon span, a .hexagon *, a:hover .hexagon * {
+        text-decoration: none !important;
+    }
+
+    .no-underline, .no-underline:hover {
+        text-decoration: none !important;
+    }
+
+    .hexagon::before {
+        content: '';
+        position: absolute;
+        top: 2px;
+        left: 2px;
+        right: 2px;
+        bottom: 2px;
+        background: inherit;
+        border-radius: 5px;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+        z-index: -1;
+    }
+
+
+    .l5-cell {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+
+    .l5-value {
+      background-color: rgb(1, 166, 75);
+      color: white;
+      border-radius: 10%;
+      padding: 4px 6px;
+      display: inline-block;
+      min-width: 25px;
+      text-align: center;
+    }
+
+    .l5-progress {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 70%;
+      margin-top: 4px;
+    }
+
+    .l5-progress-bar {
+      width: 100%;
+      height: 4px;
+      background-color: rgb(51, 51, 51);
+      border-radius: 2px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .l5-progress-bar::before {
+      content: '';
+      display: block;
+      height: 100%;
+      width: inherit;
+      background-color: rgb(240, 154, 26);
+      border-radius: 2px;
+      width: var(--l5-percent, 0%);
+    }
+
+    .l5-percent-text {
+      font-size: 10px;
+      color: white;
+      margin-top: 2px;
+    }
+
+    thead.thead-sticky th {
+        position: sticky;
+        top: 0; /* sticky at the top */
+        background-color: #4576a5 !important; /* Dark blue background */
+        color: white !important;
+        z-index: 2; /* to stay above lines */
+    }
+
+
+
+
+    .form-control, .form-control-sm, .form-select, .form-select-sm, .form-check-input, input, select, textarea {
+        background-color: #397186 !important;
+        color: white !important;
+        border-color: #4a90e2 !important;
+    }
+
+    .form-check-input:checked {
+        background-color: #397186 !important;
+        border-color: #4a90e2 !important;
+    }
+
+    /* Accordion Custom Background */
+    .accordion-item, 
+    .accordion-button, 
+    .accordion-body {
+        background-color: #2b5478 !important;
+        color: white !important;
+    }
+
+    .accordion-button:not(.collapsed) {
+        background-color: #2b5478 !important;
+        color: white !important;
+        box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.1) !important;
+    }
+
+    .accordion-button::after {
+        filter: brightness(0) invert(1) !important;
+    }
+
+    .page-link {
+        background-color: #1a3a5a !important;
+        border-color: #2a557d !important;
+        color: #ffffff !important;
+    }
+    .page-item.active .page-link {
+        background-color: #2f5e8b !important;
+        border-color: #5d86ad !important;
+    }
+    .page-item.disabled .page-link {
+        background-color: #1a3a5a !important;
+        opacity: 0.6;
+        color: #ffffff !important;
+    }
+  </style>
+</head>
+<body>
+  <!-- Loading overlay -->
+  <div id="loading-overlay" class="loading-overlay">
+    <div class="text-center">
+      <div class="spinner-border" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+      <p id="loading-message" class="mt-3"></p>
+    </div>
+  </div>
+
+      <!-- Include Bootstrap Icons CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+:root {
+    --background: #1a1a1a;
+    --text-primary: #f8f9fa;
+    --toogle: #1a3a6e;
+    --text-secondary: #e9ecef;
+    --text-muted: #dee2e6;
+    --hero-bg: #2a2a2a;
+    --footer-bg: #2b3b52;
+    --navbar-bg: #2b3b52;
+    --navbar-collapse-bg: #3a3a3a;
+    --block-bg: #2a2a2a;
+    --dropdown-bg: #2a2a2a;
+    --dropdown-border: #4b83c8;
+    --autocomplete-bg: #2a2a2a;
+    --autocomplete-border: #444444;
+    --autocomplete-hover: #3a3a3a;
+    --input-bg: #3a3a3a;
+    --input-bg2: #e1e0e0ff;
+    --input-border: #444444;
+    --slider-bg: #2a2a2a;
+    --slider-border: #444444;
+    --carousel-caption-bg: rgba(61, 112, 163, 0.95);
+    --carousel-control-bg: rgba(0, 0, 0, 0.7);
+    --carousel-control-border: #e0e0e0;
+    --shadow: rgba(0, 0, 0, 0.3);
+    --shadow-hover: rgba(0, 0, 0, 0.3);
+    --thead-bg: #2a2a2a;
+    --thead-bg3: #3a3a3a;
+    --hexagon-bg: #3a3a3a;
+    --progress-bar-bg: #444444;
+    --progress-bar-fill: #f09a1a;
+    --progress-text: #b0b0b0;
+    --image-filter: none; /* For sorare_white.png */
+    --bs-card-bg-test: #1b4060;
+    --bs-card-bg-test2: #1b4060;
+    --text-versus: #bdbc55;
+    --bg-light: #383e43;
+    --bs-navbar-toggler-focus-width: 0px;
+    --nav-text-color: #ffffff;
+    --nav-text-color-down: #ffffff;
+}
+
+#player .card-body {
+    flex: 1 1 auto;
+    padding: 4px 3px !important;
+    color: var(--bs-card-color);
+}
+
+.btn-outline-primary {
+  background-color: #007bff;
+  color: #fff;
+  border-color: #007bff;
+}
+.btn-outline-warning {
+  background-color: #ffc107;
+  color: #212529;
+  border-color: #ffc107;
+}
+.btn-outline-success {
+  background-color: #28a745;
+  color: #fff;
+  border-color: #28a745;
+}
+.btn-outline-danger {
+  background-color: #dc3545;
+  color: #fff;
+  border-color: #dc3545;
+}
+
+.bg-light {
+    background-color: var(--bg-light) !important;
+}
+
+.card-body.bg-light-1 {
+    background-color: var(--bg-light) !important;
+}
+
+.card.bg-light-grey {
+    background-color: var(--bs-card-bg-test2) !important;
+}
+
+
+.bg-dark-blue {
+    background-color: #27598d !important;
+}
+
+.table tbody tr {
+    background-color: #0a3a6b !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    background-color: #0b345e !important;
+    color: var(--td-color, var(--text-primary)) !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(even) > * {
+    background-color: #153657 !important;
+    color: var(--td-color, var(--text-primary)) !important;
+}
+
+.table-hover tbody tr:hover > * {
+    background-color: #105a9e !important;
+    color: white !important;
+}
+
+.table th, .table td {
+    color: var(--td-color, var(--text-primary)) !important;
+}
+
+.case {
+    background-color: var(--thead-bg3) !important;
+}
+
+/* Navbar styling */
+.navbar {
+    background-color: var(--navbar-bg) !important;
+    padding: 0.5rem 1rem;
+    min-height: 50px;
+}
+
+.navbar-toggler:focus{
+    text-decoration: none;
+    outline: 0;
+    box-shadow: none !important;
+}
+
+.navbar-toggler {
+    background-color: var(--toogle) !important;    
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 0.8)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.navbar-brand img {
+    height: 40px;
+}
+
+/* Search input */
+#playerSearch {
+    border-radius: 0.4rem;
+    border: 1px solid var(--input-border);
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+    background-color: var(--input-bg2);
+    color: white !important;
+    transition: border 0.2s ease, box-shadow 0.2s ease;
+    width: 200px;
+}
+
+.badge {
+    font-size: 0.75rem;
+    padding: 0.25em 0.5em;
+    border-radius: 0.2rem;
+    display: inline-block;
+    min-width: 25px;
+    text-align: center;
+    color: #fff !important; /* Forces white text by default */
+}
+
+.badge.text-dark {
+    color: var(--text-primary) !important; /* Allows override with text-dark */
+}
+
+.badge-in-season {
+    background-color: #28a745; /* Green for "In season" */
+    color: #fff; /* White text for contrast */
+}
+
+.badge-classic {
+    background-color: #6c757d; /* Gray for "Classic" */
+    color: #fff; /* White text for contrast */
+}
+
+.badge-in-season:hover,
+.badge-classic:hover {
+    opacity: 0.9; /* Subtle hover effect */
+}
+
+#playerSearch::placeholder {
+    color: white !important;
+}
+
+.card{
+    background-color: var(--bs-card-bg-test) !important;
+}
+
+.list-group {
+    --bs-list-group-bg: #365D7F  !important;
+}
+
+.vs-cell, .score-text-cell{
+    color: var(--text-versus) !important;
+}
+
+.text-muted {
+    color: var(--text-primary) !important;
+}
+
+.accordion-button {
+    color: var(--text-primary) !important;
+}
+
+.text-muted .fw-semibold  {
+    color: var(--text-primary) !important;
+}
+
+#playerSearch:focus {
+    outline: none;
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.2);
+}
+
+#autocomplete-list:empty {
+    display: none;
+}
+
+#autocomplete-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--autocomplete-bg);
+    border: 1px solid var(--autocomplete-border);
+    border-radius: 0 0 0.4rem 0.4rem;
+    box-shadow: 0 2px 8px var(--shadow);
+    max-height: 200px;
+    overflow-y: auto;
+    z-index: 1000;
+    margin-top: -1px;
+}
+
+#autocomplete-list li {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+    color: var(--text-primary);
+    transition: background-color 0.15s;
+}
+
+#autocomplete-list li:hover {
+    background-color: var(--autocomplete-hover);
+    cursor: pointer;
+}
+
+.nav-link {
+    font-size: 0.9rem;
+    padding: 0.4rem 0.8rem !important;
+    color: var(--nav-text-color, var(--text-primary)) !important; /* Use custom nav text color */
+}
+
+.dropdown-menu {
+    background: #293d5e;
+    border: 1px solid var(--dropdown-border);
+    border-radius: 6px;
+    box-shadow: 0 4px 10px var(--shadow);
+    padding: 0.5rem 0;
+    min-width: 295px;
+    z-index: 1000;
+    display: none;
+}
+
+.dropdown-menu.show {
+    display: block;
+}
+
+.dropdown-item {
+    color: var(--nav-text-color-down, var(--text-primary)); /* Use custom nav text color */
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding: 0.2rem 0.1rem;
+    display: flex;
+    align-items: center;
+    position: relative;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.text-dark{
+    color: var(--text-primary, var(--text-primary)) !important; /* Use custom nav text color */
+}
+
+.dropdown-item:hover {
+    color: var(--text-secondary) !important;
+    background-color: var(--autocomplete-hover);
+}
+
+.dropdown-item:hover i {
+    transform: scale(1.1);
+}
+
+.dropdown-item i {
+    margin-right: 10px;
+    font-size: 1rem;
+    transition: transform 0.2s ease, color 0.2s ease;
+    color: var(--nav-text-color-down, var(--text-primary)); /* Use custom nav text color for icons */
+}
+
+.dropdown-divider {
+    border-color: var(--dropdown-border);
+    opacity: 0.2;
+}
+
+.nav-link.dropdown-toggle {
+    position: relative;
+    padding-right: 1.6rem !important;
+    color: var(--nav-text-color, var(--text-primary)) !important; /* Use custom nav text color */
+    transition: color 0.2s ease;
+}
+
+.nav-link.dropdown-toggle:hover {
+    color: var(--nav-text-color) !important;
+    opacity: 0.8;
+}
+
+.nav-link.dropdown-toggle::after {
+    border: none;
+    content: '\f0d7';
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+    font-size: 0.7rem;
+    position: absolute;
+    right: 0.6rem;
+    top: 50%;
+    transform: translateY(-50%) rotate(0deg);
+    transition: transform 0.3s ease;
+    color: var(--dropdown-border);
+}
+
+.nav-link.dropdown-toggle.show::after {
+    transform: translateY(-50%) rotate(180deg);
+}
+
+/* Mobile-specific styles */
+@media (max-width: 992px) {
+    .navbar-nav {
+        padding: 1rem 0;
+    }
+    .dropdown-menu {
+        min-width: 100%;
+        border: none;
+        box-shadow: none;
+        background: #293d5e;
+        border-radius: 0;
+        display: block;
+        position: static !important;
+        padding: 0.5rem 1rem;
+    }
+    .dropdown-item {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+        color: var(--nav-text-color, var(--text-primary)); /* Use custom nav text color */
+    }
+    .nav-link {
+        padding: 0.5rem 1rem !important;
+        font-size: 1rem;
+        color: var(--nav-text-color, var(--text-primary)) !important; /* Use custom nav text color */
+    }
+    .nav-link.dropdown-toggle::after {
+        right: 1rem;
+    }
+    .navbar-collapse {
+        background: var(--navbar-bg);
+        border-top: 1px solid var(--autocomplete-border);
+        margin-left: -1rem;
+    }
+    .mobile-dropdown-header {
+        font-weight: 600;
+        color: var(--nav-text-color, var(--text-primary)); /* Use custom nav text color */
+        padding: 0.5rem 1rem;
+        font-size: 1.1rem;
+    }
+
+    .navbar-nav a {
+        color: var(--nav-text-color, var(--text-primary)); /* Use custom nav text color */
+    }
+}
+
+/* Footer styling */
+.footer {
+    background-color: var(--footer-bg) !important;
+    padding: 2rem 0; /* Adjusted padding */
+    border-top: 1px solid var(--input-border); /* Use theme border color */
+}
+
+.footer .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+        justify-content: space-between;
+        max-width: 1698px !important;
+    }
+}
+
+.footer-copyright,
+.footer-partners,
+.footer-partners a {
+    color: var(--nav-text-color, var(--text-primary)) !important; /* White in light mode */
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.footer-partners .partner-label {
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+    font-weight: 600;
+}
+
+.footer-partners a {
+    color: var(--text-muted); /* Slightly dimmer for links */
+    text-decoration: none;
+}
+
+.footer-partners a:hover {
+    color: var(--text-secondary); /* Hover color */
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+}
+
+.social-link {
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.social-link:hover {
+    color: #007bff !important; /* Bootstrap primary blue on hover */
+    transform: translateY(-2px);
+}
+
+.social-link i {
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+}
+
+.social-link:hover i {
+    color: #007bff !important; /* Match hover color */
+}
+
+@media (max-width: 576px) {
+    .social-link span {
+        display: none !important;
+    }
+}
+
+.text-dark{
+    color: var(--text-primary, var(--text-primary)) !important; /* Use custom nav text color */
+}.text-black{
+    color: var(--text-primary, var(--text-primary)) !important; /* Use custom nav text color */
+}
+
+/* Banner */
+    .banner {
+        background-color: #040404;
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+
+    .banner-image {
+        height: 100px;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    @media only screen and (max-width: 600px) {
+        .banner-image {
+            content: url("https://sorarescore.github.io/website-test/images/mobile-banner.jpg");
+            height: 60px;
+        }
+    }
+
+    /* Premium locked style */
+    .dropdown-item.premium-locked {
+        color: #adb5bd !important;
+        opacity: 0.7;
+    }
+    .dropdown-item.premium-locked i {
+        color: #adb5bd !important;
+    }
+    .dropdown-item.premium-locked:hover {
+        background-color: rgba(0,0,0,0.05);
+        cursor: not-allowed;
+    }
+
+    .premium-badge-text {
+        color: white !important;
+    }
+
+/* Stats block for guest users */
+</style>
+
+<nav class="navbar navbar-expand-lg shadow-sm">
+    <div class="container-fluid px-1">
+        <a class="navbar-brand d-flex align-items-center" href="https://sorarescore.github.io/website-test/dashboard.html">
+            <img src="https://sorarescore.github.io/website-test/images/logo.png" alt="Logo" class="me-2">
+        </a>
+
+        <button class="navbar-toggler phone" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <div class="position-relative me-3">
+                <input type="search" id="playerSearch" class="form-control" placeholder="Search" autocomplete="off">
+                <ul id="autocomplete-list" class="list-unstyled mb-0"></ul>
+            </div>
+
+            
+            <ul class="navbar-nav ms-auto align-items-center">
+                                    <!-- Desktop Menu -->
+                    <div class="d-none d-lg-block" style="padding-right:100px;">
+                        <ul class="navbar-nav d-flex flex-row gap-2">
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="scoutingDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-search me-1"></i> Scouting
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="scoutingDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/player-stats.html">🔍 Database - Players</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/database/teams.html">🛡️ Database - Teams</a></li>
+                                    
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/player-stats/lineup.html">🎯 Lineup Builder </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sorare-set.html">🃏 Lineup Builder Divination</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/hot-streaks.html">🔥 Lineup Builder - Hot Streaks</a></li>
+                                    
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/matchups.html">🆚 Matchup </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/matchup-calendar.html">📅 Rivals Calendar </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/transfers.html">📝 Latest transfers & rumors</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/daily-missions.html">🎯 Daily missions <span class="badge bg-success ms-2" style="font-size: 0.6rem;">NEW</span></a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="myClubDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-person-fill me-1"></i> My club
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="myClubDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/mygallery.html">⚽ Gallery</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/lowest-xp-next-level.html">🔝 Cards close to leveling up</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/profit-potential.html">💰 Cards with potential profit </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/profile.html">🛠️ My settings</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="gameweekDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-calendar-event me-1"></i> Gameweek
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="gameweekDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matches.html">⚽ Matches</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/so5-lineups.html">🧑‍🧑‍🧒‍🧒 Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/set-lineups.html">🃏 Set Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/claimed-tasks.html">🔥 Streaks</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/manager-rewards.html">💸 Rewards</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/cash.html">💰 Cash Overview</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/arena.html">🛡️ Arena</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/wheel.html">🎡 Wheel</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="marketDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-shop me-1"></i> Market
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="marketDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players-out-of-contract.html">📂 Players out of contract</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sales/top-sales-volume-today.html">📈 Top sales</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/traders/search.html">🕵️ Search for cards among traders</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/competition-prices.html">📊 Competition price trends</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/best-ratio.html">🎯 Best seal points per Euro </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/gallery-sealed-cards.html">🔓 Recoverable seal points </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="exchangesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-arrow-left-right me-1"></i> Exchanges
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="exchangesDropdown">
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/price-alerts.html">🔔 Price Alerts </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players/interested/cheapest.html">🏷️ Cheapest Cards of followed</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/bundles/marketplace.html">📦 Bundle marketplace</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/received.html">📩 Offers received </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/sent.html">📨 Offers sent </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/blog.html">
+                                    <i class="bi bi-newspaper me-1"></i> Blog
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/extension/presentation.html">
+                                    <i class="bi bi-puzzle me-1"></i> Extension
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/premium.html">
+                                    <span class="badge bg-warning premium-badge-text"><i class="bi bi-star-fill me-1"></i> PREMIUM</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Mobile Menu -->
+                    <div class="d-lg-none">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Scouting</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/player-stats.html">🔍 Database - Players</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/database/teams.html">🛡️ Database - Teams</a></li>
+                                    
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/player-stats/lineup.html">🎯 Lineup Builder</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sorare-set.html">🃏 Lineup Builder Divination</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/hot-streaks.html">🔥 Lineup Builder - Hot Streaks</a></li>
+                                    
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matchups.html">🆚 Matchup</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matchup-calendar.html">📅 Rivals Calendar</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/transfers.html">📝 Latest transfers & rumors</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/daily-missions.html">🎯 Daily missions <span class="badge bg-success ms-2" style="font-size: 0.6rem;">NEW</span></a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">My club</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/mygallery.html">⚽ Gallery</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/lowest-xp-next-level.html">🔝 Cards close to leveling up</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/profit-potential.html">💰 Cards with potential profit </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/profile.html">🛠️ My settings</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Gameweek</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matches.html">⚽ Matches</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/so5-lineups.html">🧑‍🧑‍🧒‍🧒 Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/set-lineups.html">🃏 Set Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/claimed-tasks.html">🔥 Streaks</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/manager-rewards.html">💸 Rewards</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/cash.html">💰 Cash Overview</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/arena.html">🛡️ Arena</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/wheel.html">🎡 Wheel</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Market</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players-out-of-contract.html">📂 Players out of contract</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sales/top-sales-volume-today.html">📈 Top sales</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/traders/search.html">🕵️ Search for cards among traders</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/competition-prices.html">📊 Competition price trends</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/best-ratio.html">🎯 Best seal points per Euro </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/gallery-sealed-cards.html">🔓 Recoverable seal points </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Exchanges</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/price-alerts.html">🔔 Price Alerts </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players/interested/cheapest.html">🏷️ Cheapest Cards of followed</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/bundles/marketplace.html">📦 Bundle marketplace</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/received.html">📩 Offers received </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/sent.html">📨 Offers sent </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="dropdown-item" href="https://sorarescore.github.io/website-test/extension/presentation.html">
+                                    <i class="bi bi-puzzle me-1"></i> Extension
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/premium.html">
+                                    <div class="mobile-dropdown-header"><span class="badge bg-warning text-dark"><i class="bi bi-star-fill me-1"></i> PREMIUM</span></div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                
+                <li class="nav-item ms-2">
+                                                                    <form method="POST" action="#" data-page-absente="/logout" class="d-inline">
+                            <input type="hidden" name="_token" value="" autocomplete="off">                            <button type="submit" class="btn btn-danger btn-logout" aria-label="Log out">
+                                <i class="fas fa-sign-out-alt"></i>
+                            </button>
+                        </form>
+                                    </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  localStorage.removeItem('hasReloaded');
+});
+
+document.addEventListener('DOMContentLoaded', () => {
+    const html = document.documentElement;
+    html.setAttribute('data-theme', 'dark');
+    html.setAttribute('data-bs-theme', 'dark');
+    localStorage.setItem('theme', 'dark');
+
+    // Player search
+    const searchInput = document.getElementById('playerSearch');
+    const resultsList = document.getElementById('autocomplete-list');
+    let timeout;
+    let results = [];
+
+    if (searchInput && resultsList) {
+        searchInput.addEventListener('input', () => {
+            clearTimeout(timeout);
+            const query = searchInput.value.trim();
+
+            if (query.length < 2) {
+                resultsList.innerHTML = '';
+                return;
+            }
+
+            timeout = setTimeout(() => {
+                fetch(`/api/player-search?query=${encodeURIComponent(query)}`)
+                    .then(res => res.json())
+                    .then(data => {
+                        results = data;
+                        resultsList.innerHTML = '';
+
+                        data.forEach(item => {
+                            const li = document.createElement('li');
+                            li.textContent = item.type === 'user' ? `👤 ${item.name}` : 
+                                            item.type === 'team' ? `👥 ${item.name}` : 
+                                            `⚽ ${item.name}`;
+                            li.addEventListener('click', () => {
+                                window.location.href = item.type === 'user' ? `/managers/${item.slug}` : 
+                                                      item.type === 'team' ? `/team/${item.slug}` : 
+                                                      `/player/${item.slug}`;
+                            });
+                            resultsList.appendChild(li);
+                        });
+                    });
+            }, 300);
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!searchInput.contains(e.target) && !resultsList.contains(e.target)) {
+                resultsList.innerHTML = '';
+            }
+        });
+
+        searchInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                const match = results.find(p => p.name.toLowerCase() === searchInput.value.trim().toLowerCase());
+                if (match) {
+                    window.location.href = match.type === 'user' ? `/managers/${match.slug}` : 
+                                          match.type === 'team' ? `/team/${match.slug}` : 
+                                          `/player/${match.slug}`;
+                }
+            }
+        });
+    }    
+
+    // Initialize tooltips
+    const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+    tooltipTriggerList.forEach(tooltipTriggerEl => {
+        new bootstrap.Tooltip(tooltipTriggerEl);
+    });
+});
+</script>  
+  <main class="py-3" style="min-height: 70vh;">
+    
+<br/>
+<div class="container mx-auto">
+    <div class="row justify-content-center">
+        <!-- League Title and Logo (Centered) -->
+        <div class="col-md-12 text-center mb-4">
+            <div class="d-flex justify-content-center align-items-center flex-wrap">
+                                    <img src="https://assets.sorare.com/competition/0e6e9773-b66e-4236-94fe-9b815676aa91/picture/low_res-473e6e0d0d13331bd1b7f163d3f71458.png" alt="MLS logo" class="me-2" style="height: 70px; object-fit: contain;">
+                                <h3 class="mb-0">
+                    MLS Standings - Season 2026-2027
+                </h3>
+            </div>
+        </div>
+
+        <!-- Standings, Past Matches, Next Matches -->
+        <div class="col-md-12" style="max-width: 1300px; width: 100%;">
+            <div class="row">
+                <!-- League Standings -->
+                                    <div class="col-md-8 mb-4">
+                        <div class="card h-100">
+                            <div class="card-header d-flex justify-content-between align-items-center">
+                                <h5 class="mb-0">MLS Standings</h5>
+                                <a href="https://sorarescore.github.io/website-test/leagues/mlspa/2026.html" class="text-decoration-none text-light">
+                                    <h5 class="mb-0">View All</h5>
+                                </a>
+                            </div>
+                            <div class="card-body p-0">
+                                <div class="table-responsive">
+                                    <table class="table table-striped table-hover mb-0">
+                                        <thead class="bg-dark-blue text-white thead-sticky">
+                                            <tr>
+                                                <th class="text-white">#</th>
+                                                <th class="text-white">Team</th>
+                                                <th class="text-white">Pts</th>
+                                                <th class="text-white">MP</th>
+                                                <th class="text-white">W</th>
+                                                <th class="text-white">D</th>
+                                                <th class="text-white">L</th>
+                                                <th class="text-white">GF</th>
+                                                <th class="text-white">GA</th>
+                                            </tr>
+                                        </thead>
+                                    <tbody>
+                                                                                    <tr class="">
+                                                <td>1</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/nashville-sc" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/21d02e7c-de22-4b0d-93c1-4f75fb49f25a/picture/low_res-97b52dd87c8338931ceb98ccb07ceeb7.png" alt="Nashville SC logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Nashville SC
+                                                    </a>
+                                                </td>
+                                                <td>77</td>
+                                                <td>34</td>
+                                                <td>23</td>
+                                                <td>8</td>
+                                                <td>3</td>
+                                                <td>71</td>
+                                                <td>25</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>1</td>
+                                                <td>
+                                                    <a href="https://sorarescore.github.io/website-test/team/vancouver-whitecaps-vancouver-british-columbia.html" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/f7d583ae-63be-4fe2-9f23-e4b8002a0aba/picture/low_res-234326c2e50eb736e25133324bbc6662.png" alt="Vancouver Whitecaps FC logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Vancouver Wh...
+                                                    </a>
+                                                </td>
+                                                <td>64</td>
+                                                <td>34</td>
+                                                <td>19</td>
+                                                <td>7</td>
+                                                <td>8</td>
+                                                <td>74</td>
+                                                <td>34</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>2</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/dallas-frisco-texas" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/51f983e6-2b7c-4c58-b72b-2cb7582f22d0/picture/low_res-9043e728a9dac4b9b0afac7aa4604606.png" alt="FC Dallas logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                FC Dallas
+                                                    </a>
+                                                </td>
+                                                <td>58</td>
+                                                <td>34</td>
+                                                <td>16</td>
+                                                <td>10</td>
+                                                <td>8</td>
+                                                <td>62</td>
+                                                <td>51</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>2</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/inter-miami" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/589cf866-0246-41cc-a36f-b0a6d93e8755/picture/low_res-a249d61766278e13889939c02b851a94.png" alt="Inter Miami CF logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Inter Miami...
+                                                    </a>
+                                                </td>
+                                                <td>60</td>
+                                                <td>34</td>
+                                                <td>16</td>
+                                                <td>12</td>
+                                                <td>6</td>
+                                                <td>80</td>
+                                                <td>59</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>3</td>
+                                                <td>
+                                                    <a href="https://sorarescore.github.io/website-test/team/new-england-foxborough-massachusetts.html" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/c975d337-e076-4a69-96a2-83684ee0ed3c/picture/low_res-bf16e684a9cc912823874a957da51b8e.png" alt="New England Revolution logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                New England...
+                                                    </a>
+                                                </td>
+                                                <td>58</td>
+                                                <td>34</td>
+                                                <td>18</td>
+                                                <td>4</td>
+                                                <td>12</td>
+                                                <td>55</td>
+                                                <td>47</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>3</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/st-louis-city-st-louis-missouri" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/650bcc49-7264-4655-a207-b8ff6076ce7b/picture/low_res-8ddbc32e84e9609c350e96b5a6dabf40.png" alt="St. Louis City SC logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                St. Louis Ci...
+                                                    </a>
+                                                </td>
+                                                <td>54</td>
+                                                <td>34</td>
+                                                <td>15</td>
+                                                <td>9</td>
+                                                <td>10</td>
+                                                <td>59</td>
+                                                <td>48</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>4</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/sj-earthquakes-santa-clara-california" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/0de08aa7-3388-419f-aac1-0967f68be76f/picture/low_res-3524784346b57024f1d42f302a764ed3.png" alt="San Jose Earthquakes logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                San Jose Ear...
+                                                    </a>
+                                                </td>
+                                                <td>52</td>
+                                                <td>34</td>
+                                                <td>14</td>
+                                                <td>10</td>
+                                                <td>10</td>
+                                                <td>57</td>
+                                                <td>51</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>4</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/chicago-fire-bridgeview-illinois" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/6f7ec588-4eb5-4984-af77-6a3160df4da4/picture/low_res-317b91fb3e72c0a250b984a35735ec4a.png" alt="Chicago Fire FC logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Chicago Fire...
+                                                    </a>
+                                                </td>
+                                                <td>55</td>
+                                                <td>34</td>
+                                                <td>16</td>
+                                                <td>7</td>
+                                                <td>11</td>
+                                                <td>64</td>
+                                                <td>54</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>5</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/houston-dynamo-houston-texas" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/46fc9659-4e68-4cc4-8dfd-ac2443c0003c/picture/low_res-ced15e729db431a987a7664dd8b20d40.png" alt="Houston Dynamo FC logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Houston Dyna...
+                                                    </a>
+                                                </td>
+                                                <td>51</td>
+                                                <td>34</td>
+                                                <td>14</td>
+                                                <td>9</td>
+                                                <td>11</td>
+                                                <td>43</td>
+                                                <td>43</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>5</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/charlotte-fc-charlotte-north-carolina" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/406a105e-ff37-42a9-b36a-4c87fb34417c/picture/low_res-b2c29a1abe0cda5ae7cb964be02e6163.png" alt="Charlotte FC logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Charlotte FC
+                                                    </a>
+                                                </td>
+                                                <td>54</td>
+                                                <td>34</td>
+                                                <td>15</td>
+                                                <td>9</td>
+                                                <td>10</td>
+                                                <td>66</td>
+                                                <td>51</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>6</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/philadelphia-union-chester-pennsylvania" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/d7d262bf-033d-431c-b2a5-bac969b58377/picture/low_res-3dc01357f5b875673360f335c510d860.png" alt="Philadelphia Union logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Philadelphia...
+                                                    </a>
+                                                </td>
+                                                <td>50</td>
+                                                <td>34</td>
+                                                <td>14</td>
+                                                <td>8</td>
+                                                <td>12</td>
+                                                <td>66</td>
+                                                <td>52</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>6</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/los-angeles-fc-los-angeles-california" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/f2352509-beee-4a2e-9ceb-113e026df66a/picture/low_res-4ed2ed26fa5a0dc9a41bf8f960395fe6.png" alt="Los Angeles FC logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Los Angeles...
+                                                    </a>
+                                                </td>
+                                                <td>47</td>
+                                                <td>34</td>
+                                                <td>12</td>
+                                                <td>11</td>
+                                                <td>11</td>
+                                                <td>52</td>
+                                                <td>40</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>7</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/portland-timbers-portland-oregon" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/66ed7d1f-09fd-4d2a-9732-ffc845d9d462/picture/low_res-35cf07ecbd8493caa4f7578c06000c87.png" alt="Portland Timbers logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Portland Tim...
+                                                    </a>
+                                                </td>
+                                                <td>46</td>
+                                                <td>34</td>
+                                                <td>13</td>
+                                                <td>7</td>
+                                                <td>14</td>
+                                                <td>62</td>
+                                                <td>61</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>7</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/columbus-crew-columbus-ohio" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/1d745e7c-a750-4631-97a6-38bb8290257b/picture/low_res-9eff2787819868c2d89c0badfeb520b2.png" alt="Columbus Crew logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Columbus Cre...
+                                                    </a>
+                                                </td>
+                                                <td>47</td>
+                                                <td>34</td>
+                                                <td>14</td>
+                                                <td>5</td>
+                                                <td>15</td>
+                                                <td>59</td>
+                                                <td>52</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>8</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/seattle-sounders-renton-washington" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/7b5bd4e1-3604-49de-a806-b3e2835366fe/picture/low_res-6f9e194e448c6e783203652b3c44efd5.png" alt="Seattle Sounders FC logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Seattle Soun...
+                                                    </a>
+                                                </td>
+                                                <td>46</td>
+                                                <td>34</td>
+                                                <td>12</td>
+                                                <td>10</td>
+                                                <td>12</td>
+                                                <td>44</td>
+                                                <td>46</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>8</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/orlando-city-lake-mary-florida" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/59de2255-c278-49ad-b856-bf45e4aef1f0/picture/low_res-48cc7139e735060c09da2d7d2de9372e.png" alt="Orlando City SC logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Orlando City...
+                                                    </a>
+                                                </td>
+                                                <td>46</td>
+                                                <td>34</td>
+                                                <td>13</td>
+                                                <td>7</td>
+                                                <td>14</td>
+                                                <td>63</td>
+                                                <td>78</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>9</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/real-salt-lake-salt-lake-city-utah" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/1fcdb23d-16d1-476c-8f86-55d2d9081829/picture/low_res-c9195fdb4c92ce2ea3eaa8109d70d58d.png" alt="Real Salt Lake logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Real Salt La...
+                                                    </a>
+                                                </td>
+                                                <td>45</td>
+                                                <td>34</td>
+                                                <td>13</td>
+                                                <td>6</td>
+                                                <td>15</td>
+                                                <td>53</td>
+                                                <td>52</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>9</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/cincinnati-cincinnati-ohio" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/0b1b0b71-6509-44ac-9cda-533e70a3f99f/picture/low_res-7e38ca2b9149f7d77846699d8e82c0ab.png" alt="FC Cincinnati logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                FC Cincinnat...
+                                                    </a>
+                                                </td>
+                                                <td>46</td>
+                                                <td>34</td>
+                                                <td>12</td>
+                                                <td>10</td>
+                                                <td>12</td>
+                                                <td>67</td>
+                                                <td>75</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>10</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/new-york-rb-secaucus-new-jersey" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/7547a7b4-6406-46f0-86b9-cbf4981d2a7f/picture/low_res-92b915373a80b06b45d6a936af83b6b4.png" alt="New York Red Bulls logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                New York Red...
+                                                    </a>
+                                                </td>
+                                                <td>42</td>
+                                                <td>34</td>
+                                                <td>12</td>
+                                                <td>6</td>
+                                                <td>16</td>
+                                                <td>48</td>
+                                                <td>62</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>10</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/minnesota-united-minneapolis-saint-paul-minnesota" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/818cf339-c89a-4cee-8109-e25eb143cec2/picture/low_res-0655807a5e3399b025e2c2945cad8f97.png" alt="Minnesota United logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Minnesota Un...
+                                                    </a>
+                                                </td>
+                                                <td>44</td>
+                                                <td>34</td>
+                                                <td>11</td>
+                                                <td>11</td>
+                                                <td>12</td>
+                                                <td>56</td>
+                                                <td>58</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>11</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/new-york-city-new-york-new-york" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/a6c5365a-fd5e-43e2-a7e9-1d783d710f2b/picture/low_res-117eb449665c7f79fe03ad2feffa4757.png" alt="New York City FC logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                New York Cit...
+                                                    </a>
+                                                </td>
+                                                <td>42</td>
+                                                <td>34</td>
+                                                <td>10</td>
+                                                <td>12</td>
+                                                <td>12</td>
+                                                <td>49</td>
+                                                <td>45</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>11</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/la-galaxy-los-angeles-california" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/16bb9932-f96b-4a54-8d4f-4aacffd712cb/picture/low_res-9e66cff33a35c8ed11a50a76926ead53.png" alt="LA Galaxy logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                LA Galaxy
+                                                    </a>
+                                                </td>
+                                                <td>44</td>
+                                                <td>34</td>
+                                                <td>11</td>
+                                                <td>11</td>
+                                                <td>12</td>
+                                                <td>50</td>
+                                                <td>57</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>12</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/toronto-toronto" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/2a0cd21e-c0cd-450b-aa76-0085bf105eb1/picture/low_res-9fbb5bb98d1ca200f07caa01e09e1b53.png" alt="Toronto FC logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Toronto FC
+                                                    </a>
+                                                </td>
+                                                <td>39</td>
+                                                <td>34</td>
+                                                <td>9</td>
+                                                <td>12</td>
+                                                <td>13</td>
+                                                <td>52</td>
+                                                <td>67</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>12</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/colorado-rapids-denver-colorado" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/26481018-bd87-4ad4-aafb-9c30dfa96f99/picture/low_res-451af027955cb52007eafa8d8cf2b37b.png" alt="Colorado Rapids logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Colorado Rap...
+                                                    </a>
+                                                </td>
+                                                <td>43</td>
+                                                <td>34</td>
+                                                <td>12</td>
+                                                <td>7</td>
+                                                <td>15</td>
+                                                <td>47</td>
+                                                <td>50</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>13</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/san-diego-san-diego" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/362a87f5-0274-4f4a-b0f6-8f517d1be0d3/picture/low_res-c35020dc5dad8a70df5397b468e34c73.png" alt="San Diego FC logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                San Diego FC
+                                                    </a>
+                                                </td>
+                                                <td>38</td>
+                                                <td>34</td>
+                                                <td>9</td>
+                                                <td>11</td>
+                                                <td>14</td>
+                                                <td>57</td>
+                                                <td>63</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>13</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/atlanta-united-atlanta-georgia" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/dc544319-04a3-44ff-8d1e-9e1f2e4f7c1d/picture/low_res-d1252393eb5515b6451bc1942cac26ec.png" alt="Atlanta United logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Atlanta Unit...
+                                                    </a>
+                                                </td>
+                                                <td>33</td>
+                                                <td>34</td>
+                                                <td>9</td>
+                                                <td>6</td>
+                                                <td>19</td>
+                                                <td>43</td>
+                                                <td>60</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>14</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/dc-united-washington-district-of-columbia" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/7cc91597-9532-4ed1-a6ba-20a6a3b95cec/picture/low_res-e1364ff749f1a46fb74e6f1a0a2ae562.png" alt="DC United logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                DC United
+                                                    </a>
+                                                </td>
+                                                <td>33</td>
+                                                <td>34</td>
+                                                <td>7</td>
+                                                <td>12</td>
+                                                <td>15</td>
+                                                <td>39</td>
+                                                <td>61</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>14</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/austin-austin-texas" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/2ba78f6f-50d6-4a5e-9e67-6ddffdef3c05/picture/low_res-7ecf2d1c60950fc80b24b899a374ef4e.png" alt="Austin FC logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Austin FC
+                                                    </a>
+                                                </td>
+                                                <td>34</td>
+                                                <td>34</td>
+                                                <td>8</td>
+                                                <td>10</td>
+                                                <td>16</td>
+                                                <td>42</td>
+                                                <td>65</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>15</td>
+                                                <td>
+                                                    <a href="https://sorarescore.github.io/website-test/team/sporting-kc-kansas-city-kansas.html" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/926b8cec-c3d0-43ab-a77f-dd60c305c163/picture/low_res-c7eefc05c396532bd22d434e8db91bbb.png" alt="Sporting Kansas City  logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                Sporting Kan...
+                                                    </a>
+                                                </td>
+                                                <td>26</td>
+                                                <td>34</td>
+                                                <td>7</td>
+                                                <td>5</td>
+                                                <td>22</td>
+                                                <td>40</td>
+                                                <td>81</td>
+                                            </tr>
+                                                                                    <tr class="">
+                                                <td>15</td>
+                                                <td>
+                                                    <a href="#" data-page-absente="/team/montreal-impact-montreal-quebec" class="text-decoration-none text-muted">
+                                                                                                                    <img src="https://assets.sorare.com/team/34ece329-319c-4d12-8f2c-4bb66080a1fe/picture/low_res-3b3c746715ce3c4490d4283790f1e6bf.png" alt="CF Montreal logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                                CF Montreal
+                                                    </a>
+                                                </td>
+                                                <td>26</td>
+                                                <td>34</td>
+                                                <td>6</td>
+                                                <td>8</td>
+                                                <td>20</td>
+                                                <td>37</td>
+                                                <td>69</td>
+                                            </tr>
+                                                                            </tbody>
+                                </table>
+                            </div> <!-- table-responsive -->
+                        </div> <!-- card-body -->
+                    </div> <!-- card -->
+                </div> <!-- col-md-8 -->
+
+                <!-- Matches Column (Last Matches followed by Next Matches) -->
+                <div class="col-md-4 mb-4">
+                    <!-- Last Matches -->
+                                            <div class="card">
+                            <div class="card-header">
+                                <h5 class="mb-0">Last Matches</h5>
+                            </div>
+                            <div class="card-body">
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A4e8ff428-2c3d-4d35-949d-6a31790fa203" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/f7d583ae-63be-4fe2-9f23-e4b8002a0aba/picture/low_res-234326c2e50eb736e25133324bbc6662.png" alt="Vancouver Whitecaps FC logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Vancouver Wh...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A4e8ff428-2c3d-4d35-949d-6a31790fa203" target="_blank" class="text-decoration-none text-muted">
+                                            2 - 0
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A4e8ff428-2c3d-4d35-949d-6a31790fa203" target="_blank" class="text-decoration-none text-muted">
+                                                St. Louis Ci...
+                                                                                                    <img src="https://assets.sorare.com/team/650bcc49-7264-4655-a207-b8ff6076ce7b/picture/low_res-8ddbc32e84e9609c350e96b5a6dabf40.png" alt="St. Louis City SC logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A37ccab74-77a2-4bf2-a521-0db402eb5a65" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/c975d337-e076-4a69-96a2-83684ee0ed3c/picture/low_res-bf16e684a9cc912823874a957da51b8e.png" alt="New England Revolution logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                New England...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A37ccab74-77a2-4bf2-a521-0db402eb5a65" target="_blank" class="text-decoration-none text-muted">
+                                            2 - 0
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A37ccab74-77a2-4bf2-a521-0db402eb5a65" target="_blank" class="text-decoration-none text-muted">
+                                                Charlotte FC
+                                                                                                    <img src="https://assets.sorare.com/team/406a105e-ff37-42a9-b36a-4c87fb34417c/picture/low_res-b2c29a1abe0cda5ae7cb964be02e6163.png" alt="Charlotte FC logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A1d531057-2085-45e2-9a58-f3a77ca23326" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/f7d583ae-63be-4fe2-9f23-e4b8002a0aba/picture/low_res-234326c2e50eb736e25133324bbc6662.png" alt="Vancouver Whitecaps FC logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Vancouver Wh...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A1d531057-2085-45e2-9a58-f3a77ca23326" target="_blank" class="text-decoration-none text-muted">
+                                            4 - 2
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A1d531057-2085-45e2-9a58-f3a77ca23326" target="_blank" class="text-decoration-none text-muted">
+                                                San Jose Ear...
+                                                                                                    <img src="https://assets.sorare.com/team/0de08aa7-3388-419f-aac1-0967f68be76f/picture/low_res-3524784346b57024f1d42f302a764ed3.png" alt="San Jose Earthquakes logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3Ac47f5f5e-e0b0-4487-bcd6-e65659dc3e7e" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/51f983e6-2b7c-4c58-b72b-2cb7582f22d0/picture/low_res-9043e728a9dac4b9b0afac7aa4604606.png" alt="FC Dallas logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                FC Dallas
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3Ac47f5f5e-e0b0-4487-bcd6-e65659dc3e7e" target="_blank" class="text-decoration-none text-muted">
+                                            0 - 2
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3Ac47f5f5e-e0b0-4487-bcd6-e65659dc3e7e" target="_blank" class="text-decoration-none text-muted">
+                                                St. Louis Ci...
+                                                                                                    <img src="https://assets.sorare.com/team/650bcc49-7264-4655-a207-b8ff6076ce7b/picture/low_res-8ddbc32e84e9609c350e96b5a6dabf40.png" alt="St. Louis City SC logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3Aa96b8ec0-ff6e-4350-9f5e-ecf05737c54d" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/406a105e-ff37-42a9-b36a-4c87fb34417c/picture/low_res-b2c29a1abe0cda5ae7cb964be02e6163.png" alt="Charlotte FC logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Charlotte FC
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3Aa96b8ec0-ff6e-4350-9f5e-ecf05737c54d" target="_blank" class="text-decoration-none text-muted">
+                                            3 - 1
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3Aa96b8ec0-ff6e-4350-9f5e-ecf05737c54d" target="_blank" class="text-decoration-none text-muted">
+                                                FC Cincinnat...
+                                                                                                    <img src="https://assets.sorare.com/team/0b1b0b71-6509-44ac-9cda-533e70a3f99f/picture/low_res-7e38ca2b9149f7d77846699d8e82c0ab.png" alt="FC Cincinnati logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A31ae17fc-1e51-4b78-a8cc-cbe164a0306f" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/c975d337-e076-4a69-96a2-83684ee0ed3c/picture/low_res-bf16e684a9cc912823874a957da51b8e.png" alt="New England Revolution logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                New England...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A31ae17fc-1e51-4b78-a8cc-cbe164a0306f" target="_blank" class="text-decoration-none text-muted">
+                                            2 - 1
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A31ae17fc-1e51-4b78-a8cc-cbe164a0306f" target="_blank" class="text-decoration-none text-muted">
+                                                Columbus Cre...
+                                                                                                    <img src="https://assets.sorare.com/team/1d745e7c-a750-4631-97a6-38bb8290257b/picture/low_res-9eff2787819868c2d89c0badfeb520b2.png" alt="Columbus Crew logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A077cb06e-7f5c-4942-8fd5-a651aabd8fe5" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/0de08aa7-3388-419f-aac1-0967f68be76f/picture/low_res-3524784346b57024f1d42f302a764ed3.png" alt="San Jose Earthquakes logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                San Jose Ear...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A077cb06e-7f5c-4942-8fd5-a651aabd8fe5" target="_blank" class="text-decoration-none text-muted">
+                                            3 - 1
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A077cb06e-7f5c-4942-8fd5-a651aabd8fe5" target="_blank" class="text-decoration-none text-muted">
+                                                Houston Dyna...
+                                                                                                    <img src="https://assets.sorare.com/team/46fc9659-4e68-4cc4-8dfd-ac2443c0003c/picture/low_res-ced15e729db431a987a7664dd8b20d40.png" alt="Houston Dynamo FC logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3Aaf7795d1-0b68-4951-88b5-dfeec7bfa73c" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/f7d583ae-63be-4fe2-9f23-e4b8002a0aba/picture/low_res-234326c2e50eb736e25133324bbc6662.png" alt="Vancouver Whitecaps FC logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Vancouver Wh...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3Aaf7795d1-0b68-4951-88b5-dfeec7bfa73c" target="_blank" class="text-decoration-none text-muted">
+                                            0 - 0
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3Aaf7795d1-0b68-4951-88b5-dfeec7bfa73c" target="_blank" class="text-decoration-none text-muted">
+                                                Real Salt La...
+                                                                                                    <img src="https://assets.sorare.com/team/1fcdb23d-16d1-476c-8f86-55d2d9081829/picture/low_res-c9195fdb4c92ce2ea3eaa8109d70d58d.png" alt="Real Salt Lake logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3Aa7d45049-303a-49ce-a90d-c732b041606f" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/650bcc49-7264-4655-a207-b8ff6076ce7b/picture/low_res-8ddbc32e84e9609c350e96b5a6dabf40.png" alt="St. Louis City SC logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                St. Louis Ci...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3Aa7d45049-303a-49ce-a90d-c732b041606f" target="_blank" class="text-decoration-none text-muted">
+                                            1 - 0
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3Aa7d45049-303a-49ce-a90d-c732b041606f" target="_blank" class="text-decoration-none text-muted">
+                                                Los Angeles...
+                                                                                                    <img src="https://assets.sorare.com/team/f2352509-beee-4a2e-9ceb-113e026df66a/picture/low_res-4ed2ed26fa5a0dc9a41bf8f960395fe6.png" alt="Los Angeles FC logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A886399fb-c6f6-4f82-81f9-a900dfc8598c" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/51f983e6-2b7c-4c58-b72b-2cb7582f22d0/picture/low_res-9043e728a9dac4b9b0afac7aa4604606.png" alt="FC Dallas logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                FC Dallas
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A886399fb-c6f6-4f82-81f9-a900dfc8598c" target="_blank" class="text-decoration-none text-muted">
+                                            0 - 0
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A886399fb-c6f6-4f82-81f9-a900dfc8598c" target="_blank" class="text-decoration-none text-muted">
+                                                Portland Tim...
+                                                                                                    <img src="https://assets.sorare.com/team/66ed7d1f-09fd-4d2a-9732-ffc845d9d462/picture/low_res-35cf07ecbd8493caa4f7578c06000c87.png" alt="Portland Timbers logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    
+                    <!-- Next Matches -->
+                                            <div class="card">
+                            <div class="card-header">
+                                <h5 class="mb-0">Next Matches</h5>
+                            </div>
+                            <div class="card-body">
+                                                                    <div class="d-flex align-items-center mb-2">
+                                        <div style="width: 45%; text-align: left;">
+                                            <a href="#" data-page-absente="/game/Game%3A79437bc5-15e4-4fd1-804a-4aac8c836f07" target="_blank" class="text-decoration-none text-muted">
+                                                                                                    <img src="https://assets.sorare.com/team/f7d583ae-63be-4fe2-9f23-e4b8002a0aba/picture/low_res-234326c2e50eb736e25133324bbc6662.png" alt="Vancouver Whitecaps FC logo" style="width: 20px; height: 20px; object-fit: contain; margin-right: 5px;">
+                                                                                                Vancouver Wh...
+                                            </a>
+                                        </div>
+                                        <div style="width: 10%; text-align: center;">
+                                            <a href="#" data-page-absente="/game/Game%3A79437bc5-15e4-4fd1-804a-4aac8c836f07" target="_blank" class="text-decoration-none text-muted">
+                                            vs
+                                            </a>
+                                        </div>
+                                        <div style="width: 45%; text-align: right;">
+                                            <a href="#" data-page-absente="/game/Game%3A79437bc5-15e4-4fd1-804a-4aac8c836f07" target="_blank" class="text-decoration-none text-muted">
+                                                New England...
+                                                                                                    <img src="https://assets.sorare.com/team/c975d337-e076-4a69-96a2-83684ee0ed3c/picture/low_res-bf16e684a9cc912823874a957da51b8e.png" alt="New England Revolution logo" style="width: 20px; height: 20px; object-fit: contain; margin-left: 5px;">
+                                                                                            </a>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                                    </div>
+            </div>
+        </div>
+
+        <!-- Top Players -->
+        <div class="container-xxl p-1" style="max-width: 1300px; width: 100%;">
+                            <div class="row m-1 justify-content-md-center">
+                    <div class="col-md-12">
+                        <h3 class="title-section text-uppercase fw-bold text-center my-4 text-muted">Top Players</h3>
+                        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                                                            <div class="col">
+                                    <div class="card player-card">
+                                        <!-- Player Image (Top) -->
+                                        <div class="text-center mt-3">
+                                            <a href="#" data-page-absente="/player/nicolas-fernandez-mercau">
+                                                <img src="https://assets.sorare.com/playerpicture/c8f67fc8-d6eb-47a4-be27-68ef2c1fb7e0/picture/squared-1c7c4f13b477d923ca61cfc5c93bb51a.png"
+                                                     class="player-img" style="width:100px;" alt="Nicolás Fernández-Mercau ">
+                                            </a>
+                                        </div>
+                                        <!-- Card Body -->
+                                        <div class="card-body text-center">
+                                            <a href="#" data-page-absente="/player/nicolas-fernandez-mercau" class="text-decoration-none">
+                                                <h5 class="player-name text-muted">Nicolás Fernández-Mercau </h5>
+                                            </a>
+                                            <div class="player-info mb-2">
+                                                <span>Defender (26)</span>
+                                            </div>
+                                            <!-- L5 Score -->
+                                                                                        <a href="#" data-page-absente="/player/nicolas-fernandez-mercau" class="text-decoration-none">
+                                                <span class="badge badge-score text-white" style="background-color: #01a64b;">L5: 75.7</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="col">
+                                    <div class="card player-card">
+                                        <!-- Player Image (Top) -->
+                                        <div class="text-center mt-3">
+                                            <a href="#" data-page-absente="/player/guilherme-augusto-vieira-dos-santos">
+                                                <img src="https://assets.sorare.com/playerpicture/15421c4a-33bd-43cf-8022-d33dbee7176b/picture/squared-bad3f9bd22cb69541d504aa553646321.png"
+                                                     class="player-img" style="width:100px;" alt="Guilherme ">
+                                            </a>
+                                        </div>
+                                        <!-- Card Body -->
+                                        <div class="card-body text-center">
+                                            <a href="#" data-page-absente="/player/guilherme-augusto-vieira-dos-santos" class="text-decoration-none">
+                                                <h5 class="player-name text-muted">Guilherme </h5>
+                                            </a>
+                                            <div class="player-info mb-2">
+                                                <span>Forward (31)</span>
+                                            </div>
+                                            <!-- L5 Score -->
+                                                                                        <a href="#" data-page-absente="/player/guilherme-augusto-vieira-dos-santos" class="text-decoration-none">
+                                                <span class="badge badge-score text-white" style="background-color: #01a64b;">L5: 75.1</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="col">
+                                    <div class="card player-card">
+                                        <!-- Player Image (Top) -->
+                                        <div class="text-center mt-3">
+                                            <a href="#" data-page-absente="/player/jeisson-andres-palacios-murillo">
+                                                <img src="https://assets.sorare.com/playerpicture/1fdf4cdd-8f7e-40fd-87c1-bd0b126e5226/picture/squared-3d83947404b2a3de87c87b0b1c820fb3.png"
+                                                     class="player-img" style="width:100px;" alt="Jeisson Palacios">
+                                            </a>
+                                        </div>
+                                        <!-- Card Body -->
+                                        <div class="card-body text-center">
+                                            <a href="#" data-page-absente="/player/jeisson-andres-palacios-murillo" class="text-decoration-none">
+                                                <h5 class="player-name text-muted">Jeisson Palacios</h5>
+                                            </a>
+                                            <div class="player-info mb-2">
+                                                <span>Defender (32)</span>
+                                            </div>
+                                            <!-- L5 Score -->
+                                                                                        <a href="#" data-page-absente="/player/jeisson-andres-palacios-murillo" class="text-decoration-none">
+                                                <span class="badge badge-score text-white" style="background-color: #24C791;">L5: 71.3</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="col">
+                                    <div class="card player-card">
+                                        <!-- Player Image (Top) -->
+                                        <div class="text-center mt-3">
+                                            <a href="#" data-page-absente="/player/joshua-sargent">
+                                                <img src="https://assets.sorare.com/playerpicture/cbf4c2d6-72a1-43bf-a09a-4be6073cf32c/squared-joshua-sargent_toronto-toronto_football_2026_home_card_edition_name%3Dclassic.png"
+                                                     class="player-img" style="width:100px;" alt="Josh Sargent">
+                                            </a>
+                                        </div>
+                                        <!-- Card Body -->
+                                        <div class="card-body text-center">
+                                            <a href="#" data-page-absente="/player/joshua-sargent" class="text-decoration-none">
+                                                <h5 class="player-name text-muted">Josh Sargent</h5>
+                                            </a>
+                                            <div class="player-info mb-2">
+                                                <span>Forward (26)</span>
+                                            </div>
+                                            <!-- L5 Score -->
+                                                                                        <a href="#" data-page-absente="/player/joshua-sargent" class="text-decoration-none">
+                                                <span class="badge badge-score text-white" style="background-color: #24C791;">L5: 70.1</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="col">
+                                    <div class="card player-card">
+                                        <!-- Player Image (Top) -->
+                                        <div class="text-center mt-3">
+                                            <a href="#" data-page-absente="/player/carles-gil-de-pareja-vicent">
+                                                <img src="https://assets.sorare.com/playerpicture/1553970c-8727-484f-a5fd-30d07afe8541/picture/squared-abcb0126e258151d3a09f14c21cb1b6a.png"
+                                                     class="player-img" style="width:100px;" alt="Carles Gil">
+                                            </a>
+                                        </div>
+                                        <!-- Card Body -->
+                                        <div class="card-body text-center">
+                                            <a href="#" data-page-absente="/player/carles-gil-de-pareja-vicent" class="text-decoration-none">
+                                                <h5 class="player-name text-muted">Carles Gil</h5>
+                                            </a>
+                                            <div class="player-info mb-2">
+                                                <span>Midfielder (34)</span>
+                                            </div>
+                                            <!-- L5 Score -->
+                                                                                        <a href="#" data-page-absente="/player/carles-gil-de-pareja-vicent" class="text-decoration-none">
+                                                <span class="badge badge-score text-white" style="background-color: #24C791;">L5: 67.8</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="col">
+                                    <div class="card player-card">
+                                        <!-- Player Image (Top) -->
+                                        <div class="text-center mt-3">
+                                            <a href="#" data-page-absente="/player/ralph-priso-mbongue">
+                                                <img src="https://assets.sorare.com/playerpicture/9ec7c875-8654-4832-b568-573adf5f6c08/picture/squared-4e9882597524a92e10fa16ed73b8708e.png"
+                                                     class="player-img" style="width:100px;" alt="Ralph Priso ">
+                                            </a>
+                                        </div>
+                                        <!-- Card Body -->
+                                        <div class="card-body text-center">
+                                            <a href="#" data-page-absente="/player/ralph-priso-mbongue" class="text-decoration-none">
+                                                <h5 class="player-name text-muted">Ralph Priso </h5>
+                                            </a>
+                                            <div class="player-info mb-2">
+                                                <span>Midfielder (24)</span>
+                                            </div>
+                                            <!-- L5 Score -->
+                                                                                        <a href="#" data-page-absente="/player/ralph-priso-mbongue" class="text-decoration-none">
+                                                <span class="badge badge-score text-white" style="background-color: #24C791;">L5: 68.2</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="col">
+                                    <div class="card player-card">
+                                        <!-- Player Image (Top) -->
+                                        <div class="text-center mt-3">
+                                            <a href="#" data-page-absente="/player/bruno-steven-caicedo-quinonez">
+                                                <img src="https://assets.sorare.com/playerpicture/1f7f56ef-0d24-4b6e-8859-104fafda2a91/picture/squared-7f966d4c31e93747897d3c1aac9807ec.png"
+                                                     class="player-img" style="width:100px;" alt="Bruno Caicedo">
+                                            </a>
+                                        </div>
+                                        <!-- Card Body -->
+                                        <div class="card-body text-center">
+                                            <a href="#" data-page-absente="/player/bruno-steven-caicedo-quinonez" class="text-decoration-none">
+                                                <h5 class="player-name text-muted">Bruno Caicedo</h5>
+                                            </a>
+                                            <div class="player-info mb-2">
+                                                <span>Forward (21)</span>
+                                            </div>
+                                            <!-- L5 Score -->
+                                                                                        <a href="#" data-page-absente="/player/bruno-steven-caicedo-quinonez" class="text-decoration-none">
+                                                <span class="badge badge-score text-white" style="background-color: #24C791;">L5: 66.5</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="col">
+                                    <div class="card player-card">
+                                        <!-- Player Image (Top) -->
+                                        <div class="text-center mt-3">
+                                            <a href="#" data-page-absente="/player/jack-harrison">
+                                                <img src="https://assets.sorare.com/playerpicture/42c5cc5d-87da-4298-935e-a10ac3508fc4/picture/squared-e076cd96128affa280d0ad4e2a367464.png"
+                                                     class="player-img" style="width:100px;" alt="Jack Harrison">
+                                            </a>
+                                        </div>
+                                        <!-- Card Body -->
+                                        <div class="card-body text-center">
+                                            <a href="#" data-page-absente="/player/jack-harrison" class="text-decoration-none">
+                                                <h5 class="player-name text-muted">Jack Harrison</h5>
+                                            </a>
+                                            <div class="player-info mb-2">
+                                                <span>Forward (30)</span>
+                                            </div>
+                                            <!-- L5 Score -->
+                                                                                        <a href="#" data-page-absente="/player/jack-harrison" class="text-decoration-none">
+                                                <span class="badge badge-score text-white" style="background-color: #24C791;">L5: 67.7</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                                    </div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+</div>
+  </main>
+
+      <!--center>
+  <a href="https://sorare.com/fr/football/my-club/horus-trading" target="_blank">
+    <img src="https://sorarescore.github.io/website-test/images/horus_banner.jpg" alt="Horus Trading" class="horus">
+  </a>
+</center-->
+
+<br/>
+
+<footer class="footer mt-1 py-1 border-top">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+    <div class="text-center text-md-start mb-md-0">
+      <p class="text-muted">     
+        <span class="fw">Partners : </span>  
+        <a href="https://x.com/SorareClub_FR" target="_blank" class="text-decoration-none text-muted fw-small">
+          SorareClub_FR
+        </a>, &nbsp;    
+        <a href="https://sorarefeed.com" target="_blank" class="text-decoration-none text-muted fw-small">
+          SorareFeed
+        </a>
+      </p>
+      <p class="mb-0">
+        <a href="https://sorarescore.github.io/website-test/cgv.html" class="text-decoration-none text-muted fw-small">
+          CGV
+        </a>
+      </p>
+    </div>
+
+    <div class="text-center text-md-end">
+      <div class="social-links text-muted d-flex flex-wrap gap-3 mb-3 p-3">
+        Follow us on : 
+                  <a
+            href="https://x.com/SorareScore"
+            class="text-muted text-decoration-none d-flex align-items-center gap-1 social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="messages.follow_us_on Twitter/X"
+          >
+            <i class="fab fa-x-twitter fa-lg text-muted"></i>
+            <span class="d-none d-sm-inline">Twitter/X</span>
+          </a>
+                  <a
+            href="https://discord.com/channels/1407330134276444261"
+            class="text-muted text-decoration-none d-flex align-items-center gap-1 social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="messages.follow_us_on Discord"
+          >
+            <i class="fab fa-discord fa-lg text-muted"></i>
+            <span class="d-none d-sm-inline">Discord</span>
+          </a>
+                  <a
+            href="https://www.youtube.com/@SorareScore"
+            class="text-muted text-decoration-none d-flex align-items-center gap-1 social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="messages.follow_us_on YouTube"
+          >
+            <i class="fab fa-youtube fa-lg text-muted"></i>
+            <span class="d-none d-sm-inline">YouTube</span>
+          </a>
+              </div>
+
+      <style>
+      .horus {
+        max-width: 80%;
+        height: auto;
+        max-height:60px;
+      }
+
+      .social-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-bottom: 1rem;
+      }
+
+      .social-link {
+        transition: color 0.3s ease, transform 0.2s ease;
+      }
+
+      .social-link:hover {
+        color: #007bff !important;
+        transform: translateY(-2px);
+      }
+
+      @media (max-width: 576px) {
+        .social-link span {
+          display: none !important;
+        }
+        .horus {
+          max-width: 80%;
+          height: auto;
+        }
+      }
+      </style>
+      <!--p class="mb-0">
+        <a href="mailto:contact@soraredeal.com" class="text-dark text-decoration-none">
+          <i class="fas fa-envelope me-1"></i> Contact us
+        </a>
+      </p-->   
+    </div>
+  </div>
+</footer>
+  
+  <!-- CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/css/tom-select.css" rel="stylesheet">
+
+  <!-- JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" 
+          integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" 
+          crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/js/tom-select.complete.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <script>
+      document.addEventListener('DOMContentLoaded', function() {
+
+          
+          
+                });
+  </script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const loadingOverlay = document.getElementById('loading-overlay');
+      const loadingMessage = document.getElementById('loading-message');
+      let loadingTimeout;
+      let messageInterval;
+
+      // Array of friendly messages
+      const messages = [
+        "Lacing up the cleats, just a sec!",
+        "The ref’s checking VAR, almost there!",
+        "Dribbling past bugs to get you sorted!",
+        "Penalty kick in progress, hold still!",
+        "The coach is tweaking the tactics, hang tight!",
+        "Pumping up the ball, nearly ready!"
+      ];
+
+      // Function to rotate messages
+      function rotateMessage() {
+        if (!loadingOverlay.classList.contains('active')) return;
+        loadingMessage.classList.add('fade-out');
+        setTimeout(() => {
+          const randomMessage = messages[Math.floor(Math.random() * messages.length)];
+          loadingMessage.textContent = randomMessage;
+          loadingMessage.classList.remove('fade-out');
+          loadingMessage.classList.add('fade-in');
+        }, 500); // Match fade-out duration
+      }
+
+      // Function to show loading overlay with message rotation
+      function showLoading() {
+        clearTimeout(loadingTimeout);
+        clearInterval(messageInterval);
+        loadingOverlay.classList.add('active');
+        rotateMessage(); // Show initial message
+        messageInterval = setInterval(rotateMessage, 10000); // Rotate every 10 seconds
+        // Auto-hide after 120 seconds if something goes wrong
+        loadingTimeout = setTimeout(() => {
+          hideLoading();
+        }, 1200000);
+      }
+
+      // Function to hide loading overlay
+      function hideLoading() {
+        clearTimeout(loadingTimeout);
+        clearInterval(messageInterval);
+        loadingOverlay.classList.remove('active');
+        loadingMessage.textContent = ''; // Clear message
+      }
+
+      // Show loading indicator on link clicks (only for navigation links)
+      document.querySelectorAll('a[href]').forEach(link => {
+        link.addEventListener('click', function (event) {
+          // Skip links that don't trigger page navigation or are excluded
+          if (
+            this.target === '_blank' ||
+            this.href.includes('javascript:') ||
+            this.href.includes('#') ||
+            this.download ||
+            this.classList.contains('no-loading') ||
+            this.closest('.delete-form') // Exclude delete buttons
+          ) {
+            return;
+          }
+          showLoading();
+        });
+      });
+
+      // Show loading indicator on form submissions (exclude delete forms)
+      document.querySelectorAll('form').forEach(form => {
+        form.addEventListener('submit', function (event) {
+          // Skip forms with no-loading class or delete forms
+          if (
+            form.classList.contains('no-loading') ||
+            form.classList.contains('delete-form')
+          ) {
+            return;
+          }
+          showLoading();
+        });
+      });
+
+      // Hide loading indicator when the page is fully loaded
+      window.addEventListener('load', hideLoading);
+
+      // Handle browser back/forward navigation (cached pages)
+      window.addEventListener('pageshow', function (event) {
+        if (event.persisted) {
+          hideLoading();
+        }
+      });
+
+      // Ensure overlay is hidden after AJAX or programmatic form submissions
+      document.addEventListener('submit', function (event) {
+        const form = event.target;
+        if (form.classList.contains('delete-form')) {
+          // For delete forms, hide overlay after SweetAlert confirmation
+          setTimeout(hideLoading, 0);
+        }
+      });
+    });
+  </script>
+
+  <script>
+    document.documentElement.setAttribute('data-bs-theme', 'dark');
+  </script>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (!window.Capacitor || !window.Capacitor.isNativePlatform()) return;
+
+      const PushNotifications = window.Capacitor.Plugins.PushNotifications;
+      if (!PushNotifications) return;
+
+      function saveDeviceToken(token) {
+        fetch('https://sorarescore.github.io/website-test/save-device-token', {
+          method: 'POST',
+          credentials: 'same-origin',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json',
+            'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').content,
+          },
+          body: JSON.stringify({ device_token: token }),
+        }).catch(() => {});
+      }
+
+      PushNotifications.addListener('registration', function (token) {
+        saveDeviceToken(token.value);
+      });
+
+      PushNotifications.addListener('registrationError', function (error) {
+        console.error('Push registration error', error);
+      });
+
+      PushNotifications.addListener('pushNotificationActionPerformed', function (action) {
+        const url = action.notification && action.notification.data && action.notification.data.url;
+        if (url) window.location.href = url;
+      });
+
+      PushNotifications.requestPermissions().then(function (result) {
+        if (result.receive === 'granted') {
+          PushNotifications.register();
+        }
+      });
+    });
+  </script>
+  
+  <script src="https://sorarescore.github.io/website-test/site_test.js?v=71a224fa"></script></body>
+</html>

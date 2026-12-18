@@ -1,0 +1,3244 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head><meta name="robots" content="noindex,nofollow">
+  <meta name="ga-site-verification" content="tRq6KarMtxjZ_Brir7W8FtxP" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO Meta Tags -->
+  <title>SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare</title>
+  <meta name="description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta name="keywords" content="Sorare, SorareScore, Sorare statistics, Sorare data, Sorare predictions, team optimization, fantasy football, player analysis, Sorare scouting, Sorare cards, Sorare strategy, Sorare tools, Sorare data, Sorare stats, Sorare predictions, Sorare analytics, Sorare optimization, fantasy football tools, football data, lineup builder, Sorare player stats, Sorare insights, football predictions">
+  <meta name="author" content="SorareScore">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:title" content="SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare">
+  <meta property="og:description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta property="og:image" content="https://sorarescore.github.io/website-test/images/og-image.jpg">
+  <meta property="og:url" content="https://sorarescore.github.io/website-test/matchups">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SorareScore - Analysis, Data, and Optimization Tools to Excel in Sorare">
+  <meta name="twitter:description" content="SorareScore provides analysis, data, and predictive tools to save time, optimize your teams, and anticipate player performances to improve your results in Sorare.">
+  <meta name="twitter:image" content="https://sorarescore.github.io/website-test/images/og-image.jpg">
+  <meta name="csrf-token" content="">
+      
+    <meta name="sorarescore-extension-token" content="21PUGSFspY6SmdivvND8AqFRJE57DUborbC9e1rSba8j8hMcGYjGMGow4gtH2C6W">
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1JT02JBBT5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-1JT02JBBT5');
+  </script>
+
+  <!-- Fonts, Bootstrap & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+  <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js'></script>
+
+  
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--bs-body-color);
+      min-height: 100vh;
+      position: relative;
+              background: linear-gradient(to bottom, #4794ce, #225da0) !important;
+            background-attachment: fixed !important;
+    }
+
+        body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-image: url('https://sorarescore.github.io/website-test/images/field.jpg');
+      background-size: cover;
+      background-position: center bottom;
+      opacity: 0.3;
+      z-index: -1;
+      pointer-events: none;
+    }
+    
+
+    /* Soften blocks */
+    .card, 
+    .landing-card, 
+    .how-it-works,
+    .comp-card {
+        background: linear-gradient(135deg, #1b4060 0%, #2b5478 100%) !important;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1) !important;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3) !important;
+        border-radius: 16px !important;
+    }
+
+    .card-header {        
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05) !important;
+        border-top-left-radius: 16px !important;
+        border-top-right-radius: 16px !important;
+    }
+
+    .list-group-item {
+        background-color: transparent !important;
+        border-color: rgba(0, 0, 0, 0.05) !important;
+    }
+
+    .bg-light-grey {
+        background-color: rgba(255, 255, 255, 0.4) !important;
+    }
+
+    h1, 
+    h2, 
+    h3, 
+    h4, 
+    h5, 
+    h6,
+    .draft-title,
+    .section-title,
+    .how-title,
+    .draft-logo,
+    .logo-main,
+    .logo-sub {
+        color: #ffffff !important;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+        font-weight: 800 !important;
+        letter-spacing: -0.02em;
+    }
+
+    .logo-sub::before, 
+    .logo-sub::after {
+        background: #ffffff !important;
+    }
+
+    .logo-mascot { height: 80px; }
+    .navbar-brand { font-weight: 600; font-size: 1.2rem; }
+
+    /* Force light theme for alerts to keep them colored */
+    .alert {
+        --bs-bg-opacity: 1;
+        --bs-alert-bg: rgba(var(--bs-success-rgb), 0.1);
+        --bs-alert-color: var(--bs-success);
+        --bs-alert-border-color: rgba(var(--bs-success-rgb), 0.2);
+    }
+    .alert-success { 
+        background-color: #d1e7dd !important; 
+        color: #0f5132 !important; 
+        border-color: #badbcc !important; 
+    }
+    .alert-danger { 
+        background-color: #f8d7da !important; 
+        color: #842029 !important; 
+        border-color: #f5c2c7 !important; 
+    }
+    .alert-warning { 
+        background-color: #fff3cd !important; 
+        color: #664d03 !important; 
+        border-color: #ffecb5 !important; 
+    }
+    .alert-info { 
+        background-color: #cff4fc !important; 
+        color: #055160 !important; 
+        border-color: #b6effb !important; 
+    }
+    .alert-primary { 
+        background-color: #cfe2ff !important; 
+        color: #084298 !important; 
+        border-color: #bacbe6 !important; 
+    }
+
+    .hero { 
+      background-color: #e9f1fb; 
+      padding: 40px 0; 
+      border-radius: 16px; 
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+    }
+    .hero h1 { font-size: 2.5rem; font-weight: bold; color: #004080; }
+    .btn-primary { background-color: #007bff; border: none; transition: 0.3s ease; }
+    .btn-primary:hover { background-color: #0056b3; }
+    .footer { background-color: var(--footer-bg); padding: 30px 0; color: #555; }
+    .navbar-nav a { font-weight: 500; margin-left: 20px; transition: color 0.3s ease; }
+    .card-player:hover { transform: scale(1.05); box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); }
+    .dropdown-item:hover {
+      background-color: transparent !important;
+      color: inherit !important;
+    }
+
+    /* Loading overlay styles */
+    .loading-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .loading-overlay.active {
+      display: flex;
+      opacity: 1;
+    }
+    .spinner-border {
+      width: 3rem;
+      height: 3rem;
+      border-width: 0.4em;
+      color: #007bff; /* Matches your btn-primary color */
+    }
+    .loading-overlay .text-center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    #loading-message {
+      max-width: 80%;
+      font-weight: 500;
+      color: #fff;
+      opacity: 0;
+      transition: opacity 0.5s ease;
+    }
+    #loading-message.fade-out {
+      opacity: 0;
+    }
+    #loading-message.fade-in {
+      opacity: 1;
+    }
+    .swal2-container {
+      z-index: 10000; /* Higher than loading-overlay (9999) */
+    }
+
+    @media (min-width: 769px) {
+        .container, .container-lg, .container-md, .container-sm, .container-xl {
+            max-width: 1698px !important;
+        }
+    }
+
+    .hexagon-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .hexagon, .hexagon * {
+        position: relative;
+        width: 35px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: bold;
+        font-size: 16px;
+        text-align: center;
+        text-decoration: none !important;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    }
+
+    .hexagon span {
+        text-decoration: none !important;
+        display: inline-block;
+        width: auto;
+        height: auto;
+    }
+
+    a .hexagon, a:hover .hexagon, a .hexagon span, a:hover .hexagon span, a .hexagon *, a:hover .hexagon * {
+        text-decoration: none !important;
+    }
+
+    .no-underline, .no-underline:hover {
+        text-decoration: none !important;
+    }
+
+    .hexagon::before {
+        content: '';
+        position: absolute;
+        top: 2px;
+        left: 2px;
+        right: 2px;
+        bottom: 2px;
+        background: inherit;
+        border-radius: 5px;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+        z-index: -1;
+    }
+
+
+    .l5-cell {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+
+    .l5-value {
+      background-color: rgb(1, 166, 75);
+      color: white;
+      border-radius: 10%;
+      padding: 4px 6px;
+      display: inline-block;
+      min-width: 25px;
+      text-align: center;
+    }
+
+    .l5-progress {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 70%;
+      margin-top: 4px;
+    }
+
+    .l5-progress-bar {
+      width: 100%;
+      height: 4px;
+      background-color: rgb(51, 51, 51);
+      border-radius: 2px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .l5-progress-bar::before {
+      content: '';
+      display: block;
+      height: 100%;
+      width: inherit;
+      background-color: rgb(240, 154, 26);
+      border-radius: 2px;
+      width: var(--l5-percent, 0%);
+    }
+
+    .l5-percent-text {
+      font-size: 10px;
+      color: white;
+      margin-top: 2px;
+    }
+
+    thead.thead-sticky th {
+        position: sticky;
+        top: 0; /* sticky at the top */
+        background-color: #4576a5 !important; /* Dark blue background */
+        color: white !important;
+        z-index: 2; /* to stay above lines */
+    }
+
+
+
+
+    .form-control, .form-control-sm, .form-select, .form-select-sm, .form-check-input, input, select, textarea {
+        background-color: #397186 !important;
+        color: white !important;
+        border-color: #4a90e2 !important;
+    }
+
+    .form-check-input:checked {
+        background-color: #397186 !important;
+        border-color: #4a90e2 !important;
+    }
+
+    /* Accordion Custom Background */
+    .accordion-item, 
+    .accordion-button, 
+    .accordion-body {
+        background-color: #2b5478 !important;
+        color: white !important;
+    }
+
+    .accordion-button:not(.collapsed) {
+        background-color: #2b5478 !important;
+        color: white !important;
+        box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.1) !important;
+    }
+
+    .accordion-button::after {
+        filter: brightness(0) invert(1) !important;
+    }
+
+    .page-link {
+        background-color: #1a3a5a !important;
+        border-color: #2a557d !important;
+        color: #ffffff !important;
+    }
+    .page-item.active .page-link {
+        background-color: #2f5e8b !important;
+        border-color: #5d86ad !important;
+    }
+    .page-item.disabled .page-link {
+        background-color: #1a3a5a !important;
+        opacity: 0.6;
+        color: #ffffff !important;
+    }
+  </style>
+</head>
+<body>
+  <!-- Loading overlay -->
+  <div id="loading-overlay" class="loading-overlay">
+    <div class="text-center">
+      <div class="spinner-border" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+      <p id="loading-message" class="mt-3"></p>
+    </div>
+  </div>
+
+      <!-- Include Bootstrap Icons CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+:root {
+    --background: #1a1a1a;
+    --text-primary: #f8f9fa;
+    --toogle: #1a3a6e;
+    --text-secondary: #e9ecef;
+    --text-muted: #dee2e6;
+    --hero-bg: #2a2a2a;
+    --footer-bg: #2b3b52;
+    --navbar-bg: #2b3b52;
+    --navbar-collapse-bg: #3a3a3a;
+    --block-bg: #2a2a2a;
+    --dropdown-bg: #2a2a2a;
+    --dropdown-border: #4b83c8;
+    --autocomplete-bg: #2a2a2a;
+    --autocomplete-border: #444444;
+    --autocomplete-hover: #3a3a3a;
+    --input-bg: #3a3a3a;
+    --input-bg2: #e1e0e0ff;
+    --input-border: #444444;
+    --slider-bg: #2a2a2a;
+    --slider-border: #444444;
+    --carousel-caption-bg: rgba(61, 112, 163, 0.95);
+    --carousel-control-bg: rgba(0, 0, 0, 0.7);
+    --carousel-control-border: #e0e0e0;
+    --shadow: rgba(0, 0, 0, 0.3);
+    --shadow-hover: rgba(0, 0, 0, 0.3);
+    --thead-bg: #2a2a2a;
+    --thead-bg3: #3a3a3a;
+    --hexagon-bg: #3a3a3a;
+    --progress-bar-bg: #444444;
+    --progress-bar-fill: #f09a1a;
+    --progress-text: #b0b0b0;
+    --image-filter: none; /* For sorare_white.png */
+    --bs-card-bg-test: #1b4060;
+    --bs-card-bg-test2: #1b4060;
+    --text-versus: #bdbc55;
+    --bg-light: #383e43;
+    --bs-navbar-toggler-focus-width: 0px;
+    --nav-text-color: #ffffff;
+    --nav-text-color-down: #ffffff;
+}
+
+#player .card-body {
+    flex: 1 1 auto;
+    padding: 4px 3px !important;
+    color: var(--bs-card-color);
+}
+
+.btn-outline-primary {
+  background-color: #007bff;
+  color: #fff;
+  border-color: #007bff;
+}
+.btn-outline-warning {
+  background-color: #ffc107;
+  color: #212529;
+  border-color: #ffc107;
+}
+.btn-outline-success {
+  background-color: #28a745;
+  color: #fff;
+  border-color: #28a745;
+}
+.btn-outline-danger {
+  background-color: #dc3545;
+  color: #fff;
+  border-color: #dc3545;
+}
+
+.bg-light {
+    background-color: var(--bg-light) !important;
+}
+
+.card-body.bg-light-1 {
+    background-color: var(--bg-light) !important;
+}
+
+.card.bg-light-grey {
+    background-color: var(--bs-card-bg-test2) !important;
+}
+
+
+.bg-dark-blue {
+    background-color: #27598d !important;
+}
+
+.table tbody tr {
+    background-color: #0a3a6b !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    background-color: #0b345e !important;
+    color: var(--td-color, var(--text-primary)) !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(even) > * {
+    background-color: #153657 !important;
+    color: var(--td-color, var(--text-primary)) !important;
+}
+
+.table-hover tbody tr:hover > * {
+    background-color: #105a9e !important;
+    color: white !important;
+}
+
+.table th, .table td {
+    color: var(--td-color, var(--text-primary)) !important;
+}
+
+.case {
+    background-color: var(--thead-bg3) !important;
+}
+
+/* Navbar styling */
+.navbar {
+    background-color: var(--navbar-bg) !important;
+    padding: 0.5rem 1rem;
+    min-height: 50px;
+}
+
+.navbar-toggler:focus{
+    text-decoration: none;
+    outline: 0;
+    box-shadow: none !important;
+}
+
+.navbar-toggler {
+    background-color: var(--toogle) !important;    
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 0.8)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.navbar-brand img {
+    height: 40px;
+}
+
+/* Search input */
+#playerSearch {
+    border-radius: 0.4rem;
+    border: 1px solid var(--input-border);
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+    background-color: var(--input-bg2);
+    color: white !important;
+    transition: border 0.2s ease, box-shadow 0.2s ease;
+    width: 200px;
+}
+
+.badge {
+    font-size: 0.75rem;
+    padding: 0.25em 0.5em;
+    border-radius: 0.2rem;
+    display: inline-block;
+    min-width: 25px;
+    text-align: center;
+    color: #fff !important; /* Forces white text by default */
+}
+
+.badge.text-dark {
+    color: var(--text-primary) !important; /* Allows override with text-dark */
+}
+
+.badge-in-season {
+    background-color: #28a745; /* Green for "In season" */
+    color: #fff; /* White text for contrast */
+}
+
+.badge-classic {
+    background-color: #6c757d; /* Gray for "Classic" */
+    color: #fff; /* White text for contrast */
+}
+
+.badge-in-season:hover,
+.badge-classic:hover {
+    opacity: 0.9; /* Subtle hover effect */
+}
+
+#playerSearch::placeholder {
+    color: white !important;
+}
+
+.card{
+    background-color: var(--bs-card-bg-test) !important;
+}
+
+.list-group {
+    --bs-list-group-bg: #365D7F  !important;
+}
+
+.vs-cell, .score-text-cell{
+    color: var(--text-versus) !important;
+}
+
+.text-muted {
+    color: var(--text-primary) !important;
+}
+
+.accordion-button {
+    color: var(--text-primary) !important;
+}
+
+.text-muted .fw-semibold  {
+    color: var(--text-primary) !important;
+}
+
+#playerSearch:focus {
+    outline: none;
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.2);
+}
+
+#autocomplete-list:empty {
+    display: none;
+}
+
+#autocomplete-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--autocomplete-bg);
+    border: 1px solid var(--autocomplete-border);
+    border-radius: 0 0 0.4rem 0.4rem;
+    box-shadow: 0 2px 8px var(--shadow);
+    max-height: 200px;
+    overflow-y: auto;
+    z-index: 1000;
+    margin-top: -1px;
+}
+
+#autocomplete-list li {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+    color: var(--text-primary);
+    transition: background-color 0.15s;
+}
+
+#autocomplete-list li:hover {
+    background-color: var(--autocomplete-hover);
+    cursor: pointer;
+}
+
+.nav-link {
+    font-size: 0.9rem;
+    padding: 0.4rem 0.8rem !important;
+    color: var(--nav-text-color, var(--text-primary)) !important; /* Use custom nav text color */
+}
+
+.dropdown-menu {
+    background: #293d5e;
+    border: 1px solid var(--dropdown-border);
+    border-radius: 6px;
+    box-shadow: 0 4px 10px var(--shadow);
+    padding: 0.5rem 0;
+    min-width: 295px;
+    z-index: 1000;
+    display: none;
+}
+
+.dropdown-menu.show {
+    display: block;
+}
+
+.dropdown-item {
+    color: var(--nav-text-color-down, var(--text-primary)); /* Use custom nav text color */
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding: 0.2rem 0.1rem;
+    display: flex;
+    align-items: center;
+    position: relative;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.text-dark{
+    color: var(--text-primary, var(--text-primary)) !important; /* Use custom nav text color */
+}
+
+.dropdown-item:hover {
+    color: var(--text-secondary) !important;
+    background-color: var(--autocomplete-hover);
+}
+
+.dropdown-item:hover i {
+    transform: scale(1.1);
+}
+
+.dropdown-item i {
+    margin-right: 10px;
+    font-size: 1rem;
+    transition: transform 0.2s ease, color 0.2s ease;
+    color: var(--nav-text-color-down, var(--text-primary)); /* Use custom nav text color for icons */
+}
+
+.dropdown-divider {
+    border-color: var(--dropdown-border);
+    opacity: 0.2;
+}
+
+.nav-link.dropdown-toggle {
+    position: relative;
+    padding-right: 1.6rem !important;
+    color: var(--nav-text-color, var(--text-primary)) !important; /* Use custom nav text color */
+    transition: color 0.2s ease;
+}
+
+.nav-link.dropdown-toggle:hover {
+    color: var(--nav-text-color) !important;
+    opacity: 0.8;
+}
+
+.nav-link.dropdown-toggle::after {
+    border: none;
+    content: '\f0d7';
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+    font-size: 0.7rem;
+    position: absolute;
+    right: 0.6rem;
+    top: 50%;
+    transform: translateY(-50%) rotate(0deg);
+    transition: transform 0.3s ease;
+    color: var(--dropdown-border);
+}
+
+.nav-link.dropdown-toggle.show::after {
+    transform: translateY(-50%) rotate(180deg);
+}
+
+/* Mobile-specific styles */
+@media (max-width: 992px) {
+    .navbar-nav {
+        padding: 1rem 0;
+    }
+    .dropdown-menu {
+        min-width: 100%;
+        border: none;
+        box-shadow: none;
+        background: #293d5e;
+        border-radius: 0;
+        display: block;
+        position: static !important;
+        padding: 0.5rem 1rem;
+    }
+    .dropdown-item {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+        color: var(--nav-text-color, var(--text-primary)); /* Use custom nav text color */
+    }
+    .nav-link {
+        padding: 0.5rem 1rem !important;
+        font-size: 1rem;
+        color: var(--nav-text-color, var(--text-primary)) !important; /* Use custom nav text color */
+    }
+    .nav-link.dropdown-toggle::after {
+        right: 1rem;
+    }
+    .navbar-collapse {
+        background: var(--navbar-bg);
+        border-top: 1px solid var(--autocomplete-border);
+        margin-left: -1rem;
+    }
+    .mobile-dropdown-header {
+        font-weight: 600;
+        color: var(--nav-text-color, var(--text-primary)); /* Use custom nav text color */
+        padding: 0.5rem 1rem;
+        font-size: 1.1rem;
+    }
+
+    .navbar-nav a {
+        color: var(--nav-text-color, var(--text-primary)); /* Use custom nav text color */
+    }
+}
+
+/* Footer styling */
+.footer {
+    background-color: var(--footer-bg) !important;
+    padding: 2rem 0; /* Adjusted padding */
+    border-top: 1px solid var(--input-border); /* Use theme border color */
+}
+
+.footer .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+        justify-content: space-between;
+        max-width: 1698px !important;
+    }
+}
+
+.footer-copyright,
+.footer-partners,
+.footer-partners a {
+    color: var(--nav-text-color, var(--text-primary)) !important; /* White in light mode */
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.footer-partners .partner-label {
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+    font-weight: 600;
+}
+
+.footer-partners a {
+    color: var(--text-muted); /* Slightly dimmer for links */
+    text-decoration: none;
+}
+
+.footer-partners a:hover {
+    color: var(--text-secondary); /* Hover color */
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+}
+
+.social-link {
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.social-link:hover {
+    color: #007bff !important; /* Bootstrap primary blue on hover */
+    transform: translateY(-2px);
+}
+
+.social-link i {
+    color: var(--nav-text-color, var(--text-primary)); /* White in light mode */
+}
+
+.social-link:hover i {
+    color: #007bff !important; /* Match hover color */
+}
+
+@media (max-width: 576px) {
+    .social-link span {
+        display: none !important;
+    }
+}
+
+.text-dark{
+    color: var(--text-primary, var(--text-primary)) !important; /* Use custom nav text color */
+}.text-black{
+    color: var(--text-primary, var(--text-primary)) !important; /* Use custom nav text color */
+}
+
+/* Banner */
+    .banner {
+        background-color: #040404;
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+
+    .banner-image {
+        height: 100px;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    @media only screen and (max-width: 600px) {
+        .banner-image {
+            content: url("https://sorarescore.github.io/website-test/images/mobile-banner.jpg");
+            height: 60px;
+        }
+    }
+
+    /* Premium locked style */
+    .dropdown-item.premium-locked {
+        color: #adb5bd !important;
+        opacity: 0.7;
+    }
+    .dropdown-item.premium-locked i {
+        color: #adb5bd !important;
+    }
+    .dropdown-item.premium-locked:hover {
+        background-color: rgba(0,0,0,0.05);
+        cursor: not-allowed;
+    }
+
+    .premium-badge-text {
+        color: white !important;
+    }
+
+/* Stats block for guest users */
+</style>
+
+<nav class="navbar navbar-expand-lg shadow-sm">
+    <div class="container-fluid px-1">
+        <a class="navbar-brand d-flex align-items-center" href="https://sorarescore.github.io/website-test/dashboard.html">
+            <img src="https://sorarescore.github.io/website-test/images/logo.png" alt="Logo" class="me-2">
+        </a>
+
+        <button class="navbar-toggler phone" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <div class="position-relative me-3">
+                <input type="search" id="playerSearch" class="form-control" placeholder="Search" autocomplete="off">
+                <ul id="autocomplete-list" class="list-unstyled mb-0"></ul>
+            </div>
+
+            
+            <ul class="navbar-nav ms-auto align-items-center">
+                                    <!-- Desktop Menu -->
+                    <div class="d-none d-lg-block" style="padding-right:100px;">
+                        <ul class="navbar-nav d-flex flex-row gap-2">
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="scoutingDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-search me-1"></i> Scouting
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="scoutingDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/player-stats.html">🔍 Database - Players</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/database/teams.html">🛡️ Database - Teams</a></li>
+                                    
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/player-stats/lineup.html">🎯 Lineup Builder </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sorare-set.html">🃏 Lineup Builder Divination</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/hot-streaks.html">🔥 Lineup Builder - Hot Streaks</a></li>
+                                    
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/matchups.html">🆚 Matchup </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/matchup-calendar.html">📅 Rivals Calendar </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/transfers.html">📝 Latest transfers & rumors</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/daily-missions.html">🎯 Daily missions <span class="badge bg-success ms-2" style="font-size: 0.6rem;">NEW</span></a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="myClubDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-person-fill me-1"></i> My club
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="myClubDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/mygallery.html">⚽ Gallery</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/lowest-xp-next-level.html">🔝 Cards close to leveling up</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/profit-potential.html">💰 Cards with potential profit </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/profile.html">🛠️ My settings</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="gameweekDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-calendar-event me-1"></i> Gameweek
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="gameweekDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matches.html">⚽ Matches</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/so5-lineups.html">🧑‍🧑‍🧒‍🧒 Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/set-lineups.html">🃏 Set Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/claimed-tasks.html">🔥 Streaks</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/manager-rewards.html">💸 Rewards</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/cash.html">💰 Cash Overview</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/arena.html">🛡️ Arena</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/wheel.html">🎡 Wheel</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="marketDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-shop me-1"></i> Market
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="marketDropdown">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players-out-of-contract.html">📂 Players out of contract</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sales/top-sales-volume-today.html">📈 Top sales</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/traders/search.html">🕵️ Search for cards among traders</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/competition-prices.html">📊 Competition price trends</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/best-ratio.html">🎯 Best seal points per Euro </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/gallery-sealed-cards.html">🔓 Recoverable seal points </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="exchangesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-arrow-left-right me-1"></i> Exchanges
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="exchangesDropdown">
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/price-alerts.html">🔔 Price Alerts </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players/interested/cheapest.html">🏷️ Cheapest Cards of followed</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/bundles/marketplace.html">📦 Bundle marketplace</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/received.html">📩 Offers received </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/sent.html">📨 Offers sent </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/blog.html">
+                                    <i class="bi bi-newspaper me-1"></i> Blog
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/extension/presentation.html">
+                                    <i class="bi bi-puzzle me-1"></i> Extension
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/premium.html">
+                                    <span class="badge bg-warning premium-badge-text"><i class="bi bi-star-fill me-1"></i> PREMIUM</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Mobile Menu -->
+                    <div class="d-lg-none">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Scouting</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/player-stats.html">🔍 Database - Players</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/database/teams.html">🛡️ Database - Teams</a></li>
+                                    
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/player-stats/lineup.html">🎯 Lineup Builder</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sorare-set.html">🃏 Lineup Builder Divination</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/hot-streaks.html">🔥 Lineup Builder - Hot Streaks</a></li>
+                                    
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matchups.html">🆚 Matchup</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matchup-calendar.html">📅 Rivals Calendar</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/transfers.html">📝 Latest transfers & rumors</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/daily-missions.html">🎯 Daily missions <span class="badge bg-success ms-2" style="font-size: 0.6rem;">NEW</span></a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">My club</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/mygallery.html">⚽ Gallery</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/lowest-xp-next-level.html">🔝 Cards close to leveling up</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/profit-potential.html">💰 Cards with potential profit </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/profile.html">🛠️ My settings</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Gameweek</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/matches.html">⚽ Matches</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/so5-lineups.html">🧑‍🧑‍🧒‍🧒 Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/set-lineups.html">🃏 Set Lineups</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/claimed-tasks.html">🔥 Streaks</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/manager-rewards.html">💸 Rewards</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/cash.html">💰 Cash Overview</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/arena.html">🛡️ Arena</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/wheel.html">🎡 Wheel</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Market</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players-out-of-contract.html">📂 Players out of contract</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/sales/top-sales-volume-today.html">📈 Top sales</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/traders/search.html">🕵️ Search for cards among traders</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/competition-prices.html">📊 Competition price trends</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/best-ratio.html">🎯 Best seal points per Euro </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/gallery-sealed-cards.html">🔓 Recoverable seal points </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <div class="mobile-dropdown-header">Exchanges</div>
+                                <ul class="list-unstyled">
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/price-alerts.html">🔔 Price Alerts </a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/players/interested/cheapest.html">🏷️ Cheapest Cards of followed</a></li>
+                                    <li><a class="dropdown-item" href="https://sorarescore.github.io/website-test/bundles/marketplace.html">📦 Bundle marketplace</a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/received.html">📩 Offers received </a></li>
+                                    <li><a class="dropdown-item " href="https://sorarescore.github.io/website-test/offer/sent.html">📨 Offers sent </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="dropdown-item" href="https://sorarescore.github.io/website-test/extension/presentation.html">
+                                    <i class="bi bi-puzzle me-1"></i> Extension
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://sorarescore.github.io/website-test/premium.html">
+                                    <div class="mobile-dropdown-header"><span class="badge bg-warning text-dark"><i class="bi bi-star-fill me-1"></i> PREMIUM</span></div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                
+                <li class="nav-item ms-2">
+                                                                    <form method="POST" action="#" data-page-absente="/logout" class="d-inline">
+                            <input type="hidden" name="_token" value="" autocomplete="off">                            <button type="submit" class="btn btn-danger btn-logout" aria-label="Log out">
+                                <i class="fas fa-sign-out-alt"></i>
+                            </button>
+                        </form>
+                                    </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  localStorage.removeItem('hasReloaded');
+});
+
+document.addEventListener('DOMContentLoaded', () => {
+    const html = document.documentElement;
+    html.setAttribute('data-theme', 'dark');
+    html.setAttribute('data-bs-theme', 'dark');
+    localStorage.setItem('theme', 'dark');
+
+    // Player search
+    const searchInput = document.getElementById('playerSearch');
+    const resultsList = document.getElementById('autocomplete-list');
+    let timeout;
+    let results = [];
+
+    if (searchInput && resultsList) {
+        searchInput.addEventListener('input', () => {
+            clearTimeout(timeout);
+            const query = searchInput.value.trim();
+
+            if (query.length < 2) {
+                resultsList.innerHTML = '';
+                return;
+            }
+
+            timeout = setTimeout(() => {
+                fetch(`/api/player-search?query=${encodeURIComponent(query)}`)
+                    .then(res => res.json())
+                    .then(data => {
+                        results = data;
+                        resultsList.innerHTML = '';
+
+                        data.forEach(item => {
+                            const li = document.createElement('li');
+                            li.textContent = item.type === 'user' ? `👤 ${item.name}` : 
+                                            item.type === 'team' ? `👥 ${item.name}` : 
+                                            `⚽ ${item.name}`;
+                            li.addEventListener('click', () => {
+                                window.location.href = item.type === 'user' ? `/managers/${item.slug}` : 
+                                                      item.type === 'team' ? `/team/${item.slug}` : 
+                                                      `/player/${item.slug}`;
+                            });
+                            resultsList.appendChild(li);
+                        });
+                    });
+            }, 300);
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!searchInput.contains(e.target) && !resultsList.contains(e.target)) {
+                resultsList.innerHTML = '';
+            }
+        });
+
+        searchInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                const match = results.find(p => p.name.toLowerCase() === searchInput.value.trim().toLowerCase());
+                if (match) {
+                    window.location.href = match.type === 'user' ? `/managers/${match.slug}` : 
+                                          match.type === 'team' ? `/team/${match.slug}` : 
+                                          `/player/${match.slug}`;
+                }
+            }
+        });
+    }    
+
+    // Initialize tooltips
+    const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+    tooltipTriggerList.forEach(tooltipTriggerEl => {
+        new bootstrap.Tooltip(tooltipTriggerEl);
+    });
+});
+</script>  
+  <main class="py-3" style="min-height: 70vh;">
+    <div class="container">
+    <!-- Compact Filter Block -->
+    <div class="card shadow-sm" style="position: sticky; top: 0; z-index: 2; border-radius: 16px 16px 0px 0px !important;">
+        <div class="card-header p-2 d-flex justify-content-between align-items-center" style="background-color: #385F85;">
+            <h5 class="mb-0">🆚 <span class="d-none d-sm-inline text-muted">Matchup Database</span></h5>
+
+            <!-- Current Filters -->
+            <div class="current-filters d-flex flex-nowrap overflow-auto gap-1">
+                                                                                                                                                                                                                                                                                    </div>
+
+            <button class="btn btn-link p-0 text-decoration-none text-black" type="button" data-bs-toggle="collapse" data-bs-target="#filterCollapse" aria-expanded="false" aria-controls="filterCollapse">
+                <i class="fas fa-filter"></i> Filters
+            </button>
+        </div>
+        <div class="card-body p-2 collapse" id="filterCollapse">
+            <!-- Filter Form -->
+            <form method="GET" action="https://sorarescore.github.io/website-test/matchups.html" id="filter-form">
+                <input type="hidden" name="sort_column" value="win">
+                <input type="hidden" name="sort_direction" value="desc">
+
+                <!-- Dropdown Filters -->
+                <div class="d-flex flex-wrap gap-2 mb-2 align-items-center">
+                    <!-- Gameweek Dropdown -->
+                    <select name="gameweek" class="form-select form-select-sm" style="width: 100px;">
+                        <option value="">All GWs</option>
+                                                    <option value="9" >GW9</option>
+                                                    <option value="11" >GW11</option>
+                                            </select>
+
+                    <!-- League Filter -->
+                    <div class="league-filter-wrapper">
+                        <!-- Multiselect Dropdown for Desktop -->
+                        <div class="league-multiselect d-none d-md-block" style="width: 100px;">
+                            <button class="btn btn-outline-light btn-sm dropdown-toggle w-100" type="button" id="leagueDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                                League
+                            </button>
+                            <ul class="dropdown-menu w-100" aria-labelledby="leagueDropdown" style="max-height: 200px; overflow-y: auto;">
+                                                                    <li>
+                                        <label class="dropdown-item">
+                                            <input type="checkbox" name="league[]" value="Belgium" >
+                                            &nbsp;Belgium
+                                        </label>
+                                    </li>
+                                                                    <li>
+                                        <label class="dropdown-item">
+                                            <input type="checkbox" name="league[]" value="Contender" >
+                                            &nbsp;Contender
+                                        </label>
+                                    </li>
+                                                                    <li>
+                                        <label class="dropdown-item">
+                                            <input type="checkbox" name="league[]" value="England 1" >
+                                            &nbsp;England 1
+                                        </label>
+                                    </li>
+                                                                    <li>
+                                        <label class="dropdown-item">
+                                            <input type="checkbox" name="league[]" value="England 2" >
+                                            &nbsp;England 2
+                                        </label>
+                                    </li>
+                                                                    <li>
+                                        <label class="dropdown-item">
+                                            <input type="checkbox" name="league[]" value="Germany 1" >
+                                            &nbsp;Germany 1
+                                        </label>
+                                    </li>
+                                                                    <li>
+                                        <label class="dropdown-item">
+                                            <input type="checkbox" name="league[]" value="Italy 1" >
+                                            &nbsp;Italy 1
+                                        </label>
+                                    </li>
+                                                                    <li>
+                                        <label class="dropdown-item">
+                                            <input type="checkbox" name="league[]" value="Japan" >
+                                            &nbsp;Japan
+                                        </label>
+                                    </li>
+                                                                    <li>
+                                        <label class="dropdown-item">
+                                            <input type="checkbox" name="league[]" value="Netherlands" >
+                                            &nbsp;Netherlands
+                                        </label>
+                                    </li>
+                                                                    <li>
+                                        <label class="dropdown-item">
+                                            <input type="checkbox" name="league[]" value="Portugal" >
+                                            &nbsp;Portugal
+                                        </label>
+                                    </li>
+                                                                    <li>
+                                        <label class="dropdown-item">
+                                            <input type="checkbox" name="league[]" value="Scotland" >
+                                            &nbsp;Scotland
+                                        </label>
+                                    </li>
+                                                                    <li>
+                                        <label class="dropdown-item">
+                                            <input type="checkbox" name="league[]" value="Spain 1" >
+                                            &nbsp;Spain 1
+                                        </label>
+                                    </li>
+                                                                    <li>
+                                        <label class="dropdown-item">
+                                            <input type="checkbox" name="league[]" value="USA" >
+                                            &nbsp;USA
+                                        </label>
+                                    </li>
+                                                            </ul>
+                        </div>
+
+                        <!-- Single Select Dropdown for Mobile -->
+                        <select name="league[]" class="form-select form-select-sm d-md-none" style="width: 100px;">
+                            <option value="">All Leagues</option>
+                                                            <option value="Belgium" >
+                                    Belgium
+                                </option>
+                                                            <option value="Contender" >
+                                    Contender
+                                </option>
+                                                            <option value="England 1" >
+                                    England 1
+                                </option>
+                                                            <option value="England 2" >
+                                    England 2
+                                </option>
+                                                            <option value="Germany 1" >
+                                    Germany 1
+                                </option>
+                                                            <option value="Italy 1" >
+                                    Italy 1
+                                </option>
+                                                            <option value="Japan" >
+                                    Japan
+                                </option>
+                                                            <option value="Netherlands" >
+                                    Netherlands
+                                </option>
+                                                            <option value="Portugal" >
+                                    Portugal
+                                </option>
+                                                            <option value="Scotland" >
+                                    Scotland
+                                </option>
+                                                            <option value="Spain 1" >
+                                    Spain 1
+                                </option>
+                                                            <option value="USA" >
+                                    USA
+                                </option>
+                                                    </select>
+                    </div>
+
+                    <!-- Home/Away Dropdown -->
+                    <select name="home_away" class="form-select form-select-sm" style="width: 150px;">
+                        <option value="">Home/Away</option>
+                        <option value="Home" >Home</option>
+                        <option value="Away" >Away</option>
+                    </select>
+
+                    <!-- Search Input -->
+                    <input type="text" name="search" class="form-control form-control-sm" placeholder="Search team" value="" style="width: 150px;">
+
+                    <!-- My Players Checkbox -->
+                    <div class="form-check">
+                        <input type="checkbox" name="my_players" value="1" class="form-check-input" id="myPlayers" >
+                        <label class="form-check-label" for="myPlayers">My Players</label>
+                    </div>
+
+                    <button type="button" id="reset-filter" class="btn btn-outline-light btn-sm">Reset</button>
+                </div>
+
+                <!-- Numeric Filters (Accordion) -->
+                <div class="accordion" id="numericFilters">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="probabilityHeading">
+                            <button class="accordion-button collapsed btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#probabilityCollapse" aria-expanded="false" aria-controls="probabilityCollapse">
+                                Probabilities
+                            </button>
+                        </h2>
+                        <div id="probabilityCollapse" class="accordion-collapse collapse" aria-labelledby="probabilityHeading" data-bs-parent="#numericFilters">
+                            <div class="accordion-body p-2">
+                                <div class="d-flex flex-wrap gap-2">
+                                    <div class="d-flex gap-1">
+                                        <input type="number" name="win-min" placeholder="Win Min" value="" class="form-control form-control-sm" style="width: 100px;" step="any">
+                                        <input type="number" name="win-max" placeholder="Win Max" value="" class="form-control form-control-sm" style="width: 100px;" step="any">
+                                    </div>
+                                    <div class="d-flex gap-1">
+                                        <input type="number" name="cs-min" placeholder="CS Min" value="" class="form-control form-control-sm" style="width: 100px;" step="any">
+                                        <input type="number" name="cs-max" placeholder="CS Max" value="" class="form-control form-control-sm" style="width: 100px;" step="any">
+                                    </div>
+                                    <div class="d-flex gap-1">
+                                        <input type="number" name="three_gs-min" placeholder="3GS Min" value="" class="form-control form-control-sm" style="width: 100px;" step="any">
+                                        <input type="number" name="three_gs-max" placeholder="3GS Max" value="" class="form-control form-control-sm" style="width: 100px;" step="any">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Matchup Table -->
+    <div class="card shadow-sm" style="border-radius: 0px !important;">
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-striped table-hover mb-0">
+                    <thead class="bg-dark-blue text-white thead-sticky">
+                        <tr>
+                            <th class="text-white"><a class="text-white text-decoration-none" href="https://sorarescore.github.io/website-test/matchups.html">GW</a></th>
+                            <th class="text-white"><a class="text-white text-decoration-none" href="https://sorarescore.github.io/website-test/matchups.html">League</a></th>
+                            <th></th>
+                            <th class="text-white"><a class="text-white text-decoration-none" href="https://sorarescore.github.io/website-test/matchups.html">Team</a></th>
+                            <th class="text-white"><a class="text-white text-decoration-none" href="https://sorarescore.github.io/website-test/matchups.html">H/A</a></th>
+                            <th></th>
+                            <th class="text-white"><a class="text-white text-decoration-none" href="https://sorarescore.github.io/website-test/matchups.html">Opponent</a></th>
+                            <th class="text-white"><a class="text-white text-decoration-none" href="https://sorarescore.github.io/website-test/matchups.html">Win%</a></th>
+                            <th class="text-white"><a class="text-white text-decoration-none" href="https://sorarescore.github.io/website-test/matchups.html">CS%</a></th>
+                            <th class="text-white"><a class="text-white text-decoration-none" href="https://sorarescore.github.io/website-test/matchups.html">3GS%</a></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                                                            <tr>
+                                <td>9</td>
+                                <td>Japan</td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/kashima-antlers-kashima-ibaraki.html" target="_blank" class="text-decoration-none" title="Kashima Antlers - 3rd">
+                                        <img src="https://assets.sorare.com/team/21200253-8924-4a79-8c3c-3132836c519b/picture/low_res-2e9baf82875e3d86fdd2269fa49b9197.png" alt="Kashima Antlers - 3rd" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/kashima-antlers-kashima-ibaraki.html" target="_blank" class="text-decoration-none text-muted" title="Kashima Antlers - 3rd">
+                                        Kashima Antlers - 3rd
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/9-kashima-antlers-kashima-ibaraki-tokyo-verdy-tokyo" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        ✈️
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/tokyo-verdy-tokyo.html" target="_blank" class="text-decoration-none" title="Tokyo Verdy - 17th">
+                                        <img src="https://assets.sorare.com/team/f994f518-e6f5-4cb1-8ec9-34aea1049199/picture/low_res-6ddaf4aa0a6821626b9e8d2588e896bd.png" alt="Tokyo Verdy - 17th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/tokyo-verdy-tokyo.html" target="_blank" class="text-decoration-none text-muted" title="Tokyo Verdy - 17th">
+                                        Tokyo Verdy - 17th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="53"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        53%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="41"
+                                        style="background-color: #24C791; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        41%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="22"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        22%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td>Japan</td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/tokyo-tokyo.html" target="_blank" class="text-decoration-none" title="FC Tokyo - 11th">
+                                        <img src="https://assets.sorare.com/team/dd6e6faa-489f-400b-bed4-63eda53ab111/picture/low_res-5375dafc87b3787db272932b46bdea69.png" alt="FC Tokyo - 11th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/tokyo-tokyo.html" target="_blank" class="text-decoration-none text-muted" title="FC Tokyo - 11th">
+                                        FC Tokyo - 11th
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/9-tokyo-tokyo-v-varen-nagasaki-isahaya" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        ✈️
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/v-varen-nagasaki-isahaya" target="_blank" class="text-decoration-none" title="V-Varen Nagasaki - 16th">
+                                        <img src="https://assets.sorare.com/club/be159e20-b04e-4d26-9ebc-9dc361a2301b/picture/low_res-d6b290ac23b7944b9e5f0e652b96bc1b.png" alt="V-Varen Nagasaki - 16th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/v-varen-nagasaki-isahaya" target="_blank" class="text-decoration-none text-muted" title="V-Varen Nagasaki - 16th">
+                                        V-Varen Nagasaki - 16th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="53"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        53%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="38"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        38%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="24"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        24%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>11</td>
+                                <td>England 1</td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/brighton-hove-albion-brighton-east-sussex.html" target="_blank" class="text-decoration-none" title="Brighton &amp; Hove Albion FC - 1st">
+                                        <img src="https://assets.sorare.com/team/26264b59-9eaf-4aab-b007-23a615b3775d/picture/low_res-801b76708e11af33c7c47b5ed036cb58.png" alt="Brighton &amp; Hove Albion FC - 1st" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/brighton-hove-albion-brighton-east-sussex.html" target="_blank" class="text-decoration-none text-muted" title="Brighton &amp; Hove Albion FC - 1st">
+                                        Brighton &amp; Hove Albion FC - 1st
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/11-brighton-hove-albion-brighton-east-sussex-leeds-united-leeds-west-yorkshire" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        🏠
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/leeds-united-leeds-west-yorkshire.html" target="_blank" class="text-decoration-none" title="Leeds United FC - 9th">
+                                        <img src="https://assets.sorare.com/team/1b20c0e8-7098-44dc-b5f7-fa4f3f97ef08/picture/low_res-2144425813e53851c04d836550b7c8a9.png" alt="Leeds United FC - 9th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/leeds-united-leeds-west-yorkshire.html" target="_blank" class="text-decoration-none text-muted" title="Leeds United FC - 9th">
+                                        Leeds United FC - 9th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="52"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        52%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="35"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        35%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="26"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        26%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td>Spain 1</td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/real-sociedad-donostia-san-sebastian.html" target="_blank" class="text-decoration-none" title="Real Sociedad - 19th">
+                                        <img src="https://assets.sorare.com/team/ca360950-97cf-401c-8b8b-4997a758ea18/picture/low_res-f812c3a734eab2437a773becafb98c8a.png" alt="Real Sociedad - 19th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/real-sociedad-donostia-san-sebastian.html" target="_blank" class="text-decoration-none text-muted" title="Real Sociedad - 19th">
+                                        Real Sociedad - 19th
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/9-real-sociedad-donostia-san-sebastian-espanyol-barcelona" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        🏠
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/espanyol-barcelona.html" target="_blank" class="text-decoration-none" title="RCD Espanyol de Barcelona - 8th">
+                                        <img src="https://assets.sorare.com/team/abcb2624-52c9-4b25-9478-41f67042cd45/picture/low_res-12c83fff99901eb15291738d883e7507.png" alt="RCD Espanyol de Barcelona - 8th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/espanyol-barcelona.html" target="_blank" class="text-decoration-none text-muted" title="RCD Espanyol de Barcelona - 8th">
+                                        RCD Espanyol de Barcelona - 8th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="51"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        51%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="34"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        34%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="24"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        24%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td>England 1</td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/chelsea-london.html" target="_blank" class="text-decoration-none" title="Chelsea FC - 6th">
+                                        <img src="https://assets.sorare.com/team/698a819f-13b0-4121-b912-12b8d3da1da1/picture/low_res-5848ee05996776971d7744e9218efe72.png" alt="Chelsea FC - 6th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/chelsea-london.html" target="_blank" class="text-decoration-none text-muted" title="Chelsea FC - 6th">
+                                        Chelsea FC - 6th
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/9-chelsea-london-brighton-hove-albion-brighton-east-sussex" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        🏠
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/brighton-hove-albion-brighton-east-sussex.html" target="_blank" class="text-decoration-none" title="Brighton &amp; Hove Albion FC - 1st">
+                                        <img src="https://assets.sorare.com/team/26264b59-9eaf-4aab-b007-23a615b3775d/picture/low_res-801b76708e11af33c7c47b5ed036cb58.png" alt="Brighton &amp; Hove Albion FC - 1st" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/brighton-hove-albion-brighton-east-sussex.html" target="_blank" class="text-decoration-none text-muted" title="Brighton &amp; Hove Albion FC - 1st">
+                                        Brighton &amp; Hove Albion FC - 1st
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="51"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        51%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="31"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        31%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="26"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        26%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td>Japan</td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/vissel-kobe-kobe" target="_blank" class="text-decoration-none" title="Vissel Kobe - 8th">
+                                        <img src="https://assets.sorare.com/team/0c48f35e-6e82-47f7-af6d-483eba5da77e/picture/low_res-3a15e4c8d365dccb0eea70bf07ae4aa5.png" alt="Vissel Kobe - 8th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/vissel-kobe-kobe" target="_blank" class="text-decoration-none text-muted" title="Vissel Kobe - 8th">
+                                        Vissel Kobe - 8th
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/9-vissel-kobe-kobe-cerezo-osaka-osaka-osaka" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        🏠
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/cerezo-osaka-osaka-osaka" target="_blank" class="text-decoration-none" title="Cerezo Osaka - 6th">
+                                        <img src="https://assets.sorare.com/team/bfb24c8d-2a9b-4144-a83c-4dab0bdbc4a8/picture/low_res-db85c20036fdeaee638598c52fb6b1bc.png" alt="Cerezo Osaka - 6th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/cerezo-osaka-osaka-osaka" target="_blank" class="text-decoration-none text-muted" title="Cerezo Osaka - 6th">
+                                        Cerezo Osaka - 6th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="50"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        50%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="35"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        35%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="22"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        22%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>11</td>
+                                <td>England 1</td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/aston-villa-birmingham.html" target="_blank" class="text-decoration-none" title="Aston Villa FC - 20th">
+                                        <img src="https://assets.sorare.com/team/d57776a5-ec2d-478e-9728-a753e39a29aa/picture/low_res-556a3e01426ae21af4570c8663ddf134.png" alt="Aston Villa FC - 20th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/aston-villa-birmingham.html" target="_blank" class="text-decoration-none text-muted" title="Aston Villa FC - 20th">
+                                        Aston Villa FC - 20th
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/11-aston-villa-birmingham-hull-city-hull" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        ✈️
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/hull-city-hull" target="_blank" class="text-decoration-none" title="Hull City AFC - 5th">
+                                        <img src="https://assets.sorare.com/team/04c4fe27-6620-4eec-a905-80afdfa38278/picture/low_res-612545633fec8b2cf72eac694ad4ea41.webp" alt="Hull City AFC - 5th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/hull-city-hull" target="_blank" class="text-decoration-none text-muted" title="Hull City AFC - 5th">
+                                        Hull City AFC - 5th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="50"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        50%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="35"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        35%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="23"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        23%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td>Germany 1</td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/freiburg-freiburg-im-breisgau.html" target="_blank" class="text-decoration-none" title="Sport-Club Freiburg - 7th">
+                                        <img src="https://assets.sorare.com/team/a517d073-900e-40d5-b065-d2d3e015eb4e/picture/low_res-539c03414aed9c153370e496c694d9e9.png" alt="Sport-Club Freiburg - 7th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/freiburg-freiburg-im-breisgau.html" target="_blank" class="text-decoration-none text-muted" title="Sport-Club Freiburg - 7th">
+                                        Sport-Club Freiburg - 7th
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/9-freiburg-freiburg-im-breisgau-werder-bremen-bremen" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        🏠
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/werder-bremen-bremen.html" target="_blank" class="text-decoration-none" title="SV Werder Bremen - 15th">
+                                        <img src="https://assets.sorare.com/team/ac73eee4-e140-4c96-baf6-e3dae0e41e57/picture/low_res-d455ac94061168d04ed9b95b881a3dec.png" alt="SV Werder Bremen - 15th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/werder-bremen-bremen.html" target="_blank" class="text-decoration-none text-muted" title="SV Werder Bremen - 15th">
+                                        SV Werder Bremen - 15th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="48"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        48%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="31"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        31%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="23"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        23%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td>England 1</td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/afc-bournemouth-bournemouth-dorset.html" target="_blank" class="text-decoration-none" title="AFC Bournemouth - 13th">
+                                        <img src="https://assets.sorare.com/team/afd34b53-853b-4754-9968-8ca6e5ae245c/picture/low_res-d7b424c198c42939e6805ba9c08519f0.png" alt="AFC Bournemouth - 13th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/afc-bournemouth-bournemouth-dorset.html" target="_blank" class="text-decoration-none text-muted" title="AFC Bournemouth - 13th">
+                                        AFC Bournemouth - 13th
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/9-afc-bournemouth-bournemouth-dorset-everton-liverpool" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        🏠
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/everton-liverpool" target="_blank" class="text-decoration-none" title="Everton FC - 4th">
+                                        <img src="https://assets.sorare.com/team/fd4f4a93-8eaa-40f5-b3c5-5b1bab84a9e0/picture/low_res-699c7689a008c0ffbcd5cd4ecd84fd0a.png" alt="Everton FC - 4th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/everton-liverpool" target="_blank" class="text-decoration-none text-muted" title="Everton FC - 4th">
+                                        Everton FC - 4th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="47"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        47%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="32"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        32%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="21"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        21%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td>Belgium</td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/sporting-charleroi-charleroi.html" target="_blank" class="text-decoration-none" title="Royal Charleroi S.C. - 2nd">
+                                        <img src="https://assets.sorare.com/team/f71ec6e2-a10f-4573-91ac-7834ff0fc22d/picture/low_res-ce2adb91047654d08e4aefa499b57a31.png" alt="Royal Charleroi S.C. - 2nd" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/sporting-charleroi-charleroi.html" target="_blank" class="text-decoration-none text-muted" title="Royal Charleroi S.C. - 2nd">
+                                        Royal Charleroi S.C. - 2nd
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/9-sporting-charleroi-charleroi-kortrijk-kortrijk" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        ✈️
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/kortrijk-kortrijk" target="_blank" class="text-decoration-none" title="KV Kortrijk - 17th">
+                                        <img src="https://assets.sorare.com/team/4c6ba6b6-a09c-48ea-9786-2673b91de5e0/picture/low_res-9706e17decd11dd57b7032644d98b530.png" alt="KV Kortrijk - 17th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/kortrijk-kortrijk" target="_blank" class="text-decoration-none text-muted" title="KV Kortrijk - 17th">
+                                        KV Kortrijk - 17th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="47"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        47%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="31"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        31%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="22"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        22%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td>Contender</td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/konyaspor-konya" target="_blank" class="text-decoration-none" title="Tümosan Konyaspor Kulübü - 17th">
+                                        <img src="https://assets.sorare.com/team/6aa946b7-b6e3-457c-b70d-13ed20ecec01/unlicensed_picture/d35d32172c3b092fc476d1f8ec6cd3f9.png" alt="Tümosan Konyaspor Kulübü - 17th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/konyaspor-konya" target="_blank" class="text-decoration-none text-muted" title="Tümosan Konyaspor Kulübü - 17th">
+                                        Tümosan Konyaspor Kulübü - 17th
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/9-konyaspor-konya-kocaelispor-izmet" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        🏠
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/kocaelispor-izmet" target="_blank" class="text-decoration-none" title="Kocaelispor Kulübü - 11th">
+                                        <img src="https://assets.sorare.com/team/be78c9c0-aa14-4a3a-948b-e37ce418607d/unlicensed_picture/324fea9c004c3206e69c12ebe702116b.png" alt="Kocaelispor Kulübü - 11th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/kocaelispor-izmet" target="_blank" class="text-decoration-none text-muted" title="Kocaelispor Kulübü - 11th">
+                                        Kocaelispor Kulübü - 11th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="46"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        46%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="36"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        36%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="18"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        18%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td>Contender</td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/nurnberg-nurnberg" target="_blank" class="text-decoration-none" title="1. FC Nürnberg - 1st">
+                                        <img src="https://assets.sorare.com/team/765d32c8-7d41-412e-a1e9-e3139b3eab96/picture/low_res-f41fa570a9a6bf788470a929790dc627.png" alt="1. FC Nürnberg - 1st" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/nurnberg-nurnberg" target="_blank" class="text-decoration-none text-muted" title="1. FC Nürnberg - 1st">
+                                        1. FC Nürnberg - 1st
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/9-nurnberg-nurnberg-arminia-bielefeld-bielefeld" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        🏠
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/arminia-bielefeld-bielefeld" target="_blank" class="text-decoration-none" title="DSC Arminia Bielefeld - 6th">
+                                        <img src="https://assets.sorare.com/club/50d5ca9d-4d01-4a60-bfd9-f97efda3a994/picture/low_res-974401789da603c8bf1011f4f9294632.png" alt="DSC Arminia Bielefeld - 6th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/arminia-bielefeld-bielefeld" target="_blank" class="text-decoration-none text-muted" title="DSC Arminia Bielefeld - 6th">
+                                        DSC Arminia Bielefeld - 6th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="44"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        44%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="25"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        25%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="22"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        22%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td>Contender</td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/magdeburg-magdeburg" target="_blank" class="text-decoration-none" title="1. FC Magdeburg - 10th">
+                                        <img src="https://assets.sorare.com/team/2c1e5f46-2978-4255-afba-78122aa01313/picture/low_res-a6cbe28a1f49f30cdf9caea4fddf7a78.png" alt="1. FC Magdeburg - 10th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/magdeburg-magdeburg" target="_blank" class="text-decoration-none text-muted" title="1. FC Magdeburg - 10th">
+                                        1. FC Magdeburg - 10th
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/9-magdeburg-magdeburg-holstein-kiel-kiel" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        🏠
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/holstein-kiel-kiel" target="_blank" class="text-decoration-none" title="Kieler SV Holstein 1900 - 12th">
+                                        <img src="https://assets.sorare.com/team/253ec4cf-69ec-45a4-b7fc-0ac2e0e46e3b/picture/low_res-b6dc4fa1cbb97a073132c4551d04845b.png" alt="Kieler SV Holstein 1900 - 12th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/holstein-kiel-kiel" target="_blank" class="text-decoration-none text-muted" title="Kieler SV Holstein 1900 - 12th">
+                                        Kieler SV Holstein 1900 - 12th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="43"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        43%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="24"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        24%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="24"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        24%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td>Scotland</td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/hibernian-edinburgh.html" target="_blank" class="text-decoration-none" title="Hibernian FC - 7th">
+                                        <img src="https://assets.sorare.com/team/bce58711-8efb-4e05-9287-7598d013b38b/picture/low_res-48bcf1647bd227507aaeba777f6a3db3.png" alt="Hibernian FC - 7th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/hibernian-edinburgh.html" target="_blank" class="text-decoration-none text-muted" title="Hibernian FC - 7th">
+                                        Hibernian FC - 7th
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/9-hibernian-edinburgh-dundee-dundee" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        ✈️
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/dundee-dundee" target="_blank" class="text-decoration-none" title="Dundee FC - 2nd">
+                                        <img src="https://assets.sorare.com/team/3b54d309-5601-4025-a9a2-55e555b10cda/picture/low_res-e97a3bf45841e99d1f758b33f5b8c457.png" alt="Dundee FC - 2nd" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/dundee-dundee" target="_blank" class="text-decoration-none text-muted" title="Dundee FC - 2nd">
+                                        Dundee FC - 2nd
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="43"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        43%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="29"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        29%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="21"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        21%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td>Contender</td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/virtus-entella-chiavari.html" target="_blank" class="text-decoration-none" title="ACD Virtus Entella - 19th">
+                                        <img src="https://assets.sorare.com/team/21113c6d-be78-4aea-af72-669d7740ef38/unlicensed_picture/52f0b6b97295d9c6175e53532ed38d48.png" alt="ACD Virtus Entella - 19th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/virtus-entella-chiavari.html" target="_blank" class="text-decoration-none text-muted" title="ACD Virtus Entella - 19th">
+                                        ACD Virtus Entella - 19th
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/9-virtus-entella-chiavari-cesena-cesena" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        🏠
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/cesena-cesena" target="_blank" class="text-decoration-none" title="ASD Romagna Centro Cesena - 11th">
+                                        <img src="https://sorare.com/assets/shield_none-C5W1HxK9.png" alt="ASD Romagna Centro Cesena - 11th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/cesena-cesena" target="_blank" class="text-decoration-none text-muted" title="ASD Romagna Centro Cesena - 11th">
+                                        ASD Romagna Centro Cesena - 11th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="43"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        43%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="34"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        34%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="17"
+                                        style="background-color: #F09A1A; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        17%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>11</td>
+                                <td>England 1</td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/manchester-united-manchester.html" target="_blank" class="text-decoration-none" title="Manchester United FC - 17th">
+                                        <img src="https://assets.sorare.com/team/8d4a17c5-b1c8-4436-8f7e-b99fab1b1c99/picture/low_res-f4a7e42f2d14d1ba21b8486bd3572ebf.png" alt="Manchester United FC - 17th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/manchester-united-manchester.html" target="_blank" class="text-decoration-none text-muted" title="Manchester United FC - 17th">
+                                        Manchester United FC - 17th
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/11-manchester-united-manchester-everton-liverpool" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        ✈️
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/everton-liverpool" target="_blank" class="text-decoration-none" title="Everton FC - 4th">
+                                        <img src="https://assets.sorare.com/team/fd4f4a93-8eaa-40f5-b3c5-5b1bab84a9e0/picture/low_res-699c7689a008c0ffbcd5cd4ecd84fd0a.png" alt="Everton FC - 4th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/everton-liverpool" target="_blank" class="text-decoration-none text-muted" title="Everton FC - 4th">
+                                        Everton FC - 4th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="42"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        42%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="27"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        27%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="21"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        21%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td>England 1</td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/tottenham-hotspur-london.html" target="_blank" class="text-decoration-none" title="Tottenham Hotspur FC - 19th">
+                                        <img src="https://assets.sorare.com/team/dac5c69f-b8a2-4c39-8f3f-c38e02e8e897/picture/low_res-ce1f440bd0fa1c21b7d62a33ae5e3bf9.png" alt="Tottenham Hotspur FC - 19th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/tottenham-hotspur-london.html" target="_blank" class="text-decoration-none text-muted" title="Tottenham Hotspur FC - 19th">
+                                        Tottenham Hotspur FC - 19th
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/9-tottenham-hotspur-london-newcastle-united-newcastle-upon-tyne" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        🏠
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/newcastle-united-newcastle-upon-tyne" target="_blank" class="text-decoration-none" title="Newcastle United FC - 11th">
+                                        <img src="https://assets.sorare.com/team/f2a4b1c6-002a-41f1-99e6-db0001e51472/picture/low_res-386c966590b0a1428b6f14db6f14c21e.png" alt="Newcastle United FC - 11th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/newcastle-united-newcastle-upon-tyne" target="_blank" class="text-decoration-none text-muted" title="Newcastle United FC - 11th">
+                                        Newcastle United FC - 11th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="42"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        42%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="25"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        25%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="21"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        21%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td>Italy 1</td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/sassuolo-sassuolo.html" target="_blank" class="text-decoration-none" title="US Sassuolo Calcio - 12th">
+                                        <img src="https://assets.sorare.com/team/60a7eee9-0852-433a-a99c-d7e2bbfa5d4b/unlicensed_picture/8174a1d8f29f3ee1fb92dfd16bb7c91f.png" alt="US Sassuolo Calcio - 12th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/sassuolo-sassuolo.html" target="_blank" class="text-decoration-none text-muted" title="US Sassuolo Calcio - 12th">
+                                        US Sassuolo Calcio - 12th
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/9-sassuolo-sassuolo-torino-torino" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        🏠
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/torino-torino" target="_blank" class="text-decoration-none" title="Torino FC - 13th">
+                                        <img src="https://assets.sorare.com/team/db3fc558-417c-419a-b840-d24ca7d27876/unlicensed_picture/a0e5ac1b656b662ef324dec5e3050d30.png" alt="Torino FC - 13th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/torino-torino" target="_blank" class="text-decoration-none text-muted" title="Torino FC - 13th">
+                                        Torino FC - 13th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="42"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        42%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="32"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        32%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="17"
+                                        style="background-color: #F09A1A; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        17%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td>Belgium</td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/standard-liege-liege-luik.html" target="_blank" class="text-decoration-none" title="Standard de Liège - 6th">
+                                        <img src="https://assets.sorare.com/team/1c6512b5-0fac-4a63-b42b-4c565dace350/picture/low_res-5295b3365fcf3c6b3fb6e168ab8f164b.png" alt="Standard de Liège - 6th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/standard-liege-liege-luik.html" target="_blank" class="text-decoration-none text-muted" title="Standard de Liège - 6th">
+                                        Standard de Liège - 6th
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/9-standard-liege-liege-luik-oh-leuven-heverlee" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        ✈️
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/oh-leuven-heverlee.html" target="_blank" class="text-decoration-none" title="Oud-Heverlee Leuven - 16th">
+                                        <img src="https://assets.sorare.com/team/0f4ce6a1-dc06-45bf-bb6c-ad4b9a8bcb93/picture/low_res-a09f0a1bbd280ee97531f14415356dbe.png" alt="Oud-Heverlee Leuven - 16th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/oh-leuven-heverlee.html" target="_blank" class="text-decoration-none text-muted" title="Oud-Heverlee Leuven - 16th">
+                                        Oud-Heverlee Leuven - 16th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="40"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        40%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="27"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        27%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="18"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        18%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>11</td>
+                                <td>England 1</td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/fulham-london.html" target="_blank" class="text-decoration-none" title="Fulham FC - 12th">
+                                        <img src="https://assets.sorare.com/team/6b920f98-f981-4442-92fb-88b021bb3095/picture/low_res-b6bcf308f74f8c029481bc229812b903.png" alt="Fulham FC - 12th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/fulham-london.html" target="_blank" class="text-decoration-none text-muted" title="Fulham FC - 12th">
+                                        Fulham FC - 12th
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/11-fulham-london-crystal-palace-london" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        🏠
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/crystal-palace-london.html" target="_blank" class="text-decoration-none" title="Crystal Palace FC - 16th">
+                                        <img src="https://assets.sorare.com/team/b91605c7-3983-4607-9ed8-d965ddd78f6b/picture/low_res-01d716e7f8b23bd29a88f91fc5ef91d0.png" alt="Crystal Palace FC - 16th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/crystal-palace-london.html" target="_blank" class="text-decoration-none text-muted" title="Crystal Palace FC - 16th">
+                                        Crystal Palace FC - 16th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="40"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        40%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="29"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        29%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="17"
+                                        style="background-color: #F09A1A; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        17%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td>Scotland</td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/kilmarnock-kilmarnock.html" target="_blank" class="text-decoration-none" title="Kilmarnock FC - 12th">
+                                        <img src="https://assets.sorare.com/team/ad9773e9-d7b5-499a-8e91-8cb61bb2ffba/picture/low_res-e602be75dbf16f437539b39ada0b1e27.png" alt="Kilmarnock FC - 12th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/kilmarnock-kilmarnock.html" target="_blank" class="text-decoration-none text-muted" title="Kilmarnock FC - 12th">
+                                        Kilmarnock FC - 12th
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/9-kilmarnock-kilmarnock-dundee-united-dundee" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        🏠
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/dundee-united-dundee" target="_blank" class="text-decoration-none" title="Dundee United FC - 11th">
+                                        <img src="https://assets.sorare.com/team/e31aac32-e254-4530-9595-4dc71f10fa15/picture/low_res-e38fd52267e62552cd0f14c38b7ccdd2.png" alt="Dundee United FC - 11th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/dundee-united-dundee" target="_blank" class="text-decoration-none text-muted" title="Dundee United FC - 11th">
+                                        Dundee United FC - 11th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="39"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        39%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="26"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        26%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="18"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        18%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td>England 2</td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/bolton-wanderers-bolton" target="_blank" class="text-decoration-none" title="Bolton Wanderers FC - 9th">
+                                        <img src="https://assets.sorare.com/team/00a8f9b5-4c29-4966-a587-01bde6d07cea/picture/low_res-70ba73a5d18de365a52a590b73f1cf26.png" alt="Bolton Wanderers FC - 9th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/bolton-wanderers-bolton" target="_blank" class="text-decoration-none text-muted" title="Bolton Wanderers FC - 9th">
+                                        Bolton Wanderers FC - 9th
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/9-bolton-wanderers-bolton-lincoln-city-lincoln-lincolnshire" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        🏠
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/lincoln-city-lincoln-lincolnshire" target="_blank" class="text-decoration-none" title="Lincoln City FC - 20th">
+                                        <img src="https://assets.sorare.com/team/749d34c8-6562-483e-a8f5-6043029b7e26/picture/low_res-ed1feda114dc5383f48d5978d09427d3.png" alt="Lincoln City FC - 20th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/lincoln-city-lincoln-lincolnshire" target="_blank" class="text-decoration-none text-muted" title="Lincoln City FC - 20th">
+                                        Lincoln City FC - 20th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="39"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        39%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="30"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        30%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="15"
+                                        style="background-color: #F09A1A; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        15%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td>Contender</td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/albacete-albacete.html" target="_blank" class="text-decoration-none" title="Albacete Balompié - 20th">
+                                        <img src="https://assets.sorare.com/team/9ebf915c-955b-4529-a8f3-55057db08787/unlicensed_picture/c3b27860692e3d0984554f6d0164c6be.png" alt="Albacete Balompié - 20th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/albacete-albacete.html" target="_blank" class="text-decoration-none text-muted" title="Albacete Balompié - 20th">
+                                        Albacete Balompié - 20th
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/9-albacete-albacete-real-oviedo-oviedo" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        🏠
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/real-oviedo-oviedo" target="_blank" class="text-decoration-none" title="Real Oviedo - 18th">
+                                        <img src="https://assets.sorare.com/team/5b18b8e1-d0be-4a25-98b6-c0b0f32b14c0/unlicensed_picture/fbb005da045fb090e4d606a50f1d38c4.png" alt="Real Oviedo - 18th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/real-oviedo-oviedo" target="_blank" class="text-decoration-none text-muted" title="Real Oviedo - 18th">
+                                        Real Oviedo - 18th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="38"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        38%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="35"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        35%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="11"
+                                        style="background-color: #F09A1A; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        11%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>11</td>
+                                <td>England 1</td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/tottenham-hotspur-london.html" target="_blank" class="text-decoration-none" title="Tottenham Hotspur FC - 19th">
+                                        <img src="https://assets.sorare.com/team/dac5c69f-b8a2-4c39-8f3f-c38e02e8e897/picture/low_res-ce1f440bd0fa1c21b7d62a33ae5e3bf9.png" alt="Tottenham Hotspur FC - 19th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/tottenham-hotspur-london.html" target="_blank" class="text-decoration-none text-muted" title="Tottenham Hotspur FC - 19th">
+                                        Tottenham Hotspur FC - 19th
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/11-tottenham-hotspur-london-nottingham-forest-nottingham" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        ✈️
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/nottingham-forest-nottingham.html" target="_blank" class="text-decoration-none" title="Nottingham Forest FC - 15th">
+                                        <img src="https://assets.sorare.com/team/a9493c34-ab25-44c8-ab7a-0c947a4cfeeb/picture/low_res-092a10ddaeeca5a556480a9e538364b5.png" alt="Nottingham Forest FC - 15th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="https://sorarescore.github.io/website-test/team/nottingham-forest-nottingham.html" target="_blank" class="text-decoration-none text-muted" title="Nottingham Forest FC - 15th">
+                                        Nottingham Forest FC - 15th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="38"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        38%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="30"
+                                        style="background-color: #B0C724; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        30%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="14"
+                                        style="background-color: #F09A1A; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        14%
+                                    </span>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td>Scotland</td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/st-mirren-paisley" target="_blank" class="text-decoration-none" title="Saint Mirren FC - 3rd">
+                                        <img src="https://assets.sorare.com/team/6ade4d79-d85c-4ec3-b698-7dd4e5a23ad6/picture/low_res-f89ad0a9d4fedae4328e936173d7e683.png" alt="Saint Mirren FC - 3rd" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/st-mirren-paisley" target="_blank" class="text-decoration-none text-muted" title="Saint Mirren FC - 3rd">
+                                        Saint Mirren FC - 3rd
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/game/9-st-mirren-paisley-motherwell-motherwell" target="_blank" class="text-decoration-none"><span class="team-name text-muted">
+                                        🏠
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/motherwell-motherwell" target="_blank" class="text-decoration-none" title="Motherwell FC - 4th">
+                                        <img src="https://assets.sorare.com/team/c0d3a8da-2422-4b5b-9346-fe95f453f343/picture/low_res-b8eaf5a85d4429139fb68db2225a036f.png" alt="Motherwell FC - 4th" style="width: 30px; height: auto;">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#" data-page-absente="/team/motherwell-motherwell" target="_blank" class="text-decoration-none text-muted" title="Motherwell FC - 4th">
+                                        Motherwell FC - 4th
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="37"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        37%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="28"
+                                        style="background-color: #EFD01D; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        28%
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="score-value" data-percent="15"
+                                        style="background-color: #F09A1A; color: #fff; padding: 4px 8px; border-radius: 4px; display: inline-block; min-width: 40px; text-align: center;">
+                                        15%
+                                    </span>
+                                </td>
+                            </tr>
+                                            </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pagination -->
+    <div class="mt-3">
+        <nav class="d-flex justify-items-center justify-content-between">
+        <div class="d-flex justify-content-between flex-fill d-sm-none">
+            <ul class="pagination">
+                
+                                    <li class="page-item">
+                        <a class="page-link" href="https://sorarescore.github.io/website-test/matchups--2679a79d.html" rel="prev">&laquo; Previous</a>
+                    </li>
+                
+                
+                                    <li class="page-item">
+                        <a class="page-link" href="https://sorarescore.github.io/website-test/matchups--9ba92584.html" rel="next">Next &raquo;</a>
+                    </li>
+                            </ul>
+        </div>
+
+        <div class="d-none flex-sm-fill d-sm-flex align-items-sm-center justify-content-sm-between">
+            <div>
+                <p class="small text-muted">
+                    Showing
+                    <span class="fw-semibold">26</span>
+                    to
+                    <span class="fw-semibold">50</span>
+                    of
+                    <span class="fw-semibold">87</span>
+                    results
+                </p>
+            </div>
+
+            <div>
+                <ul class="pagination">
+                    
+                                            <li class="page-item">
+                            <a class="page-link" href="https://sorarescore.github.io/website-test/matchups--2679a79d.html" rel="prev" aria-label="&laquo; Previous">&lsaquo;</a>
+                        </li>
+                    
+                    
+                                            
+                        
+                        
+                                                                                                                        <li class="page-item"><a class="page-link" href="https://sorarescore.github.io/website-test/matchups--2679a79d.html">1</a></li>
+                                                                                                                                <li class="page-item active" aria-current="page"><span class="page-link">2</span></li>
+                                                                                                                                <li class="page-item"><a class="page-link" href="https://sorarescore.github.io/website-test/matchups--9ba92584.html">3</a></li>
+                                                                                                                                <li class="page-item"><a class="page-link" href="https://sorarescore.github.io/website-test/matchups--fdb024db.html">4</a></li>
+                                                                                                        
+                    
+                                            <li class="page-item">
+                            <a class="page-link" href="https://sorarescore.github.io/website-test/matchups--9ba92584.html" rel="next" aria-label="Next &raquo;">&rsaquo;</a>
+                        </li>
+                                    </ul>
+            </div>
+        </div>
+    </nav>
+
+    </div>
+
+    <!-- resources/views/partials/styles-scripts.blade.php -->
+<style>
+    /* Table styling */
+    td {
+        vertical-align: middle;
+        color: var(--text-primary); /* Theme text color */
+    }
+
+    .table-responsive {
+        overflow-x: auto;
+    }
+
+    .table th, .table td {
+        padding: 0.5rem;
+        font-size: 0.9rem;
+        color: var(--text-primary); /* Theme text color */
+    }
+
+    .thead-sticky th {
+        position: sticky;
+        top: 0;
+        background: #002f5d !important; /* Dark blue background */
+        z-index: 1;
+        color: white !important; /* White text */
+    }
+
+    /* Accordion styling */
+    .accordion-item,
+    .accordion-button,
+    .accordion-body {
+        background-color: #2b5478 !important;
+        color: white !important;
+    }
+
+    .accordion-button:not(.collapsed) {
+        background-color: #2b5478 !important;
+        color: white !important;
+        box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.1) !important;
+    }
+
+    .accordion-button::after {
+        filter: brightness(0) invert(1) !important;
+    }
+
+    /* Card header styling */
+    .card-header {
+        background-color: var(--block-bg); /* Theme block background */
+        color: var(--text-primary); /* Theme text color */
+    }
+
+    .card.mb-3 {
+        position: sticky;
+        top: 0;
+        z-index: 2;
+        background: var(--block-bg); /* Theme block background */
+        color: var(--text-primary); /* Theme text color */
+    }
+
+    /* Close button */
+    .btn-close {
+        font-size: 0.6rem;
+        background-color: var(--text-primary); /* Theme text color for contrast */
+        filter: var(--image-filter); /* Theme-aware filter for icons */
+    }
+
+    /* Numeric filter group */
+    .numeric-filter-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    /* Progress bar */
+    .progress {
+        background-color: var(--progress-bar-bg); /* Theme progress background */
+        border-radius: 0.2rem;
+    }
+
+    .progress-bar {
+        background-color: var(--progress-bar-fill); /* Theme progress fill (#f09a1a) */
+        color: var(--text-primary); /* Theme text color */
+    }
+
+    /* Media queries */
+    @media (max-width: 576px) {
+        .numeric-filter-group {
+            flex-direction: column;
+        }
+        .numeric-filter-group input {
+            width: 100% !important;
+            background-color: #397186 !important;
+            border-color: var(--input-border); /* Theme input border */
+            color: white !important;
+        }
+    }
+
+    /* Hexagon styling */
+    .hexagon {
+        width: 30px;
+        height: 30px;
+        line-height: 30px;
+        text-align: center;
+        font-size: 0.9rem;
+        font-weight: bold;
+        border-radius: 5px;
+        display: inline-block;
+        color: var(--text-primary); /* Theme text color */
+        background-color: var(--hexagon-bg); /* Theme hexagon background */
+    }
+
+    /* L5 value */
+    .l5-value {
+        display: inline-block;
+        min-width: 40px;
+        text-align: center;
+        color: var(--text-primary); /* Theme text color */
+    }
+
+    /* Lineup container */
+    .lineup-container {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-bottom: 20px;
+    }
+
+    .lineup-slot {
+        width: 150px;
+        padding: 10px;
+        border: 1px solid var(--input-border); /* Theme border */
+        border-radius: 5px;
+        text-align: center;
+        background-color: var(--block-bg); /* Theme block background */
+        color: var(--text-primary); /* Theme text color */
+    }
+
+    .lineup-slot.empty {
+        background-color: var(--input-bg); /* Theme input background for empty slots */
+    }
+
+    .lineup-slot img {
+        width: 50px;
+        height: auto;
+        margin-bottom: 5px;
+        filter: var(--image-filter); /* Theme-aware filter for images */
+    }
+</style>
+
+<script>
+    // Remove individual filter
+    function removeFilter(filterName) {
+        const form = document.getElementById('filter-form');
+        const input = form.querySelector(`[name="${filterName}"]`);
+        if (input) {
+            if (input.type === 'select-one') {
+                input.selectedIndex = 0;
+            } else if (input.type === 'number') {
+                input.value = '';
+            }
+        }
+        form.submit();
+    }
+
+    // Reset Filters
+    document.getElementById('reset-filter').addEventListener('click', function () {
+        const form = document.getElementById('filter-form');
+        form.querySelectorAll('select, input[type="number"]').forEach(input => {
+            if (input.type === 'select-one') {
+                input.selectedIndex = 0;
+            } else if (input.type === 'number') {
+                input.value = '';
+            }
+        });
+        form.querySelector('input[name="gameweek"]').value = '';
+        form.querySelector('input[name="sort_column"]').value = 'l5';
+        form.querySelector('input[name="sort_direction"]').value = 'desc';
+        form.submit();
+    });
+
+    // Apply gradient colors to percentage badges (Win, CS, 3GS)
+    document.querySelectorAll('.percent-badge').forEach(badge => {
+        const percent = parseFloat(badge.getAttribute('data-percent'));
+        const color = getGradientColor(percent);
+        badge.style.backgroundColor = color;
+        badge.style.color = '#ffffff';
+    });
+
+    // Gradient color function (example implementation)
+    function getGradientColor(percent) {
+        // Use theme-aware progress bar fill as base
+        const baseColor = getComputedStyle(document.documentElement).getPropertyValue('--progress-bar-fill').trim();
+        // Simple gradient logic (adjust as needed)
+        const hue = Math.min(120, percent * 1.2); // Green (120) to red (0)
+        return `hsl(${hue}, 70%, 50%)`; // Fallback to HSL gradient; adjust to use baseColor if needed
+    }
+
+    // Initialize Bootstrap tooltips
+    // Attendre la fin du chargement : bootstrap.bundle.min.js est chargé plus bas dans la page (layout),
+    // un appel immédiat levait « bootstrap is not defined » et aucune info-bulle ne s'affichait.
+    document.addEventListener('DOMContentLoaded', () => {
+        if (typeof bootstrap === 'undefined') return;
+        document.querySelectorAll('[title]').forEach(element => {
+            new bootstrap.Tooltip(element);
+        });
+    });
+</script></div>
+
+<script>
+    function removeFilter(filter) {
+        const url = new URL(window.location);
+        url.searchParams.delete(filter);
+        url.searchParams.set('filter_submitted', '1');
+        window.location.href = url.toString();
+    }
+
+    function removeArrayFilter(filter, value) {
+        const url = new URL(window.location);
+        const bracketName = filter + '[]';
+        
+        // Collect values from both potential formats
+        let values = [
+            ...url.searchParams.getAll(filter),
+            ...url.searchParams.getAll(bracketName)
+        ];
+        
+        // Decode and filter out the target value
+        values = values
+            .map(v => decodeURIComponent(v).replace(/\+/g, ' '))
+            .filter(v => v !== value && v !== 'null' && v !== '');
+            
+        // Delete all occurrences of both formats
+        url.searchParams.delete(filter);
+        url.searchParams.delete(bracketName);
+        
+        // Re-add filtered values using the array format
+        values.forEach(v => url.searchParams.append(bracketName, v));
+        
+        url.searchParams.set('filter_submitted', '1');
+        window.location.href = url.toString();
+    }
+
+    document.getElementById('reset-filter').addEventListener('click', function() {
+        const url = new URL(window.location);
+        const newUrl = new URL(window.location.origin + window.location.pathname);
+        newUrl.searchParams.set('filter_submitted', '1');
+        window.location.href = newUrl.toString();
+    });
+
+    // Update league dropdown text for desktop
+    document.addEventListener('DOMContentLoaded', function() {
+        function updateLeagueDropdown() {
+            const isMobile = window.innerWidth < 768; // Bootstrap's md breakpoint
+            const button = document.getElementById('leagueDropdown');
+
+            if (!isMobile && button) {
+                // Desktop: Update multiselect dropdown button text
+                const selected = document.querySelectorAll('input[name="league[]"]:checked');
+                if (selected.length === 0) {
+                    button.textContent = 'League';
+                } else {
+                    const values = Array.from(selected).map(cb => cb.value);
+                    button.textContent = values.join(', ').substring(0, 20) + (values.join(', ').length > 20 ? '...' : '');
+                }
+            }
+            // Mobile: No need to update single-select dropdown text (handled by browser)
+        }
+
+        updateLeagueDropdown();
+
+        // Add event listeners for multiselect checkboxes (desktop only)
+        document.querySelectorAll('input[name="league[]"]').forEach(checkbox => {
+            checkbox.addEventListener('change', updateLeagueDropdown);
+        });
+
+        // Reset button clears checkboxes for desktop
+        document.getElementById('reset-filter').addEventListener('click', function() {
+            document.querySelectorAll('input[name="league[]"]').forEach(cb => {
+                cb.checked = false;
+            });
+            updateLeagueDropdown();
+        });
+
+        const filterForm = document.getElementById('filter-form');
+
+        function submitForm() {
+            const isMobile = window.innerWidth < 768;
+            if (isMobile) {
+                document.querySelectorAll('.league-multiselect input[name="league[]"]').forEach(i => i.disabled = true);
+            } else {
+                document.querySelectorAll('select[name="league[]"].d-md-none').forEach(i => i.disabled = true);
+            }
+            filterForm.submit();
+        }
+
+        if (filterForm) {
+            filterForm.addEventListener('submit', function() {
+                const isMobile = window.innerWidth < 768;
+                if (isMobile) {
+                    document.querySelectorAll('.league-multiselect input[name="league[]"]').forEach(i => i.disabled = true);
+                } else {
+                    document.querySelectorAll('select[name="league[]"].d-md-none').forEach(i => i.disabled = true);
+                }
+            });
+
+            // Auto-submit on selects and checkboxes
+            filterForm.querySelectorAll('select, input[type="checkbox"]').forEach(el => {
+                el.addEventListener('change', submitForm);
+            });
+
+            // Auto-submit on numeric inputs with debounce
+            filterForm.querySelectorAll('input[type="number"]').forEach(el => {
+                let t;
+                el.addEventListener('input', function() {
+                    clearTimeout(t);
+                    t = setTimeout(submitForm, 600);
+                });
+            });
+
+            // Auto-submit on search text with debounce
+            const searchInput = filterForm.querySelector('input[type="text"][name="search"]');
+            if (searchInput) {
+                let t;
+                searchInput.addEventListener('input', function() {
+                    clearTimeout(t);
+                    t = setTimeout(submitForm, 600);
+                });
+            }
+        }
+
+        // Update dropdown text on window resize
+        window.addEventListener('resize', updateLeagueDropdown);
+    });
+</script>
+  </main>
+
+      <!--center>
+  <a href="https://sorare.com/fr/football/my-club/horus-trading" target="_blank">
+    <img src="https://sorarescore.github.io/website-test/images/horus_banner.jpg" alt="Horus Trading" class="horus">
+  </a>
+</center-->
+
+<br/>
+
+<footer class="footer mt-1 py-1 border-top">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+    <div class="text-center text-md-start mb-md-0">
+      <p class="text-muted">     
+        <span class="fw">Partners : </span>  
+        <a href="https://x.com/SorareClub_FR" target="_blank" class="text-decoration-none text-muted fw-small">
+          SorareClub_FR
+        </a>, &nbsp;    
+        <a href="https://sorarefeed.com" target="_blank" class="text-decoration-none text-muted fw-small">
+          SorareFeed
+        </a>
+      </p>
+      <p class="mb-0">
+        <a href="https://sorarescore.github.io/website-test/cgv.html" class="text-decoration-none text-muted fw-small">
+          CGV
+        </a>
+      </p>
+    </div>
+
+    <div class="text-center text-md-end">
+      <div class="social-links text-muted d-flex flex-wrap gap-3 mb-3 p-3">
+        Follow us on : 
+                  <a
+            href="https://x.com/SorareScore"
+            class="text-muted text-decoration-none d-flex align-items-center gap-1 social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="messages.follow_us_on Twitter/X"
+          >
+            <i class="fab fa-x-twitter fa-lg text-muted"></i>
+            <span class="d-none d-sm-inline">Twitter/X</span>
+          </a>
+                  <a
+            href="https://discord.com/channels/1407330134276444261"
+            class="text-muted text-decoration-none d-flex align-items-center gap-1 social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="messages.follow_us_on Discord"
+          >
+            <i class="fab fa-discord fa-lg text-muted"></i>
+            <span class="d-none d-sm-inline">Discord</span>
+          </a>
+                  <a
+            href="https://www.youtube.com/@SorareScore"
+            class="text-muted text-decoration-none d-flex align-items-center gap-1 social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="messages.follow_us_on YouTube"
+          >
+            <i class="fab fa-youtube fa-lg text-muted"></i>
+            <span class="d-none d-sm-inline">YouTube</span>
+          </a>
+              </div>
+
+      <style>
+      .horus {
+        max-width: 80%;
+        height: auto;
+        max-height:60px;
+      }
+
+      .social-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-bottom: 1rem;
+      }
+
+      .social-link {
+        transition: color 0.3s ease, transform 0.2s ease;
+      }
+
+      .social-link:hover {
+        color: #007bff !important;
+        transform: translateY(-2px);
+      }
+
+      @media (max-width: 576px) {
+        .social-link span {
+          display: none !important;
+        }
+        .horus {
+          max-width: 80%;
+          height: auto;
+        }
+      }
+      </style>
+      <!--p class="mb-0">
+        <a href="mailto:contact@soraredeal.com" class="text-dark text-decoration-none">
+          <i class="fas fa-envelope me-1"></i> Contact us
+        </a>
+      </p-->   
+    </div>
+  </div>
+</footer>
+  
+  <!-- CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/css/tom-select.css" rel="stylesheet">
+
+  <!-- JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" 
+          integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" 
+          crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/js/tom-select.complete.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <script>
+      document.addEventListener('DOMContentLoaded', function() {
+
+          
+          
+                });
+  </script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const loadingOverlay = document.getElementById('loading-overlay');
+      const loadingMessage = document.getElementById('loading-message');
+      let loadingTimeout;
+      let messageInterval;
+
+      // Array of friendly messages
+      const messages = [
+        "Lacing up the cleats, just a sec!",
+        "The ref’s checking VAR, almost there!",
+        "Dribbling past bugs to get you sorted!",
+        "Penalty kick in progress, hold still!",
+        "The coach is tweaking the tactics, hang tight!",
+        "Pumping up the ball, nearly ready!"
+      ];
+
+      // Function to rotate messages
+      function rotateMessage() {
+        if (!loadingOverlay.classList.contains('active')) return;
+        loadingMessage.classList.add('fade-out');
+        setTimeout(() => {
+          const randomMessage = messages[Math.floor(Math.random() * messages.length)];
+          loadingMessage.textContent = randomMessage;
+          loadingMessage.classList.remove('fade-out');
+          loadingMessage.classList.add('fade-in');
+        }, 500); // Match fade-out duration
+      }
+
+      // Function to show loading overlay with message rotation
+      function showLoading() {
+        clearTimeout(loadingTimeout);
+        clearInterval(messageInterval);
+        loadingOverlay.classList.add('active');
+        rotateMessage(); // Show initial message
+        messageInterval = setInterval(rotateMessage, 10000); // Rotate every 10 seconds
+        // Auto-hide after 120 seconds if something goes wrong
+        loadingTimeout = setTimeout(() => {
+          hideLoading();
+        }, 1200000);
+      }
+
+      // Function to hide loading overlay
+      function hideLoading() {
+        clearTimeout(loadingTimeout);
+        clearInterval(messageInterval);
+        loadingOverlay.classList.remove('active');
+        loadingMessage.textContent = ''; // Clear message
+      }
+
+      // Show loading indicator on link clicks (only for navigation links)
+      document.querySelectorAll('a[href]').forEach(link => {
+        link.addEventListener('click', function (event) {
+          // Skip links that don't trigger page navigation or are excluded
+          if (
+            this.target === '_blank' ||
+            this.href.includes('javascript:') ||
+            this.href.includes('#') ||
+            this.download ||
+            this.classList.contains('no-loading') ||
+            this.closest('.delete-form') // Exclude delete buttons
+          ) {
+            return;
+          }
+          showLoading();
+        });
+      });
+
+      // Show loading indicator on form submissions (exclude delete forms)
+      document.querySelectorAll('form').forEach(form => {
+        form.addEventListener('submit', function (event) {
+          // Skip forms with no-loading class or delete forms
+          if (
+            form.classList.contains('no-loading') ||
+            form.classList.contains('delete-form')
+          ) {
+            return;
+          }
+          showLoading();
+        });
+      });
+
+      // Hide loading indicator when the page is fully loaded
+      window.addEventListener('load', hideLoading);
+
+      // Handle browser back/forward navigation (cached pages)
+      window.addEventListener('pageshow', function (event) {
+        if (event.persisted) {
+          hideLoading();
+        }
+      });
+
+      // Ensure overlay is hidden after AJAX or programmatic form submissions
+      document.addEventListener('submit', function (event) {
+        const form = event.target;
+        if (form.classList.contains('delete-form')) {
+          // For delete forms, hide overlay after SweetAlert confirmation
+          setTimeout(hideLoading, 0);
+        }
+      });
+    });
+  </script>
+
+  <script>
+    document.documentElement.setAttribute('data-bs-theme', 'dark');
+  </script>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (!window.Capacitor || !window.Capacitor.isNativePlatform()) return;
+
+      const PushNotifications = window.Capacitor.Plugins.PushNotifications;
+      if (!PushNotifications) return;
+
+      function saveDeviceToken(token) {
+        fetch('https://sorarescore.github.io/website-test/save-device-token', {
+          method: 'POST',
+          credentials: 'same-origin',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json',
+            'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').content,
+          },
+          body: JSON.stringify({ device_token: token }),
+        }).catch(() => {});
+      }
+
+      PushNotifications.addListener('registration', function (token) {
+        saveDeviceToken(token.value);
+      });
+
+      PushNotifications.addListener('registrationError', function (error) {
+        console.error('Push registration error', error);
+      });
+
+      PushNotifications.addListener('pushNotificationActionPerformed', function (action) {
+        const url = action.notification && action.notification.data && action.notification.data.url;
+        if (url) window.location.href = url;
+      });
+
+      PushNotifications.requestPermissions().then(function (result) {
+        if (result.receive === 'granted') {
+          PushNotifications.register();
+        }
+      });
+    });
+  </script>
+  
+  <script src="https://sorarescore.github.io/website-test/site_test.js?v=71a224fa"></script></body>
+</html>

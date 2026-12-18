@@ -1,0 +1,13 @@
+{
+  "addons": {
+    "sorarescore-extension@soraredeal.app": {
+      "updates": [
+        {
+          "version": "1.0.0",
+          "update_link": "https://sorarescore.com/extension/sorarescore-extension.xpi",
+          "update_hash": "sha256:26597b5162f3676d36ea3b4acea4cadd6d74a6c96c5637d5b852274da5cdf575"
+        }
+      ]
+    }
+  }
+}
